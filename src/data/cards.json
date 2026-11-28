@@ -55266,7 +55266,12 @@
     "id": "etwas-fuer-halten-70df",
     "type": "expression",
     "lemma": "etwas für … halten",
-    "rektion": [],
+    "rektion": [
+      {
+        "preposition": "für",
+        "case": "Akk"
+      }
+    ],
     "meaningTr": "bir şeyi … bulmak, … saymak",
     "hintTr": "kalıp, halten + für + Akk",
     "cloze": "Ich [halte] diese Idee [für] sehr gut.",
@@ -55283,21 +55288,31 @@
         "tr": "Bunu kaba buluyorum, çünkü maalesef herkes dinlemek zorunda kalıyor.",
         "fromBook": true,
         "sense": 1
+      },
+      {
+        "de": "Am Telefon habe ich ihn für seinen Vater gehalten.",
+        "tr": "Telefonda onu babası sandım.",
+        "fromBook": false,
+        "sense": 2
       }
     ],
     "senses": [
       {
         "meaningTr": "bir şeyi … bulmak, … saymak",
-        "usageTr": "halten für + Akk: görüş bildirmek (Ich halte das für unhöflich)."
+        "usageTr": "etwas für + Akk/Adjektiv halten: bir şey hakkında görüş bildirmek (Ich halte das für unhöflich)."
+      },
+      {
+        "meaningTr": "(birini) … sanmak",
+        "usageTr": "jemanden für + Akk halten: birini yanlışlıkla başka biri ya da başka türlü sanmak."
       }
     ],
-    "grammarTr": null,
+    "grammarTr": "halten – hielt – hat gehalten; für'dan sonra Akkusativ: Ich halte ihn für einen guten Lehrer.",
     "note": null,
     "directions": [
       "de2tr",
       "tr2de"
     ],
-    "source": "Arbeitsbuch, Kapitel 2, S. 33",
+    "source": "Kursbuch, Kapitel 2, S. 32",
     "tags": [
       "kapitel-2",
       "kommunikation",
@@ -63759,48 +63774,6 @@
       "partizip2": "verbracht",
       "auxiliary": "haben"
     }
-  },
-  {
-    "id": "etwas-fuer-etwas-halten-c2e3",
-    "type": "expression",
-    "lemma": "etwas für etwas halten",
-    "rektion": [
-      {
-        "preposition": "für",
-        "case": "Akk"
-      }
-    ],
-    "meaningTr": "(bir şeyi) … olarak görmek, … bulmak",
-    "hintTr": "kalıp, für + Akk",
-    "cloze": "Ich [halte] diese Idee [für] gefährlich.",
-    "clozeTr": "Bu fikri tehlikeli buluyorum.",
-    "examples": [
-      {
-        "de": "Ich halte das für unhöflich, denn jeder ist gezwungen mitzuhören.",
-        "tr": "Bunu kaba buluyorum, çünkü herkes istemeden dinlemek zorunda kalıyor.",
-        "fromBook": false,
-        "sense": 1
-      }
-    ],
-    "senses": [
-      {
-        "meaningTr": "… olarak görmek, … bulmak",
-        "usageTr": "halten für + Akk: görüş bildirmek."
-      }
-    ],
-    "grammarTr": "halten – hielt – hat gehalten; jemanden für klug halten = birini akıllı sanmak.",
-    "note": null,
-    "directions": [
-      "de2tr",
-      "tr2de"
-    ],
-    "source": "Kursbuch, Kapitel 2, S. 32",
-    "tags": [
-      "kapitel-2",
-      "arbeit",
-      "hoeflichkeit"
-    ],
-    "createdAt": "2026-11-25"
   },
   {
     "id": "verhalten-2cdc",
