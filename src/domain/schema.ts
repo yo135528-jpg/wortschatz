@@ -19,6 +19,18 @@ export const ExampleSchema = z.object({
   tr: z.string().min(1).optional(),
   /** True if the sentence is taken from the textbook. */
   fromBook: z.boolean(),
+  /** 1-based index into the note's `senses`: which meaning this sentence shows. */
+  sense: z.number().int().min(1).optional(),
+});
+
+/**
+ * One meaning of a word, like a learner's dictionary entry: the Turkish meaning plus a short
+ * line on when/how it is used. Its examples point to it with `sense`.
+ */
+export const SenseSchema = z.object({
+  meaningTr: z.string().min(1),
+  /** Short Turkish usage line: context, typical objects, register. */
+  usageTr: z.string().min(1).nullable().default(null),
 });
 
 export const DirectionSchema = z.enum(['de2tr', 'tr2de']);
@@ -38,7 +50,9 @@ const baseNote = {
   cloze: z.string().min(1).optional(),
   /** Turkish translation of the solved cloze, shown on the tr2de back. */
   clozeTr: z.string().min(1).optional(),
-  examples: z.array(ExampleSchema).min(1).max(3),
+  examples: z.array(ExampleSchema).min(1).max(6),
+  /** Meanings with usage lines; when set, the back groups the examples under them. */
+  senses: z.array(SenseSchema).min(1).max(4).optional(),
   /** Short Turkish grammar explanation (word order, declension ...), only when it helps. */
   grammarTr: z.string().min(1).nullable().default(null),
   /** Register / false friend / confusable note, only when it matters. */
@@ -140,6 +154,25 @@ export const NotesFileSchema = z.array(NoteSchema).superRefine((notes, ctx) => {
           message: 'noun cloze reveals the article; gap the article too ("[Die] [Entscheidung] ...")',
         });
       }
+    }
+    if (note.senses) {
+      const senseCount = note.senses.length;
+      note.examples.forEach((example, exampleIndex) => {
+        if (example.sense === undefined || example.sense > senseCount) {
+          ctx.addIssue({
+            code: 'custom',
+            path: [index, 'examples', exampleIndex, 'sense'],
+            message: `example needs a sense between 1 and ${senseCount}`,
+          });
+        }
+      });
+      note.senses.forEach((_, senseIndex) => {
+        if (!note.examples.some((example) => example.sense === senseIndex + 1)) {
+          ctx.addIssue({ code: 'custom', path: [index, 'senses', senseIndex], message: 'sense has no example' });
+        }
+      });
+    } else if (note.examples.some((example) => example.sense !== undefined)) {
+      ctx.addIssue({ code: 'custom', path: [index, 'examples'], message: 'example.sense is set but the note has no senses' });
     }
     if (note.type === 'verb' && note.verb.separablePrefix && !note.lemma.startsWith(note.verb.separablePrefix)) {
       ctx.addIssue({

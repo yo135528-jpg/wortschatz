@@ -66,10 +66,17 @@ Cards are optimized for LEARNING, not translation. One thing to recall per card.
   - For separable verbs, one bracket per part (`"Wir [nehmen] an dem Kurs [teil]."`).
   - Prefer a sentence different from the examples, so the back adds context instead of repeating it.
 - `clozeTr`: natural Turkish translation of the SOLVED cloze sentence (required when there is a cloze), shown under it on the tr2de back.
-- `examples` (1–3):
+- `examples` (1–6):
   - If the user gives a book sentence: use it with `"fromBook": true` (fix obvious typos only).
   - Add ONE new natural B2-level sentence (`"fromBook": false`) that shows the Rektion/typical use.
   - `tr`: natural Turkish translation (shown on the back in both directions).
+- `senses` (meaning blocks, like a learner's dictionary; the learner needs context, a bare word list "stays in the air"):
+  - One entry per meaning: `{ "meaningTr": "…", "usageTr": "…" }`. `usageTr` is ONE short Turkish line on when/how the meaning is used: the typical pattern or collocation (`sich beschäftigen mit + Dat: …`), the subject/object it goes with, register, or the contrast that matters (`dönüşlü değil`). Not a translation of the example.
+  - Every example gets `"sense": N` (1-based) and every sense needs at least one example (validator). Polysemous words get one block per meaning, each with its own example; add a natural B2 sentence (`fromBook: false`) for a meaning that has none.
+  - Single-meaning words still get ONE sense with a usage line, so the meaning comes with how it is used.
+  - Skip `senses` only for truly trivial concrete words (Pizzeria, Chor, Kopierer, Schulfreund) and pure book/grammar labels; then no example has `sense`.
+  - When a `note` is fully covered by a usage line, set `note` to `null`; keep it for false friends, confusables and common mistakes.
+  - `meaningTr` stays the short summary (tr2de front, drills); `senses` is what the back shows.
 - `grammarTr`: short Turkish grammar explanation where it really helps (word order of two-part conjunctions, verb position after `obwohl`, adjectival nouns, n-Deklination, haben/sein choice, declension like `denselben`). Show forms with a tiny example. Otherwise omit it (defaults to `null`). Grammar goes HERE, not in `note`.
 - `note`: only when it really matters: false friends (`aktuell` ≠ aktüel → "güncel"), confusables (`seit` vs `seid`), register (`umgangssprachlich`, `gehoben`), a common mistake (`eine Entscheidung machen` ✗). Otherwise `null`. One sentence, in Turkish.
 - `directions`: default `["de2tr", "tr2de"]`. Use only `["de2tr"]` for words the user only needs to recognize (very rare/literary words), and say so in the summary.
@@ -78,13 +85,14 @@ Cards are optimized for LEARNING, not translation. One thing to recall per card.
 - `createdAt`: today's date `YYYY-MM-DD`.
 
 ## What the card faces show (rendered by the app — do not duplicate)
-- de2tr front: headword with article/plural/Rektion/verb forms. Back: Turkish meaning + examples (with `tr`) + grammar + note.
-- tr2de front: `hintTr` + `meaningTr` + `cloze` (no other German). Back: full German headword + solved cloze with `clozeTr` + examples (with `tr`) + grammar + note.
+- de2tr front: headword with article/plural/Rektion/verb forms. Back: numbered `senses` (meaning, usage line, its examples) or, without senses, meaning + examples; the note is always visible; grammar, word family and grammar links fold into "Daha fazla".
+- tr2de front: `hintTr` + `meaningTr` + `cloze` (no other German). Back: full German headword + solved cloze with `clozeTr` + `senses` (or examples) + note, grammar folded.
 - `source`, `tags`, `id` are NOT shown to the user (only used for search and bookkeeping).
 
 ## Quality checklist before finishing
 - [ ] Lemma correct, gender/plural/verb forms double-checked (when unsure, say so instead of guessing).
 - [ ] No duplicate; existing notes enriched where appropriate.
 - [ ] tr2de has exactly one correct answer (hint + cloze).
+- [ ] `senses` with a usage line for every non-trivial note; every sense has an example.
 - [ ] `npm run validate` passes.
 - [ ] Short summary shown to the user (see `.claude/commands/add.md`).

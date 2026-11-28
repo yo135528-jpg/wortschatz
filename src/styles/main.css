@@ -356,6 +356,21 @@ main {
 .examples { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; text-align: left; }
 .examples li { background: var(--surface-2); border-radius: 10px; padding: 0.55rem 0.75rem; }
 .example-de { font-style: italic; }
+.senses { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; text-align: left; }
+.sense { display: grid; gap: 0.4rem; }
+.sense-meaning { font-size: 1.2rem; font-weight: 600; display: flex; gap: 0.5rem; align-items: baseline; }
+.sense-number {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.8rem;
+}
+.sense-usage { color: var(--muted); font-size: 0.9rem; }
 .cloze-solution { text-align: left; }
 .gap-answer {
   background: transparent;
