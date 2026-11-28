@@ -30,11 +30,13 @@ function headwordView(headword: Headword, size: 'large' | 'small'): HTMLElement 
   );
 }
 
-function examplesView(note: Note): HTMLElement {
+type Example = Note['examples'][number];
+
+function examplesView(examples: Example[]): HTMLElement {
   return h(
     'ul',
     { class: 'examples' },
-    ...note.examples.map((example) =>
+    ...examples.map((example) =>
       h(
         'li',
         {},
@@ -45,6 +47,40 @@ function examplesView(note: Note): HTMLElement {
       ),
     ),
   );
+}
+
+/**
+ * Meanings as numbered blocks, each with its usage line and its own examples, so every
+ * meaning comes with the context that shows it. Notes without senses keep the flat list.
+ */
+function meaningsView(note: Note, showMeaning: boolean): HTMLElement[] {
+  if (!note.senses) {
+    return [
+      showMeaning ? h('div', { class: 'meaning meaning-large', 'data-testid': 'meaning' }, note.meaningTr) : null,
+      examplesView(note.examples),
+    ].filter((part): part is HTMLElement => part !== null);
+  }
+  const numbered = note.senses.length > 1;
+  return [
+    h(
+      'ol',
+      { class: 'senses', 'data-testid': 'senses' },
+      ...note.senses.map((sense, index) =>
+        h(
+          'li',
+          { class: 'sense' },
+          h(
+            'div',
+            { class: 'sense-meaning' },
+            numbered && h('span', { class: 'sense-number' }, String(index + 1)),
+            h('span', {}, sense.meaningTr),
+          ),
+          sense.usageTr && h('div', { class: 'sense-usage' }, sense.usageTr),
+          examplesView(note.examples.filter((example) => example.sense === index + 1)),
+        ),
+      ),
+    ),
+  ];
 }
 
 /** tr2de back: the same gap sentence, solved, answers highlighted, with its translation. */
@@ -98,8 +134,8 @@ export function renderBack(note: Note, direction: Direction, family: VerbFamily 
       'div',
       { class: 'face-content' },
       headwordView(buildHeadword(note), 'small'),
-      h('div', { class: 'meaning meaning-large', 'data-testid': 'meaning' }, note.meaningTr),
-      examplesView(note),
+      ...meaningsView(note, true),
+      noteView(note),
       moreView(note, family, fold),
     );
   }
@@ -109,7 +145,8 @@ export function renderBack(note: Note, direction: Direction, family: VerbFamily 
     h('div', { class: 'meaning meaning-small' }, note.meaningTr),
     headwordView(buildHeadword(note), 'large'),
     clozeSolutionView(note),
-    examplesView(note),
+    ...meaningsView(note, false),
+    noteView(note),
     moreView(note, family, fold),
   );
 }
@@ -117,11 +154,11 @@ export function renderBack(note: Note, direction: Direction, family: VerbFamily 
 const MORE_KEY = 'wortschatz.card-more-open';
 
 /**
- * Grammar, notes, word family and grammar links fold into "Daha fazla", so the back shows the
+ * Grammar, word family and grammar links fold into "Daha fazla", so the back shows the
  * meaning and examples first. The open/closed choice is remembered on this device.
  */
 function moreView(note: Note, family: VerbFamily | null, fold: boolean): HTMLElement | null {
-  const parts = [grammarView(note), noteView(note), familyView(note, family), grammarLinks(note)].filter(
+  const parts = [grammarView(note), familyView(note, family), grammarLinks(note)].filter(
     (part): part is HTMLElement => part !== null,
   );
   if (parts.length === 0) return null;
@@ -132,7 +169,7 @@ function moreView(note: Note, family: VerbFamily | null, fold: boolean): HTMLEle
   } catch {
     // Storage blocked: start closed.
   }
-  const labels = [note.grammarTr && 'gramer', note.note && 'not', family && 'kelime ailesi'].filter(Boolean).join(' · ');
+  const labels = [note.grammarTr && 'gramer', family && 'kelime ailesi'].filter(Boolean).join(' · ');
   return h(
     'details',
     {

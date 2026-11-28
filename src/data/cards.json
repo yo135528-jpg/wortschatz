@@ -18386,18 +18386,47 @@
     "examples": [
       {
         "de": "Beschäftigen Sie sich mit der Frage: Was will der Text?",
-        "tr": "Şu soruyla ilgilenin: Metin ne anlatmak istiyor?",
-        "fromBook": true
-      },
-      {
-        "de": "Die Firma beschäftigt 62 Mitarbeiter.",
-        "tr": "Firma 62 kişi çalıştırıyor.",
-        "fromBook": false
+        "tr": "Şu soru üzerinde durun: Metin ne anlatmak istiyor?",
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Tina ist Journalistin und beschäftigt sich hauptsächlich mit Kulturpolitik.",
         "tr": "Tina gazeteci ve çoğunlukla kültür politikasıyla ilgileniyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Der Artikel beschäftigt sich mit dem Klimawandel.",
+        "tr": "Makale iklim değişikliğini ele alıyor.",
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Die Firma beschäftigt 62 Mitarbeiter.",
+        "tr": "Firma 62 kişi çalıştırıyor.",
+        "fromBook": false,
+        "sense": 2
+      },
+      {
+        "de": "Diese Frage beschäftigt mich schon seit Tagen.",
+        "tr": "Bu soru günlerdir aklımdan çıkmıyor.",
+        "fromBook": false,
+        "sense": 3
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şeyle) uğraşmak, ilgilenmek",
+        "usageTr": "sich beschäftigen mit + Dat: bir konuya zaman ve emek vermek. Öznesi metin ya da film olunca „bir konuyu ele almak“ demek."
+      },
+      {
+        "meaningTr": "istihdam etmek, çalıştırmak",
+        "usageTr": "Dönüşlü değil, öznesi firma ya da kurum: birine iş vermek."
+      },
+      {
+        "meaningTr": "(birinin) kafasını meşgul etmek",
+        "usageTr": "Dönüşlü değil, öznesi bir soru ya da sorun: birinin aklından çıkmamak."
       }
     ],
     "grammarTr": null,
@@ -27947,12 +27976,30 @@
       {
         "de": "Die Story wirkt an manchen Stellen übertrieben.",
         "tr": "Hikâye bazı yerlerde abartılı görünüyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Einige davon wirken auch für die Einheimischen auf den ersten Blick lächerlich.",
+        "tr": "Bunların bazıları yerlilere bile ilk bakışta gülünç geliyor.",
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Die Tablette wirkt nach etwa zwanzig Minuten.",
         "tr": "Hap yaklaşık yirmi dakika sonra etki ediyor.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(… gibi) görünmek, izlenim vermek",
+        "usageTr": "wirken + sıfat: birinin ya da bir şeyin dışarıya bıraktığı izlenim. scheinen'e yakın."
+      },
+      {
+        "meaningTr": "etki etmek, işe yaramak",
+        "usageTr": "İlaç, yöntem ya da önlem için: beklenen etkiyi göstermek."
       }
     ],
     "grammarTr": null,
@@ -49414,7 +49461,40 @@
       {
         "de": "Alles, was unter fünf Euro liegt, darf man behalten.",
         "tr": "Beş euronun altındaki her şeyi alıkoyabilirsiniz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Den Pullover kannst du behalten, er passt mir nicht mehr.",
+        "tr": "Kazak sende kalsın, bana artık olmuyor.",
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Vokabeln behalte ich besser, wenn ich sie im Kontext lerne.",
+        "tr": "Kelimeleri bağlam içinde öğrenince daha iyi aklımda tutuyorum.",
+        "fromBook": false,
+        "sense": 2
+      },
+      {
+        "de": "Kannst du das bitte für dich behalten?",
+        "tr": "Bunu lütfen kendine saklar mısın?",
+        "fromBook": false,
+        "sense": 3
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "kendinde tutmak, geri vermemek",
+        "usageTr": "Bir eşyayı ya da parayı vermemek, ona sahip olmaya devam etmek."
+      },
+      {
+        "meaningTr": "aklında tutmak, unutmamak",
+        "usageTr": "Bilgi, isim, kelime için: öğrendiğini hafızada tutmak."
+      },
+      {
+        "meaningTr": "(bir şeyi) kendine saklamak, kimseye söylememek",
+        "usageTr": "etwas für sich behalten: bir sırrı ya da bilgiyi paylaşmamak."
       }
     ],
     "grammarTr": "Düzensiz: behalten – behielt – behalten; er behält.",
