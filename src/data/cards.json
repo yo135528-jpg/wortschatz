@@ -36060,16 +36060,24 @@
       {
         "de": "Die großen Gegner und Konkurrenten im Tennis, Roger Lederer und Ramon Madal, haben anscheinend Freundschaft geschlossen.",
         "tr": "Tenisin iki büyük rakibi Roger Lederer ve Ramon Madal anlaşılan dost olmuş.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Die Frage ist aber, ob man im Internet wirklich Freundschaft schließen kann.",
         "tr": "Ama asıl soru, internette gerçekten arkadaşlık kurulup kurulamayacağı.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(biriyle) dost olmak, arkadaşlık kurmak",
+        "usageTr": "Süreç: mit + Dat Freundschaft schließen; durum: befreundet sein."
       }
     ],
     "grammarTr": null,
-    "note": "Süreç: Freundschaft schließen; durum: befreundet sein mit + Dat.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36107,11 +36115,28 @@
       {
         "de": "Die meisten jungen Paare kommen im Alter zwischen 19 und 22 Jahren zusammen.",
         "tr": "Genç çiftlerin çoğu 19 ile 22 yaşları arasında bir araya geliyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "An Weihnachten kommt die ganze Familie zusammen.",
+        "tr": "Noel'de bütün aile bir araya geliyor.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sevgili olmak, çıkmaya başlamak",
+        "usageTr": "mit + Dat zusammenkommen; durum: zusammen sein."
+      },
+      {
+        "meaningTr": "bir araya gelmek",
+        "usageTr": "Toplanmak: Die Familie kommt an Weihnachten zusammen."
       }
     ],
     "grammarTr": null,
-    "note": "Süreç: zusammenkommen; durum: zusammen sein mit + Dat (biriyle birlikte olmak).",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36141,7 +36166,20 @@
       {
         "de": "Königin Sibylle will sich angeblich von ihrem Mann Ricardo scheiden lassen.",
         "tr": "Kraliçe Sibylle'nin kocası Ricardo'dan boşanmak istediği söyleniyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Nach 15 Jahren Ehe haben sie sich scheiden lassen.",
+        "tr": "15 yıllık evlilikten sonra boşandılar.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(birinden) boşanmak",
+        "usageTr": "sich von + Dat scheiden lassen; durum: geschieden sein. die Scheidung."
       }
     ],
     "grammarTr": "Perfekt: Sie hat sich scheiden lassen (lassen değişmez). Durum: geschieden sein.",
@@ -36179,11 +36217,24 @@
       {
         "de": "Angelika Lolie lebt seit zwei Monaten von ihrem Mann getrennt.",
         "tr": "Angelika Lolie iki aydır kocasından ayrı yaşıyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Zahlen Sie getrennt oder zusammen?",
+        "tr": "Ayrı mı ödeyeceksiniz, birlikte mi?",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "ayrı, ayrılmış",
+        "usageTr": "Durum: getrennt leben / sein; süreç: sich trennen. Restoranda: Getrennt oder zusammen?"
       }
     ],
     "grammarTr": null,
-    "note": "Süreç: sich trennen von + Dat; durum: getrennt sein / getrennt leben. Restoranda: Getrennt oder zusammen?",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36217,11 +36268,24 @@
       {
         "de": "Jetzt gibt es Streit um die Kinder!",
         "tr": "Şimdi de çocuklar yüzünden kavga var!",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich habe keine Lust auf Streit.",
+        "tr": "Kavga etmeye hiç niyetim yok.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "kavga, tartışma",
+        "usageTr": "Streit um + Akk / über + Akk; Streit mit + Dat haben. Fiil: (sich) streiten."
       }
     ],
     "grammarTr": null,
-    "note": "Fiil: (sich) streiten. Streit haben mit + Dat = biriyle kavgalı olmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36283,16 +36347,28 @@
       {
         "de": "Das Paar hat bereits ein gemeinsames Kind.",
         "tr": "Çiftin şimdiden ortak bir çocuğu var.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Neuerdings spielen sie gemeinsam Golf.",
         "tr": "Son zamanlarda birlikte golf oynuyorlar.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "ortak",
+        "usageTr": "Paylaşılan: ein gemeinsames Kind; etwas gemeinsam haben = ortak yanı olmak."
+      },
+      {
+        "meaningTr": "birlikte",
+        "usageTr": "Zarf: gemeinsam essen / spielen."
       }
     ],
     "grammarTr": null,
-    "note": "die Gemeinsamkeit = ortak nokta. etwas gemeinsam haben = ortak bir yanı olmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36321,11 +36397,24 @@
       {
         "de": "Die großen Gegner und Konkurrenten im Tennis, Roger Lederer und Ramon Madal, haben anscheinend Freundschaft geschlossen.",
         "tr": "Tenisin iki büyük rakibi Roger Lederer ve Ramon Madal anlaşılan dost olmuş.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Er ist ein Gegner der Atomkraft.",
+        "tr": "Nükleer enerjiye karşı biri.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "rakip; karşıt",
+        "usageTr": "Maçta, tartışmada karşı taraf; Konkurrent ise aynı hedef için yarışan."
       }
     ],
     "grammarTr": null,
-    "note": "Gegner = karşı taraf (maç, tartışma); Konkurrent = aynı hedef için yarışan rakip.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36354,11 +36443,18 @@
       {
         "de": "Die großen Gegner und Konkurrenten im Tennis, Roger Lederer und Ramon Madal, haben anscheinend Freundschaft geschlossen.",
         "tr": "Tenisin iki büyük rakibi Roger Lederer ve Ramon Madal anlaşılan dost olmuş.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "rakip (aynı hedef için yarışan)",
+        "usageTr": "İş ya da sporda rakip; die Konkurrenz = rekabet, rakipler."
       }
     ],
     "grammarTr": "n-Deklination: den / dem / des Konkurrenten.",
-    "note": "die Konkurrenz = rekabet; rakipler.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36383,11 +36479,18 @@
       {
         "de": "Die großen Gegner und Konkurrenten im Tennis, Roger Lederer und Ramon Madal, haben anscheinend Freundschaft geschlossen.",
         "tr": "Tenisin iki büyük rakibi Roger Lederer ve Ramon Madal anlaşılan dost olmuş.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "görünüşe göre, anlaşılan",
+        "usageTr": "Büyük ihtimalle öyle; scheinbar ise öyle görünüyor ama aslında değil."
       }
     ],
     "grammarTr": null,
-    "note": "anscheinend = büyük ihtimalle öyle; scheinbar = öyle görünüyor ama aslında değil.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36412,11 +36515,18 @@
       {
         "de": "Neuerdings spielen sie gemeinsam Golf.",
         "tr": "Son zamanlarda birlikte golf oynuyorlar.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "son zamanlarda, bu aralar",
+        "usageTr": "Eskiden olmayan yeni bir durum ya da alışkanlık."
       }
     ],
     "grammarTr": null,
-    "note": "Eskiden öyle olmayan yeni bir alışkanlık / durum için; in letzter Zeit daha geneldir.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36441,11 +36551,24 @@
       {
         "de": "Königin Sibylle will sich angeblich von ihrem Mann Ricardo scheiden lassen.",
         "tr": "Kraliçe Sibylle'nin kocası Ricardo'dan boşanmak istediği söyleniyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Er war angeblich krank, aber ich habe ihn im Kino gesehen.",
+        "tr": "Güya hastaymış ama onu sinemada gördüm.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "güya, söylendiğine göre",
+        "usageTr": "Konuşan bilgiden emin değil ya da şüpheli; sıfat: der angebliche Täter."
       }
     ],
     "grammarTr": null,
-    "note": "Konuşan kişi bilgiden emin değil ya da şüpheli; sıfat olarak: der angebliche Täter (sözde fail).",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36474,11 +36597,18 @@
       {
         "de": "Die vielen Affären des Regenten belasten die Ehe zu sehr.",
         "tr": "Hükümdarın sayısız kaçamağı evliliği fazlasıyla yıpratıyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "kaçamak, gizli ilişki; skandal",
+        "usageTr": "eine Affäre mit + Dat haben; siyasette: skandal."
       }
     ],
     "grammarTr": null,
-    "note": "eine Affäre haben mit + Dat = biriyle ilişkisi olmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36542,16 +36672,24 @@
       {
         "de": "Die vielen Affären des Regenten belasten die Ehe zu sehr.",
         "tr": "Hükümdarın sayısız kaçamağı evliliği fazlasıyla yıpratıyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Die Trennung seiner Eltern hat ihn sehr belastet.",
         "tr": "Anne babasının ayrılığı onu çok yıprattı.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "yıpratmak, yük olmak",
+        "usageTr": "Ruhen ya da maddi olarak zorlamak; die Belastung = yük. Karşıtı: entlasten."
       }
     ],
     "grammarTr": null,
-    "note": "die Belastung = yük, baskı. Zıttı: entlasten (yükünü hafifletmek).",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36576,11 +36714,18 @@
       {
         "de": "Die Sängerin Nena Müller-Landshut ist nach eigenen Angaben frisch verliebt.",
         "tr": "Şarkıcı Nena Müller-Landshut kendi açıklamasına göre yeni âşık olmuş.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "kendi açıklamasına göre",
+        "usageTr": "Haber dilinde kaynak: nach Angaben der Polizei = polisin verdiği bilgiye göre."
       }
     ],
     "grammarTr": null,
-    "note": "nach Angaben der Polizei = polisin verdiği bilgiye göre.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36609,7 +36754,14 @@
       {
         "de": "Wer der Glückliche ist, wollte sie der Presse allerdings noch nicht verraten.",
         "tr": "Ancak o şanslı kişinin kim olduğunu basına henüz söylemek istemedi.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "şanslı kişi, talihli",
+        "usageTr": "Sıfattan isim: der / die Glückliche."
       }
     ],
     "grammarTr": "Sıfat gibi çekilir: der Glückliche, ein Glücklicher; kadın: die Glückliche.",
@@ -36683,11 +36835,28 @@
       {
         "de": "Wer der Glückliche ist, wollte sie der Presse allerdings noch nicht verraten.",
         "tr": "Ancak o şanslı kişinin kim olduğunu basına henüz söylemek istemedi.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Er hat seine Freunde verraten.",
+        "tr": "Arkadaşlarına ihanet etti.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(sır) söylemek, açık etmek",
+        "usageTr": "jemandem etwas verraten: bir sırrı ya da sürprizi söylemek."
+      },
+      {
+        "meaningTr": "ihanet etmek",
+        "usageTr": "jemanden verraten; der Verrat = ihanet."
       }
     ],
     "grammarTr": "jemandem (Dat) etwas (Akk) verraten: Sie verrät der Presse den Namen nicht.",
-    "note": "der Verrat = ihanet; der Verräter = hain.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36749,7 +36918,20 @@
       {
         "de": "Rekordverdächtig! Der attraktive Fernsehmoderator Michael Kranz ist schon zum vierten Mal verlobt, hat sich aber noch nie „getraut“!",
         "tr": "Rekora aday! Yakışıklı televizyon sunucusu Michael Kranz dördüncü kez nişanlandı ama bugüne kadar bir kez bile „cesaret edip nikâh masasına oturmadı“!",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Die Firma bietet ein attraktives Gehalt.",
+        "tr": "Firma cazip bir maaş sunuyor.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "çekici, cazip",
+        "usageTr": "Kişi için yakışıklı / güzel; teklif için cazip: ein attraktives Angebot."
       }
     ],
     "grammarTr": null,
@@ -36818,11 +37000,38 @@
       {
         "de": "Rekordverdächtig! Der attraktive Fernsehmoderator Michael Kranz ist schon zum vierten Mal verlobt, hat sich aber noch nie „getraut“!",
         "tr": "Rekora aday! Yakışıklı televizyon sunucusu Michael Kranz dördüncü kez nişanlandı ama bugüne kadar bir kez bile „cesaret edip nikâh masasına oturmadı“!",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich traue mich nicht, ihn anzusprechen.",
+        "tr": "Onunla konuşmaya cesaret edemiyorum.",
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Ich traue ihm nicht.",
+        "tr": "Ona güvenmiyorum.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "cesaret etmek",
+        "usageTr": "sich trauen, … zu …: bir şeyi yapmaya cesaret etmek."
+      },
+      {
+        "meaningTr": "(birine) güvenmek",
+        "usageTr": "jemandem trauen (Dativ)."
+      },
+      {
+        "meaningTr": "nikâh kıymak",
+        "usageTr": "ein Paar trauen; sich trauen lassen = evlenmek."
       }
     ],
     "grammarTr": null,
-    "note": "Kitaptaki kelime oyunu: ein Paar trauen = nikâhını kıymak, sich trauen lassen = evlenmek. jemandem trauen (Dat) = birine güvenmek.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36852,11 +37061,24 @@
       {
         "de": "Immer mehr junge Menschen unter 18 wünschen sich laut einer Umfrage eine feste Beziehung.",
         "tr": "Bir ankete göre 18 yaşın altındaki gençler arasında ciddi bir ilişki isteyenlerin sayısı giderek artıyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Laut Wetterbericht soll es morgen regnen.",
+        "tr": "Hava durumuna göre yarın yağmur yağacakmış.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "…-e göre (kaynak)",
+        "usageTr": "Haber dili: laut + Dat / Gen (laut einer Umfrage). Sıfat laut (gürültülü) ile karıştırma."
       }
     ],
     "grammarTr": null,
-    "note": "Resmî / haber dili; sıfat laut (gürültülü) ile karıştırma. Eş anlamlı: nach + Dat, … zufolge.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -36888,7 +37110,20 @@
       {
         "de": "Immer mehr junge Menschen unter 18 wünschen sich laut einer Umfrage eine feste Beziehung.",
         "tr": "Bir ankete göre 18 yaşın altındaki gençler arasında ciddi bir ilişki isteyenlerin sayısı giderek artıyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich wünsche dir alles Gute zum Geburtstag!",
+        "tr": "Doğum günün kutlu olsun, her şeyin en iyisini dilerim!",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "istemek, dilemek",
+        "usageTr": "sich (Dat) etwas wünschen: kendisi için istemek; jemandem etwas wünschen: birine dilemek."
       }
     ],
     "grammarTr": "Dönüşlü zamir Dativ: ich wünsche mir, du wünschst dir. Dönüşsüz: jemandem etwas wünschen (Ich wünsche dir viel Glück).",
@@ -36922,11 +37157,18 @@
       {
         "de": "Die meisten jungen Paare kommen im Alter zwischen 19 und 22 Jahren zusammen.",
         "tr": "Genç çiftlerin çoğu 19 ile 22 yaşları arasında bir araya geliyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "… yaşında",
+        "usageTr": "im Alter von 18 Jahren; im Alter zwischen … und …. Tek başına im Alter = yaşlılıkta."
       }
     ],
     "grammarTr": null,
-    "note": "im Alter zwischen … und … Jahren = … ile … yaşları arasında. Tek başına im Alter = yaşlılıkta.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -37030,11 +37272,24 @@
       {
         "de": "Achten Sie darauf, ob es sich um einen Prozess oder einen Zustand handelt.",
         "tr": "Bir süreç mi yoksa bir durum mu söz konusu, buna dikkat edin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Achte bitte darauf, dass die Tür zu ist.",
+        "tr": "Lütfen kapının kapalı olmasına dikkat et.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şeye) dikkat etmek, özen göstermek",
+        "usageTr": "auf + Akk achten; darauf achten, dass / ob …"
       }
     ],
     "grammarTr": "Yan cümleden önce darauf: Achten Sie darauf, dass … / ob …",
-    "note": "aufpassen auf + Akk = göz kulak olmak; achten auf = özen göstermek, dikkate almak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -37063,11 +37318,28 @@
       {
         "de": "Achten Sie darauf, ob es sich um einen Prozess oder einen Zustand handelt.",
         "tr": "Bir süreç mi yoksa bir durum mu söz konusu, buna dikkat edin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Sie hat den Prozess gegen ihren Arbeitgeber gewonnen.",
+        "tr": "İşverenine karşı açtığı davayı kazandı.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "süreç",
+        "usageTr": "Bir şeyin olma süreci; gramerde Zustand'ın karşıtı."
+      },
+      {
+        "meaningTr": "dava",
+        "usageTr": "Mahkemedeki dava: einen Prozess gewinnen / verlieren."
       }
     ],
     "grammarTr": null,
-    "note": "Gramerde: Prozess (olan şey: sich verlieben) ↔ Zustand (durum: verliebt sein).",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -37097,11 +37369,24 @@
       {
         "de": "Achten Sie darauf, ob es sich um einen Prozess oder einen Zustand handelt.",
         "tr": "Bir süreç mi yoksa bir durum mu söz konusu, buna dikkat edin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Bei dem Fehler handelt es sich um ein Missverständnis.",
+        "tr": "Hata bir yanlış anlamadan ibaret.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "… söz konusu",
+        "usageTr": "Konuyu belirtir: Es handelt sich um ein Missverständnis. handeln von = (kitap, film) … hakkında olmak."
       }
     ],
     "grammarTr": "Özne her zaman es; neyin söz konusu olduğu bei + Dat ile verilir: Bei dem Mann handelt es sich um meinen Chef.",
-    "note": "handeln von + Dat = (kitap, film) … hakkında olmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -37130,11 +37415,18 @@
       {
         "de": "Ergänzen Sie dann die Lücken.",
         "tr": "Sonra boşlukları doldurun.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "boşluk; eksik",
+        "usageTr": "Metinde boşluk (Lückentext) ya da bilgi eksiği (Wissenslücke)."
       }
     ],
     "grammarTr": null,
-    "note": "der Lückentext = boşluk doldurmalı metin; die Wissenslücke = bilgi eksiği.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -37199,11 +37491,34 @@
       {
         "de": "„Freundschaft: Beginnen, verbessern, gestalten …“",
         "tr": "„Dostluk: Başlamak, geliştirmek, biçimlendirmek …“",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Mein Deutsch hat sich stark verbessert.",
+        "tr": "Almancam çok gelişti.",
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Die Lehrerin verbessert unsere Fehler.",
+        "tr": "Öğretmen hatalarımızı düzeltiyor.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "iyileştirmek, geliştirmek",
+        "usageTr": "sich verbessern = daha iyi olmak: Mein Deutsch hat sich verbessert."
+      },
+      {
+        "meaningTr": "düzeltmek",
+        "usageTr": "Bir hatayı düzeltmek: Fehler verbessern."
       }
     ],
     "grammarTr": null,
-    "note": "sich verbessern = kendini geliştirmek, daha iyi hale gelmek. die Verbesserung = iyileşme; düzeltme.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -37260,11 +37575,18 @@
       {
         "de": "Menschen mit guten Freunden sind liebesfähiger und wählen den richtigen Partner mit Ruhe und Bedacht.",
         "tr": "İyi arkadaşları olan insanlar sevmeyi daha iyi biliyor ve doğru partneri acele etmeden, düşünerek seçiyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "düşünerek, özenle",
+        "usageTr": "Resmî; günlük dilde überlegt, vorsichtig."
       }
     ],
     "grammarTr": null,
-    "note": "gehoben. Günlük dilde: überlegt, vorsichtig.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -37294,7 +37616,14 @@
       {
         "de": "Wir haben bei Dr. Krüger nachgefragt, was es damit genau auf sich hat.",
         "tr": "Dr. Krüger'e bunun tam olarak ne anlama geldiğini sorduk.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "Bunun aslı ne?",
+        "usageTr": "Bir şeyin arkasındaki açıklamayı sormak; dolaylı: was es damit auf sich hat."
       }
     ],
     "grammarTr": "es hat etwas auf sich mit + Dat; yan cümlede fiil sonda: …, was es damit auf sich hat.",
@@ -37330,16 +37659,28 @@
       {
         "de": "Wie definieren Sie Freundschaft und was zeichnet einen besten Freund eigentlich aus?",
         "tr": "Dostluğu nasıl tanımlıyorsunuz ve en iyi arkadaşı aslında ne farklı kılar?",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Der Film wurde mit dem Deutschen Filmpreis ausgezeichnet.",
         "tr": "Film Alman Film Ödülü ile ödüllendirildi.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(birini) farklı kılmak",
+        "usageTr": "Bir kişinin ya da şeyin belirgin özelliği olmak: Was zeichnet ihn aus?"
+      },
+      {
+        "meaningTr": "ödüllendirmek",
+        "usageTr": "mit einem Preis auszeichnen; ausgezeichnet = mükemmel."
       }
     ],
     "grammarTr": null,
-    "note": "Partizip ausgezeichnet sıfat olarak \"mükemmel\" demektir: Das Essen war ausgezeichnet.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -37369,11 +37710,18 @@
       {
         "de": "Welchen Rat geben Sie Singles auf Partnersuche?",
         "tr": "Partner arayan bekârlara ne tavsiye edersiniz?",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "partner arayışı",
+        "usageTr": "auf Partnersuche sein = partner arıyor olmak."
       }
     ],
     "grammarTr": null,
-    "note": "auf Partnersuche sein = partner arıyor olmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -37406,12 +37754,20 @@
       {
         "de": "Sie behaupten, nur durch intensive Freundschaften kann die Liebe gelingen.",
         "tr": "Aşkın ancak yoğun dostluklar sayesinde yürüyebileceğini iddia ediyorsunuz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Sie behauptet, sie habe das Geld zurückgegeben.",
         "tr": "Parayı geri verdiğini iddia ediyor.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "iddia etmek, öne sürmek",
+        "usageTr": "Kanıtı olmadan bir şey söylemek; ardından dass ya da Konjunktiv I."
       }
     ],
     "grammarTr": null,
@@ -37453,17 +37809,36 @@
       {
         "de": "Sie behaupten, nur durch intensive Freundschaften kann die Liebe gelingen.",
         "tr": "Aşkın ancak yoğun dostluklar sayesinde yürüyebileceğini iddia ediyorsunuz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Aber sie gelingt vor allem dann, wenn sie auf einer freundschaftlichen Basis aufbaut.",
         "tr": "Ama özellikle dostluk temeline dayandığında başarılı olur.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Der Kuchen ist dir wirklich gut gelungen.",
         "tr": "Pasta gerçekten çok güzel olmuş.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 2
+      },
+      {
+        "de": "Endlich ist es mir gelungen, ihn zu erreichen.",
+        "tr": "Sonunda ona ulaşmayı başardım.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "başarılı olmak, yolunda gitmek",
+        "usageTr": "Öznesi iş ya da şey: Das Projekt gelingt; sein ile."
+      },
+      {
+        "meaningTr": "(birinin) başarması",
+        "usageTr": "jemandem gelingt etwas (Dativ): Es ist mir gelungen, … zu …"
       }
     ],
     "grammarTr": "Başaran kişi özne değil Dativ'dir: Es gelingt mir, … zu … (… yapmayı başarıyorum). Perfekt sein ile: Es ist mir gelungen.",
@@ -37500,7 +37875,14 @@
       {
         "de": "Man ist durch sie sozial genügend stabilisiert und kann selbstbewusster einen Partner suchen.",
         "tr": "Onlar sayesinde sosyal açıdan yeterince sağlam durursunuz ve partner ararken kendinize daha çok güvenirsiniz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sağlamlaştırmak, dengelemek",
+        "usageTr": "Bir durumu, kişiyi, ekonomiyi daha sağlam hale getirmek."
       }
     ],
     "grammarTr": null,
@@ -37530,11 +37912,18 @@
       {
         "de": "Man ist durch sie sozial genügend stabilisiert und kann selbstbewusster einen Partner suchen.",
         "tr": "Onlar sayesinde sosyal açıdan yeterince sağlam durursunuz ve partner ararken kendinize daha çok güvenirsiniz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "yeterince, yeterli",
+        "usageTr": "genug ile aynı; ama isimden önce çekimlenir: genügende Zeit."
       }
     ],
     "grammarTr": null,
-    "note": "genug ile aynı anlamda, ama genügend ismin önünde de çekimlenir: genügende Zeit.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -37564,7 +37953,14 @@
       {
         "de": "Man ist durch sie sozial genügend stabilisiert und kann selbstbewusster einen Partner suchen.",
         "tr": "Onlar sayesinde sosyal açıdan yeterince sağlam durursunuz ve partner ararken kendinize daha çok güvenirsiniz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "kendine güvenen, özgüvenli",
+        "usageTr": "das Selbstbewusstsein = özgüven."
       }
     ],
     "grammarTr": null,
@@ -37603,7 +37999,14 @@
       {
         "de": "Zudem ist es wichtig, über seine Erlebnisse bei der Partnersuche und die schrittweise Annäherung an einen neuen Menschen mit guten Freunden zu reden.",
         "tr": "Ayrıca partner ararken yaşadıklarınızı ve yeni biriyle adım adım yakınlaşmanızı iyi arkadaşlarınızla konuşmanız önemli.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "yakınlaşma",
+        "usageTr": "die Annäherung an + Akk; fiil: sich annähern."
       }
     ],
     "grammarTr": null,
@@ -37633,7 +38036,14 @@
       {
         "de": "Zudem ist es wichtig, über seine Erlebnisse bei der Partnersuche und die schrittweise Annäherung an einen neuen Menschen mit guten Freunden zu reden.",
         "tr": "Ayrıca partner ararken yaşadıklarınızı ve yeni biriyle adım adım yakınlaşmanızı iyi arkadaşlarınızla konuşmanız önemli.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "adım adım, yavaş yavaş",
+        "usageTr": "Schritt für Schritt ile aynı; sıfat olarak da."
       }
     ],
     "grammarTr": null,
@@ -37675,12 +38085,20 @@
       {
         "de": "Und der Partner muss einem nicht alles bieten, wenn man sich nicht nur auf eine Person beschränkt.",
         "tr": "Kendinizi tek bir kişiyle sınırlamazsanız partnerinizin size her şeyi sunması da gerekmez.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Die Teilnehmerzahl ist auf 20 Personen beschränkt.",
         "tr": "Katılımcı sayısı 20 kişiyle sınırlı.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sınırlamak",
+        "usageTr": "etwas auf + Akk beschränken; sich auf + Akk beschränken = kendini bir şeyle sınırlamak."
       }
     ],
     "grammarTr": null,
@@ -37710,7 +38128,14 @@
       {
         "de": "Außerdem kann man den Partner dank anderer Freundschaften auch einmal in Ruhe lassen.",
         "tr": "Üstelik başka dostluklarınız sayesinde partnerinizi arada bir kendi hâline de bırakabilirsiniz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(birini) rahat bırakmak",
+        "usageTr": "Birini rahatsız etmemek; emir: Lass mich in Ruhe!"
       }
     ],
     "grammarTr": null,
@@ -37747,7 +38172,20 @@
       {
         "de": "Man ist, gestärkt durch die Freunde, wieder in der Lage, auf ihn zuzugehen.",
         "tr": "Arkadaşlarınızdan güç alarak ona yeniden yaklaşabilecek duruma gelirsiniz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Sport stärkt das Immunsystem.",
+        "tr": "Spor bağışıklık sistemini güçlendirir.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "güçlendirmek",
+        "usageTr": "Kişiyi, bağışıklığı, güveni güçlendirmek. Karşıtı: schwächen."
       }
     ],
     "grammarTr": null,
@@ -37777,7 +38215,20 @@
       {
         "de": "Man ist, gestärkt durch die Freunde, wieder in der Lage, auf ihn zuzugehen.",
         "tr": "Arkadaşlarınızdan güç alarak ona yeniden yaklaşabilecek duruma gelirsiniz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Nach dem Unfall war er nicht in der Lage zu arbeiten.",
+        "tr": "Kazadan sonra çalışabilecek durumda değildi.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şeyi yapabilecek) durumda olmak",
+        "usageTr": "in der Lage sein, … zu …: -ebilmek; resmî."
       }
     ],
     "grammarTr": "in der Lage sein, etwas zu tun: arkasından zu-Infinitiv gelir.",
@@ -37819,7 +38270,14 @@
       {
         "de": "Man ist, gestärkt durch die Freunde, wieder in der Lage, auf ihn zuzugehen.",
         "tr": "Arkadaşlarınızdan güç alarak ona yeniden yaklaşabilecek duruma gelirsiniz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(birine) yaklaşmak, ilk adımı atmak",
+        "usageTr": "auf + Akk zugehen: barışmak ya da tanışmak için birine gitmek."
       }
     ],
     "grammarTr": null,
@@ -37887,11 +38345,18 @@
       {
         "de": "Diese Balance von Nähe und Distanz ist der Kern der Liebe.",
         "tr": "Yakınlık ile mesafe arasındaki bu denge aşkın özüdür.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "mesafe, uzaklık",
+        "usageTr": "Duygusal ya da fiziksel mesafe: Distanz halten / wahren."
       }
     ],
     "grammarTr": null,
-    "note": "Distanz wahren/halten = mesafeyi korumak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -37921,7 +38386,14 @@
       {
         "de": "Diese Balance von Nähe und Distanz ist der Kern der Liebe.",
         "tr": "Yakınlık ile mesafe arasındaki bu denge aşkın özüdür.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "öz, çekirdek",
+        "usageTr": "Bir meselenin özü: der Kern des Problems; meyve çekirdeği."
       }
     ],
     "grammarTr": null,
@@ -37994,7 +38466,14 @@
       {
         "de": "Durch Freundschaften hat man ein soziales Netz, ist nicht zu sehr vom Partner abhängig und das ist natürlich besonders bei Trennungen wichtig.",
         "tr": "Dostluklar sayesinde bir sosyal çevreniz olur, partnerinize fazla bağımlı kalmazsınız; bu da özellikle ayrılıklarda çok önemlidir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "ağ; sosyal çevre",
+        "usageTr": "ein soziales Netz; internet: im Netz."
       }
     ],
     "grammarTr": null,
@@ -38033,7 +38512,24 @@
       {
         "de": "Durch Freundschaften hat man ein soziales Netz, ist nicht zu sehr vom Partner abhängig und das ist natürlich besonders bei Trennungen wichtig.",
         "tr": "Dostluklar sayesinde bir sosyal çevreniz olur, partnerinize fazla bağımlı kalmazsınız; bu da özellikle ayrılıklarda çok önemlidir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ob wir fahren, ist vom Wetter abhängig.",
+        "tr": "Gidip gitmeyeceğimiz havaya bağlı.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "bağımlı",
+        "usageTr": "von + Dat abhängig sein: birine ya da bir maddeye bağımlı."
+      },
+      {
+        "meaningTr": "(bir şeye) bağlı",
+        "usageTr": "Es ist abhängig vom Wetter = havaya bağlı."
       }
     ],
     "grammarTr": null,
@@ -38067,11 +38563,18 @@
       {
         "de": "Durch Freundschaften hat man ein soziales Netz, ist nicht zu sehr vom Partner abhängig und das ist natürlich besonders bei Trennungen wichtig.",
         "tr": "Dostluklar sayesinde bir sosyal çevreniz olur, partnerinize fazla bağımlı kalmazsınız; bu da özellikle ayrılıklarda çok önemlidir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "ayrılık, ayrılma",
+        "usageTr": "sich trennen von → die Trennung; ayrıştırma: Mülltrennung."
       }
     ],
     "grammarTr": null,
-    "note": "sich trennen von + Dat (süreç) → die Trennung (isim).",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -38101,7 +38604,14 @@
       {
         "de": "Eine Freundschaft ist eine intensive, leidenschaftliche Beziehung, in der man auch über seine Ängste, Schwächen und peinliche Situationen sprechen kann.",
         "tr": "Dostluk, korkularınızı, zaaflarınızı ve utandığınız durumları da konuşabildiğiniz yoğun ve tutkulu bir ilişkidir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "tutkulu",
+        "usageTr": "Büyük istek ve duyguyla: ein leidenschaftlicher Koch."
       }
     ],
     "grammarTr": null,
@@ -38140,11 +38650,24 @@
       {
         "de": "Eine Freundschaft ist eine intensive, leidenschaftliche Beziehung, in der man auch über seine Ängste, Schwächen und peinliche Situationen sprechen kann.",
         "tr": "Dostluk, korkularınızı, zaaflarınızı ve utandığınız durumları da konuşabildiğiniz yoğun ve tutkulu bir ilişkidir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich habe eine Schwäche für Schokolade.",
+        "tr": "Çikolataya zaafım var.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "zayıflık, zaaf",
+        "usageTr": "Stärken und Schwächen; eine Schwäche für + Akk haben = bir şeye zaafı olmak."
       }
     ],
     "grammarTr": null,
-    "note": "eine Schwäche für etwas haben = bir şeye zaafı olmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -38174,11 +38697,24 @@
       {
         "de": "Eine Freundschaft ist eine intensive, leidenschaftliche Beziehung, in der man auch über seine Ängste, Schwächen und peinliche Situationen sprechen kann.",
         "tr": "Dostluk, korkularınızı, zaaflarınızı ve utandığınız durumları da konuşabildiğiniz yoğun ve tutkulu bir ilişkidir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Es war mir total peinlich, dass ich seinen Namen vergessen hatte.",
+        "tr": "Adını unutmuş olmam beni çok utandırdı.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "utandırıcı, mahcup edici",
+        "usageTr": "Kişi Dativ'de: Das ist mir peinlich = Bundan utanıyorum."
       }
     ],
     "grammarTr": null,
-    "note": "Mir ist das peinlich = bundan utanıyorum; kişi Dativ'de.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -38208,11 +38744,18 @@
       {
         "de": "Die Verlässlichkeit ist das Hauptmerkmal einer wirklich guten Freundschaft.",
         "tr": "Güvenilirlik, gerçekten iyi bir dostluğun en temel özelliğidir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "güvenilirlik",
+        "usageTr": "sich verlassen auf → verlässlich → die Verlässlichkeit; eş anlamlı: Zuverlässigkeit."
       }
     ],
     "grammarTr": null,
-    "note": "sich verlassen auf + Akk → verlässlich → die Verlässlichkeit.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -38276,11 +38819,18 @@
       {
         "de": "Es ist eine tiefe Innigkeit vorhanden.",
         "tr": "Aranızda derin bir içtenlik vardır.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "içtenlik, derin yakınlık",
+        "usageTr": "Resmî ve edebî; günlük dilde Nähe ya da Vertrautheit."
       }
     ],
     "grammarTr": null,
-    "note": "gehoben; günlük dilde daha çok Nähe ya da Vertrautheit denir.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -38310,7 +38860,20 @@
       {
         "de": "Es ist eine tiefe Innigkeit vorhanden.",
         "tr": "Aranızda derin bir içtenlik vardır.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Im Hotel ist kein Parkplatz vorhanden.",
+        "tr": "Otelde otopark yok.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "mevcut, var olan",
+        "usageTr": "Resmî: vorhanden sein = bulunmak; die vorhandenen Mittel = eldeki imkânlar."
       }
     ],
     "grammarTr": null,
@@ -38347,11 +38910,18 @@
       {
         "de": "Ein Philosoph hat einmal gemeint, dass man mit einem guten Freund auch schweigen kann.",
         "tr": "Bir filozof bir keresinde, iyi bir arkadaşla birlikte susabileceğinizi söylemiş.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "susmak, sessiz kalmak",
+        "usageTr": "Konuşmamak; verschweigen ise bir şeyi saklamak."
       }
     ],
     "grammarTr": null,
-    "note": "schweigen (susmak) ≠ verschweigen (bir şeyi saklamak).",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -38382,7 +38952,14 @@
       {
         "de": "Wir brauchen in jedem Lebensabschnitt viele Menschen, denen wir uns eng verbunden fühlen.",
         "tr": "Hayatın her döneminde kendimizi yakın hissettiğimiz birçok insana ihtiyaç duyarız.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "kendini (birine) yakın hissetmek",
+        "usageTr": "Dativ ile: sich jemandem eng verbunden fühlen."
       }
     ],
     "grammarTr": null,
@@ -38453,7 +39030,20 @@
       {
         "de": "Und Liebesbeziehungen reichen dazu nicht aus.",
         "tr": "Aşk ilişkileri de bunun için yetmez.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Die Zeit hat leider nicht ausgereicht.",
+        "tr": "Zaman maalesef yetmedi.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "yetmek, yeterli olmak",
+        "usageTr": "reichen'in daha resmî hali; für + Akk / zu + Dat ausreichen."
       }
     ],
     "grammarTr": null,
@@ -38490,12 +39080,20 @@
       {
         "de": "Wir überfordern die Liebe, wenn wir keine Freundschaften haben.",
         "tr": "Dostluklarımız olmazsa aşka kaldıramayacağı bir yük bindiririz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Mit der neuen Stelle fühle ich mich völlig überfordert.",
         "tr": "Yeni işte kendimi tamamen bunalmış hissediyorum.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "bunaltmak, gücünün üstünde şey beklemek",
+        "usageTr": "jemanden überfordern; durum: überfordert sein."
       }
     ],
     "grammarTr": "über- burada ayrılmaz: er überfordert, überfordert (ge- yok).",
@@ -38525,7 +39123,14 @@
       {
         "de": "Über kurz oder lang rächt es sich, wenn man nur die Liebesbeziehung pflegt und das Interesse an den Freunden nachlässt.",
         "tr": "İnsan yalnızca aşk ilişkisiyle ilgilenir ve arkadaşlarına ilgisi azalırsa, er ya da geç bunun bedelini öder.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "er ya da geç",
+        "usageTr": "Eninde sonunda olacak bir şey için."
       }
     ],
     "grammarTr": null,
@@ -38567,12 +39172,24 @@
       {
         "de": "Über kurz oder lang rächt es sich, wenn man nur die Liebesbeziehung pflegt und das Interesse an den Freunden nachlässt.",
         "tr": "İnsan yalnızca aşk ilişkisiyle ilgilenir ve arkadaşlarına ilgisi azalırsa, er ya da geç bunun bedelini öder.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Er wollte sich an seinem früheren Chef rächen.",
         "tr": "Eski patronundan intikam almak istiyordu.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şeyin) bedeli ödenmek",
+        "usageTr": "es rächt sich, wenn …: yapılan hatanın sonradan cezası çekilmek."
+      },
+      {
+        "meaningTr": "intikam almak",
+        "usageTr": "sich an + Dat rächen."
       }
     ],
     "grammarTr": "Es rächt sich, wenn … = (bir şeyin) bedeli ödenir; sich an jemandem rächen = birinden intikam almak.",
@@ -38609,7 +39226,20 @@
       {
         "de": "Über kurz oder lang rächt es sich, wenn man nur die Liebesbeziehung pflegt und das Interesse an den Freunden nachlässt.",
         "tr": "İnsan yalnızca aşk ilişkisiyle ilgilenir ve arkadaşlarına ilgisi azalırsa, er ya da geç bunun bedelini öder.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Die Schmerzen haben endlich nachgelassen.",
+        "tr": "Ağrılar sonunda hafifledi.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "azalmak, zayıflamak",
+        "usageTr": "İlgi, ağrı, yağmur, güç için: Der Regen lässt nach."
       }
     ],
     "grammarTr": null,
@@ -38646,12 +39276,24 @@
       {
         "de": "Was mache ich, wenn das auseinandergeht?",
         "tr": "Bu ilişki biterse ne yapacağım?",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Bei diesem Thema gehen die Meinungen weit auseinander.",
         "tr": "Bu konuda görüşler çok farklı.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(ilişki) bitmek",
+        "usageTr": "Bir çiftin ya da grubun ayrılması; sein ile."
+      },
+      {
+        "meaningTr": "(görüşler) ayrışmak",
+        "usageTr": "Die Meinungen gehen auseinander."
       }
     ],
     "grammarTr": null,
@@ -38681,11 +39323,18 @@
       {
         "de": "Männer fallen dann oft wirklich ins Leere, weil ein Großteil von ihnen keine richtigen Freunde hat.",
         "tr": "Erkekler o zaman çoğu kez gerçekten boşluğa düşer, çünkü çoğunun gerçek arkadaşı yoktur.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "boşluğa düşmek",
+        "usageTr": "Bir şey bitince yönsüz ve boş hissetmek. die Leere = boşluk."
       }
     ],
     "grammarTr": null,
-    "note": "die Leere = boşluk (isim): Nach dem Umzug spürte sie eine große Leere.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -38715,7 +39364,14 @@
       {
         "de": "Männer fallen dann oft wirklich ins Leere, weil ein Großteil von ihnen keine richtigen Freunde hat.",
         "tr": "Erkekler o zaman çoğu kez gerçekten boşluğa düşer, çünkü çoğunun gerçek arkadaşı yoktur.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "büyük kısım, çoğunluk",
+        "usageTr": "ein Großteil + Gen / von + Dat; fiil tekil: Ein Großteil hat …"
       }
     ],
     "grammarTr": null,
@@ -38757,7 +39413,20 @@
       {
         "de": "Aber auch Frauen neigen dazu, ihre Freundinnen zu vernachlässigen, wenn sie einen Mann kennengelernt haben.",
         "tr": "Ama kadınlar da bir erkekle tanıştıklarında kız arkadaşlarını ihmal etmeye meyillidir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Er neigt dazu, alles zu dramatisieren.",
+        "tr": "Her şeyi dramatize etmeye meyilli.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şeye) meyilli olmak",
+        "usageTr": "zu + Dat neigen; dazu neigen, … zu …"
       }
     ],
     "grammarTr": "neigen zu + Dat (zu Übertreibungen neigen) ya da dazu neigen, etwas zu tun.",
@@ -38794,7 +39463,20 @@
       {
         "de": "Aber auch Frauen neigen dazu, ihre Freundinnen zu vernachlässigen, wenn sie einen Mann kennengelernt haben.",
         "tr": "Ama kadınlar da bir erkekle tanıştıklarında kız arkadaşlarını ihmal etmeye meyillidir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Wegen der Arbeit hat er seine Familie vernachlässigt.",
+        "tr": "İş yüzünden ailesini ihmal etti.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "ihmal etmek",
+        "usageTr": "Birine ya da bir şeye yeterince ilgi göstermemek."
       }
     ],
     "grammarTr": null,
@@ -38828,11 +39510,18 @@
       {
         "de": "Meist sind wir sehr angespannt, wenn wir uns mit einer Frau oder einem Mann treffen.",
         "tr": "Bir kadınla ya da erkekle buluşurken çoğu zaman çok gergin oluruz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "gergin",
+        "usageTr": "Kişi ya da durum için: eine angespannte Lage. Karşıtı: entspannt."
       }
     ],
     "grammarTr": null,
-    "note": "Zıttı: entspannt.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -38863,7 +39552,20 @@
       {
         "de": "Vielleicht ist es dann günstig, auch dafür offen zu sein, sich mit jemandem erst einmal nur anzufreunden.",
         "tr": "O zaman biriyle önce sadece arkadaş olmaya da açık olmak belki daha iyidir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich bin offen für neue Ideen.",
+        "tr": "Yeni fikirlere açığım.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şeye) açık olmak",
+        "usageTr": "Yeni fikirleri, deneyimleri kabul etmeye hazır olmak."
       }
     ],
     "grammarTr": null,
@@ -38905,11 +39607,18 @@
       {
         "de": "Vielleicht ist es dann günstig, auch dafür offen zu sein, sich mit jemandem erst einmal nur anzufreunden.",
         "tr": "O zaman biriyle önce sadece arkadaş olmaya da açık olmak belki daha iyidir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(biriyle) arkadaş olmak, kaynaşmak",
+        "usageTr": "sich mit + Dat anfreunden; durum: befreundet sein."
       }
     ],
     "grammarTr": null,
-    "note": "Süreç: sich anfreunden / Freundschaft schließen → durum: befreundet sein.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -38947,7 +39656,20 @@
       {
         "de": "Daraus kann sich durchaus später eine Liebesbeziehung ergeben.",
         "tr": "Bundan ileride pekâlâ bir aşk ilişkisi doğabilir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Die Untersuchung hat ergeben, dass viele Menschen einsam sind.",
+        "tr": "Araştırma birçok insanın yalnız olduğunu ortaya koydu.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şeyden) doğmak, ortaya çıkmak",
+        "usageTr": "sich aus + Dat ergeben; ein Ergebnis ergeben = sonuç çıkmak (Die Studie ergab, dass …)."
       }
     ],
     "grammarTr": null,
@@ -38981,11 +39703,18 @@
       {
         "de": "Wir sind viel entspannter, wenn wir nicht immer nur auf die Liebe schauen.",
         "tr": "Hep sadece aşka odaklanmazsak çok daha rahat oluruz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "rahat, gevşemiş",
+        "usageTr": "Stressiz; Karşıtı: angespannt. Fiil: sich entspannen."
       }
     ],
     "grammarTr": null,
-    "note": "Zıttı: angespannt.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -39045,11 +39774,18 @@
       {
         "de": "Der stabile Fels im Leben ist ohnehin die Freundschaft.",
         "tr": "Hayattaki sağlam kaya zaten dostluktur.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "zaten, nasılsa",
+        "usageTr": "sowieso'nun biraz daha resmî hali."
       }
     ],
     "grammarTr": null,
-    "note": "sowieso ile aynı anlam; ohnehin biraz daha resmî.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -39079,7 +39815,14 @@
       {
         "de": "Der stabile Fels im Leben ist ohnehin die Freundschaft.",
         "tr": "Hayattaki sağlam kaya zaten dostluktur.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sağlam, istikrarlı",
+        "usageTr": "Fiziksel ya da duygusal sağlamlık: eine stabile Beziehung."
       }
     ],
     "grammarTr": null,
@@ -39113,11 +39856,18 @@
       {
         "de": "Aber sie gelingt vor allem dann, wenn sie auf einer freundschaftlichen Basis aufbaut.",
         "tr": "Ama özellikle dostluk temeline dayandığında başarılı olur.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "temel, esas",
+        "usageTr": "auf der Basis von + Dat; auf einer freundschaftlichen Basis."
       }
     ],
     "grammarTr": null,
-    "note": "auf einer freundschaftlichen Basis = dostluk temelinde.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -39147,7 +39897,14 @@
       {
         "de": "Aber sie gelingt vor allem dann, wenn sie auf einer freundschaftlichen Basis aufbaut.",
         "tr": "Ama özellikle dostluk temeline dayandığında başarılı olur.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "dostça, arkadaşça",
+        "usageTr": "Dostluk niteliğinde: ein freundschaftliches Verhältnis; freundlich ise kibar."
       }
     ],
     "grammarTr": null,
@@ -39182,7 +39939,14 @@
       {
         "de": "Guten Freunden sollte man alles anvertrauen können und sich mit ihnen „blind“ verstehen.",
         "tr": "İyi arkadaşlara her şeyi açabilmeli ve onlarla gözü kapalı anlaşabilmelisin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "gözü kapalı anlaşmak",
+        "usageTr": "Konuşmadan bile birbirini anlamak."
       }
     ],
     "grammarTr": null,
@@ -39250,7 +40014,20 @@
       {
         "de": "Frauen brauchen von der Pubertät bis ins Alter dringender als Männer gute Freunde.",
         "tr": "Kadınların ergenlikten yaşlılığa kadar iyi arkadaşlara erkeklerden daha çok ihtiyacı vardır.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich muss dich dringend sprechen.",
+        "tr": "Seninle acilen konuşmam lazım.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "acil; acilen, mutlaka",
+        "usageTr": "ein dringender Termin; etwas dringend brauchen."
       }
     ],
     "grammarTr": null,
@@ -39287,12 +40064,20 @@
       {
         "de": "Ein Gerät, das „Wind“ erzeugt.",
         "tr": "Rüzgâr üreten bir alet.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Die Musik erzeugt eine ruhige Atmosphäre.",
         "tr": "Müzik sakin bir atmosfer oluşturuyor.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "üretmek, oluşturmak",
+        "usageTr": "Enerji, ses, duygu, atmosfer üretmek; herstellen daha çok ürün için."
       }
     ],
     "grammarTr": null,
@@ -39394,7 +40179,14 @@
       {
         "de": "Wissenswertes über eine Sache.",
         "tr": "Bir konu hakkında bilinmeye değer şeyler.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "bilinmeye değer şeyler",
+        "usageTr": "Sıfattan isim, çoğu zaman artikelsiz: Wissenswertes über + Akk."
       }
     ],
     "grammarTr": "Sıfattan isim: das Wissenswerte, aber: alles Wissenswerte, viel Wissenswertes (sıfat gibi çekimlenir).",
@@ -39428,11 +40220,24 @@
       {
         "de": "Eine Person, die viele Witze macht.",
         "tr": "Çok şaka yapan biri.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Er erzählt gern Witze.",
+        "tr": "Fıkra anlatmayı sever.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "fıkra, şaka",
+        "usageTr": "Witze machen / erzählen; Das ist doch ein Witz! = Dalga mı geçiyorsun!"
       }
     ],
     "grammarTr": null,
-    "note": "Witze machen/erzählen = şaka yapmak/fıkra anlatmak; Das ist doch ein Witz! = Dalga mı geçiyorsun!",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -39462,7 +40267,24 @@
       {
         "de": "Eine enge Beziehung zu einer anderen Person.",
         "tr": "Başka biriyle kurulan yakın bir ilişki.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Die Stadt hat eine Partnerschaft mit einer Stadt in der Türkei.",
+        "tr": "Şehrin Türkiye'deki bir şehirle kardeşlik ilişkisi var.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(çift) ilişki, birliktelik",
+        "usageTr": "Romantik birliktelik: in einer Partnerschaft leben."
+      },
+      {
+        "meaningTr": "ortaklık",
+        "usageTr": "İş ya da şehirler arası: Städtepartnerschaft."
       }
     ],
     "grammarTr": null,
@@ -39540,16 +40362,24 @@
       {
         "de": "Die Fähigkeit zu verstehen, was ein anderer denkt, fühlt oder tut.",
         "tr": "Başka birinin ne düşündüğünü, ne hissettiğini ya da ne yaptığını anlama yeteneği.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Ihre Kollegen haben dafür sicher Verständnis.",
         "tr": "Meslektaşlarınız buna mutlaka anlayış gösterir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "anlayış",
+        "usageTr": "Verständnis für + Akk haben = anlayış göstermek; Missverständnis ile karıştırma."
       }
     ],
     "grammarTr": null,
-    "note": "Verständnis für etwas haben = bir şeye anlayış göstermek; ≠ Missverständnis (yanlış anlaşılma).",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -39616,7 +40446,14 @@
       {
         "de": "Berichten Sie nun Ihrer Familie in einer E-Mail über diese Person und charakterisieren Sie sie.",
         "tr": "Şimdi ailenize bir e-postada bu kişiyi anlatın ve onun karakterini tarif edin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "karakterini tarif etmek, nitelendirmek",
+        "usageTr": "Bir kişinin ya da şeyin özelliklerini anlatmak."
       }
     ],
     "grammarTr": null,
@@ -39655,7 +40492,20 @@
       {
         "de": "Beschreiben Sie auch Gemeinsamkeiten oder Unterschiede zwischen Ihnen beiden.",
         "tr": "İkiniz arasındaki ortak noktaları ya da farkları da anlatın.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich sehe keinen großen Unterschied zwischen den beiden.",
+        "tr": "İkisi arasında büyük bir fark görmüyorum.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "fark",
+        "usageTr": "der Unterschied zwischen + Dat; im Unterschied zu + Dat = …-den farklı olarak."
       }
     ],
     "grammarTr": null,
@@ -39723,11 +40573,18 @@
       {
         "de": "Sie hat ein außergewöhnliches Talent für Sprachen.",
         "tr": "Dillere karşı olağanüstü bir yeteneği var.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sıra dışı, olağanüstü",
+        "usageTr": "Normalin çok üstünde ya da dışında; Karşıtı: gewöhnlich."
       }
     ],
     "grammarTr": null,
-    "note": "Zıttı: ganz normal, gewöhnlich.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -39762,11 +40619,18 @@
       {
         "de": "Unsere Nachbarn sind sehr rücksichtsvoll und abends immer leise.",
         "tr": "Komşularımız çok düşünceli, akşamları hep sessizler.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "düşünceli, başkalarını gözeten",
+        "usageTr": "Rücksicht auf + Akk nehmen = birini gözetmek. Karşıtı: rücksichtslos."
       }
     ],
     "grammarTr": null,
-    "note": "Rücksicht nehmen auf + Akk = birini gözetmek. Zıttı: rücksichtslos.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -39796,11 +40660,18 @@
       {
         "de": "Er fährt total rücksichtslos und gefährdet andere.",
         "tr": "Tamamen pervasız araba kullanıyor ve başkalarını tehlikeye atıyor.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "pervasız, saygısız",
+        "usageTr": "Başkalarını hiç düşünmeyen davranış. Karşıtı: rücksichtsvoll."
       }
     ],
     "grammarTr": null,
-    "note": "Zıttı: rücksichtsvoll.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -39932,11 +40803,18 @@
       {
         "de": "Junge Gründer sind oft sehr risikofreudig.",
         "tr": "Genç girişimciler çoğu zaman risk almayı çok sever.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "risk almayı seven",
+        "usageTr": "-freudig = …-i seven: risikofreudig, kontaktfreudig. Karşıtı: vorsichtig."
       }
     ],
     "grammarTr": null,
-    "note": "Zıttı: vorsichtig.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -39966,7 +40844,14 @@
       {
         "de": "Sei vorsichtig, die Straße ist glatt!",
         "tr": "Dikkatli ol, yol kaygan!",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "dikkatli, temkinli",
+        "usageTr": "Tehlikeye karşı dikkatli; Sei vorsichtig! = Dikkatli ol!"
       }
     ],
     "grammarTr": null,
@@ -40136,7 +41021,14 @@
       {
         "de": "Wir sind ganz spontan ans Meer gefahren.",
         "tr": "Hiç plan yapmadan denize gittik.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "spontane, plansız",
+        "usageTr": "Önceden plan yapmadan: spontan entscheiden."
       }
     ],
     "grammarTr": null,
@@ -40170,11 +41062,24 @@
       {
         "de": "Nach dem Film war ich lange nachdenklich.",
         "tr": "Filmden sonra uzun süre düşüncelere daldım.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Seine Worte haben mich nachdenklich gemacht.",
+        "tr": "Sözleri beni düşündürdü.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "düşüncelere dalmış",
+        "usageTr": "Bir şeyi düşünüp duran; nachdenklich machen = düşündürmek."
       }
     ],
     "grammarTr": null,
-    "note": "nachdenklich = düşüncelere dalmış (rücksichtsvoll anlamındaki \"düşünceli\" değil).",
+    "note": "nachdenklich = düşüncelere dalmış (rücksichtsvoll anlamındaki „düşünceli“ değil).",
     "directions": [
       "de2tr",
       "tr2de"
@@ -40205,11 +41110,24 @@
       {
         "de": "Ich lege großen Wert auf Pünktlichkeit.",
         "tr": "Dakikliğe çok önem veririm.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Er legt viel Wert auf Äußerlichkeiten.",
+        "tr": "Dış görünüşe çok önem veriyor.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şeye) önem vermek",
+        "usageTr": "großen / wenig Wert auf + Akk legen."
       }
     ],
     "grammarTr": null,
-    "note": "Kitapta: auf Äußerlichkeiten viel / wenig Wert legen.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -40239,7 +41157,14 @@
       {
         "de": "Er achtet zu sehr auf Äußerlichkeiten wie Kleidung und Autos.",
         "tr": "Kıyafet ve araba gibi dış görünüşe fazla önem veriyor.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "dış görünüş, yüzeysel şey",
+        "usageTr": "Çoğu zaman çoğul: auf Äußerlichkeiten achten."
       }
     ],
     "grammarTr": null,
@@ -40274,13 +41199,30 @@
     "clozeTr": "Bazen onun hiç dinlememesi beni rahatsız ediyor.",
     "examples": [
       {
+        "de": "Entschuldigung, störe ich gerade?",
+        "tr": "Pardon, şu an rahatsız ediyor muyum?",
+        "fromBook": false,
+        "sense": 1
+      },
+      {
         "de": "Manchmal stört mich an ihm, dass er nie zuhört.",
         "tr": "Bazen onun hiç dinlememesi beni rahatsız ediyor.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "rahatsız etmek",
+        "usageTr": "Birini işinden alıkoymak: Störe ich? = Rahatsız ediyor muyum?"
+      },
+      {
+        "meaningTr": "(birinin) hoşuna gitmemek",
+        "usageTr": "Was mich an + Dat stört: …de beni rahatsız eden."
       }
     ],
     "grammarTr": null,
-    "note": "Was mich an … stört = …de beni rahatsız eden şey.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -40313,7 +41255,20 @@
       {
         "de": "Die einzelnen Punkte grenzt sie beim Präsentieren klar voneinander ab.",
         "tr": "Sunum yaparken tek tek noktaları birbirinden net biçimde ayırıyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Morgen präsentiert das Team die Ergebnisse.",
+        "tr": "Yarın ekip sonuçları sunuyor.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sunmak, sunum yapmak",
+        "usageTr": "Bir konuyu, ürünü ya da sonucu dinleyicilere sunmak."
       }
     ],
     "grammarTr": null,
@@ -40351,11 +41306,24 @@
       {
         "de": "Hören Sie Tipps einer Deutschkursteilnehmerin zur Vorbereitung einer Präsentation.",
         "tr": "Almanca kursuna giden bir öğrencinin sunuma hazırlanmak için verdiği ipuçlarını dinleyin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Die Vorbereitung auf die Prüfung hat drei Monate gedauert.",
+        "tr": "Sınava hazırlık üç ay sürdü.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "hazırlık",
+        "usageTr": "Vorbereitung auf + Akk (die Prüfung) ya da zu + Dat (zur Vorbereitung)."
       }
     ],
     "grammarTr": null,
-    "note": "Vorbereitung auf + Akk (die Prüfung) ya da zu + Dat (zur Vorbereitung einer Präsentation).",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -40384,11 +41352,18 @@
       {
         "de": "Sie möchte ihr Publikum durch einen spannenden Anfang motivieren.",
         "tr": "Dinleyicilerini heyecan verici bir girişle motive etmek istiyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "seyirci, dinleyiciler",
+        "usageTr": "Tekil ama topluluk: Das Publikum war begeistert (fiil tekil)."
       }
     ],
     "grammarTr": null,
-    "note": "Tekil ama topluluk anlamında: das Publikum war begeistert (fiil tekil).",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -40417,7 +41392,20 @@
       {
         "de": "Sie möchte ihr Publikum durch einen spannenden Anfang motivieren.",
         "tr": "Dinleyicilerini heyecan verici bir girişle motive etmek istiyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Das Buch war so spannend, dass ich es in einer Nacht gelesen habe.",
+        "tr": "Kitap o kadar sürükleyiciydi ki bir gecede okudum.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "heyecanlı, sürükleyici",
+        "usageTr": "Kitap, film, maç, soru için: ein spannender Krimi."
       }
     ],
     "grammarTr": null,
@@ -40458,7 +41446,14 @@
       {
         "de": "Sie möchte ihr Publikum durch einen spannenden Anfang motivieren.",
         "tr": "Dinleyicilerini heyecan verici bir girişle motive etmek istiyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "motive etmek, isteklendirmek",
+        "usageTr": "jemanden zu + Dat motivieren; motiviert sein = istekli olmak."
       }
     ],
     "grammarTr": null,
@@ -40499,12 +41494,20 @@
       {
         "de": "Die einzelnen Punkte grenzt sie beim Präsentieren klar voneinander ab.",
         "tr": "Sunum yaparken tek tek noktaları birbirinden net biçimde ayırıyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Er grenzt sich bewusst von seinen Kollegen ab.",
         "tr": "Kendini bilerek iş arkadaşlarından ayrı tutuyor.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(birbirinden) ayırmak, sınır çizmek",
+        "usageTr": "etwas voneinander abgrenzen; sich von + Dat abgrenzen = kendini ayrı tutmak."
       }
     ],
     "grammarTr": "zu-Infinitiv'de zu araya girer: abzugrenzen.",
@@ -40538,7 +41541,14 @@
       {
         "de": "Sie sucht während des Vortrags Kontakt zum Publikum.",
         "tr": "Sunum sırasında dinleyicilerle temas kurmaya çalışıyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(biriyle) temas kurmaya çalışmak",
+        "usageTr": "Göz teması ya da iletişim aramak: Kontakt zum Publikum suchen."
       }
     ],
     "grammarTr": null,
@@ -40571,11 +41581,18 @@
       {
         "de": "Wenn ich dann mein Referat halte, achte ich natürlich darauf, dass ich es lebendig und interessant vortrage.",
         "tr": "Referatımı sunarken elbette canlı ve ilgi çekici anlatmaya dikkat ederim.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "referat, (derste) sunum",
+        "usageTr": "ein Referat halten (machen değil); über + Akk."
       }
     ],
     "grammarTr": null,
-    "note": "ein Referat halten = referat sunmak (machen değil).",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -40607,11 +41624,28 @@
       {
         "de": "An diesem Punkt kann es auch passieren, dass ich das Thema noch einmal wechsle.",
         "tr": "Bu noktada konuyu bir kez daha değiştirmem de olabilir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Kannst du mir 20 Euro wechseln?",
+        "tr": "Bana 20 avro bozabilir misin?",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "değiştirmek",
+        "usageTr": "Konuyu, işi, yeri değiştirmek: das Thema / den Job wechseln."
+      },
+      {
+        "meaningTr": "(para) bozdurmak",
+        "usageTr": "Geld wechseln: döviz ya da bozuk para."
       }
     ],
     "grammarTr": null,
-    "note": "das Thema wechseln = konuyu değiştirmek; Geld wechseln = para bozdurmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -40636,7 +41670,14 @@
       {
         "de": "Wenn ich dann eine große Menge an Material, Bildern und Ideen zusammen habe, mache ich mich an die konkrete Arbeit.",
         "tr": "Elimde bol miktarda materyal, resim ve fikir toplandığında asıl işe koyulurum.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "işe koyulmak",
+        "usageTr": "Hazırlıktan sonra asıl işe başlamak."
       }
     ],
     "grammarTr": null,
@@ -40672,16 +41713,28 @@
       {
         "de": "Daraus entwickle ich dann die einzelnen Punkte für meinen Vortrag.",
         "tr": "Sonra bunlardan sunumumun tek tek noktalarını geliştiririm.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Aus der Idee hat sich ein großes Projekt entwickelt.",
         "tr": "Bu fikirden büyük bir proje doğdu.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "geliştirmek",
+        "usageTr": "Fikir, ürün, plan geliştirmek."
+      },
+      {
+        "meaningTr": "gelişmek",
+        "usageTr": "sich entwickeln: zamanla değişmek, büyümek."
       }
     ],
     "grammarTr": null,
-    "note": "sich entwickeln = gelişmek: Das Kind entwickelt sich gut.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -40713,11 +41766,18 @@
       {
         "de": "Ich notiere mir, warum ich dies oder das ausgewählt habe.",
         "tr": "Şunu ya da bunu neden seçtiğimi not alırım.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "not almak, not etmek",
+        "usageTr": "sich (Dat) etwas notieren: kendine not etmek."
       }
     ],
     "grammarTr": null,
-    "note": "sich etwas notieren = (kendine) bir şeyi not etmek.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -40746,7 +41806,14 @@
       {
         "de": "Ich versuche, die Präsentationspunkte mit guten, anschaulichen Bildern und Beispielen deutlich zu machen.",
         "tr": "Sunum noktalarını iyi ve somut resimler ve örneklerle anlaşılır kılmaya çalışırım.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "somut, canlı, kolay anlaşılır",
+        "usageTr": "Örneklerle ya da resimle açıklanan: etwas anschaulich erklären."
       }
     ],
     "grammarTr": null,
@@ -40775,7 +41842,14 @@
       {
         "de": "Ich versuche, die Präsentationspunkte mit guten, anschaulichen Bildern und Beispielen deutlich zu machen.",
         "tr": "Sunum noktalarını iyi ve somut resimler ve örneklerle anlaşılır kılmaya çalışırım.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "açıkça göstermek, anlaşılır kılmak",
+        "usageTr": "Bir noktayı netleştirmek; jemandem etwas deutlich machen = birine açıkça anlatmak."
       }
     ],
     "grammarTr": null,
@@ -40808,16 +41882,34 @@
       {
         "de": "Nun überlege ich mir einen sinnvollen Aufbau für meine Präsentation.",
         "tr": "Şimdi sunumum için mantıklı bir yapı düşünürüm.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Den Aufbau von Texten sollte man sorgfältig planen.",
         "tr": "Metinlerin yapısını özenle planlamak gerekir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Der Aufbau der Bühne dauert zwei Tage.",
+        "tr": "Sahnenin kurulumu iki gün sürüyor.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "yapı, düzen",
+        "usageTr": "Bir metnin, sunumun, cümlenin yapısı."
+      },
+      {
+        "meaningTr": "kurulum",
+        "usageTr": "Çadır, sahne, şirket kurulması: aufbauen fiilinden."
       }
     ],
     "grammarTr": null,
-    "note": "aufbauen (kurmak) fiilinden gelir.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -40852,14 +41944,26 @@
     "clozeTr": "Konuya bir soruyla girmeyi severim.",
     "examples": [
       {
-        "de": "Wie steige ich ins Thema ein?",
-        "tr": "Konuya nasıl gireceğim?",
-        "fromBook": true
-      },
-      {
         "de": "Bitte schnell einsteigen, der Zug fährt gleich ab!",
         "tr": "Lütfen çabuk binin, tren birazdan kalkıyor!",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Wie steige ich ins Thema ein?",
+        "tr": "Konuya nasıl gireceğim?",
+        "fromBook": true,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(araca) binmek",
+        "usageTr": "in + Akk einsteigen; Karşıtı: aussteigen."
+      },
+      {
+        "meaningTr": "(konuya) girmek, başlamak",
+        "usageTr": "ins Thema / in den Beruf einsteigen."
       }
     ],
     "grammarTr": null,
@@ -40892,11 +41996,18 @@
       {
         "de": "Eine gelungene Präsentation beginnt man auch möglichst mit einem interessanten Zitat, einer humorvollen Bemerkung oder auch einer spannenden Frage ans Publikum.",
         "tr": "Başarılı bir sunuma mümkünse ilginç bir alıntıyla, esprili bir sözle ya da dinleyicilere sorulan heyecan verici bir soruyla başlanır.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "başarılı, iyi olmuş",
+        "usageTr": "gelingen'in Partizip II'si: eine gelungene Party / Präsentation."
       }
     ],
     "grammarTr": null,
-    "note": "gelingen fiilinin Partizip II'si sıfat olarak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -40958,11 +42069,18 @@
       {
         "de": "Eine gelungene Präsentation beginnt man auch möglichst mit einem interessanten Zitat, einer humorvollen Bemerkung oder auch einer spannenden Frage ans Publikum.",
         "tr": "Başarılı bir sunuma mümkünse ilginç bir alıntıyla, esprili bir sözle ya da dinleyicilere sorulan heyecan verici bir soruyla başlanır.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "söz, yorum, laf",
+        "usageTr": "eine Bemerkung machen = bir yorumda bulunmak; olumsuz: laf atmak."
       }
     ],
     "grammarTr": null,
-    "note": "eine Bemerkung machen = bir yorumda bulunmak, laf atmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41025,11 +42143,24 @@
       {
         "de": "Im Anschluss daran folgen die Folien zu den einzelnen Präsentationspunkten.",
         "tr": "Bunun ardından tek tek sunum noktalarına ait slaytlar gelir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Im Anschluss an den Vortrag gibt es eine Diskussion.",
+        "tr": "Sunumun ardından bir tartışma var.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şeyin) ardından",
+        "usageTr": "Resmî: im Anschluss an die Sitzung; im Anschluss daran = bunun ardından."
       }
     ],
     "grammarTr": null,
-    "note": "Im Anschluss daran = bunun ardından.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41070,7 +42201,20 @@
       {
         "de": "Darauf bedanke ich mich bei meinem Publikum und fordere es auf, Fragen zu stellen oder mir ein Feedback zu geben.",
         "tr": "Bu slaytta dinleyicilerime teşekkür eder ve onları soru sormaya ya da bana geri bildirim vermeye davet ederim.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich möchte mich bei Ihnen für Ihre Hilfe bedanken.",
+        "tr": "Yardımınız için size teşekkür etmek istiyorum.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "teşekkür etmek",
+        "usageTr": "sich bei + Dat für + Akk bedanken."
       }
     ],
     "grammarTr": "sich bei jemandem (Dat) für etwas (Akk) bedanken: kişi bei ile, sebep für ile.",
@@ -41111,7 +42255,14 @@
       {
         "de": "Darauf bedanke ich mich bei meinem Publikum und fordere es auf, Fragen zu stellen oder mir ein Feedback zu geben.",
         "tr": "Bu slaytta dinleyicilerime teşekkür eder ve onları soru sormaya ya da bana geri bildirim vermeye davet ederim.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şey yapmaya) çağırmak, istemek",
+        "usageTr": "jemanden auffordern, … zu …; die Aufforderung = çağrı, talep."
       }
     ],
     "grammarTr": "jemanden auffordern, etwas zu tun / jemanden zu etwas auffordern (zum Tanz auffordern = dansa kaldırmak).",
@@ -41177,7 +42328,14 @@
       {
         "de": "Wenn ich dann mein Referat halte, achte ich natürlich darauf, dass ich es lebendig und interessant vortrage.",
         "tr": "Referatımı sunarken elbette canlı ve ilgi çekici anlatmaya dikkat ederim.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "canlı, hareketli",
+        "usageTr": "Hem canlı (hayatta) hem anlatım için: eine lebendige Stadt, lebendig erzählen."
       }
     ],
     "grammarTr": null,
@@ -41213,11 +42371,18 @@
       {
         "de": "Wenn ich dann mein Referat halte, achte ich natürlich darauf, dass ich es lebendig und interessant vortrage.",
         "tr": "Referatımı sunarken elbette canlı ve ilgi çekici anlatmaya dikkat ederim.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(dinleyicilere) sunmak, anlatmak",
+        "usageTr": "Bir metni, şiiri, referatı yüksek sesle sunmak; der Vortrag bu fiilden."
       }
     ],
     "grammarTr": null,
-    "note": "der Vortrag (sunum, konuşma) bu fiilden gelir.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41249,7 +42414,24 @@
       {
         "de": "Ich möchte ja mein Publikum nicht langweilen, sondern eine Verbindung zu ihm herstellen.",
         "tr": "Dinleyicilerimi sıkmak değil, onlarla bir bağ kurmak istiyorum.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Im Unterricht habe ich mich oft gelangweilt.",
+        "tr": "Derste sık sık sıkılırdım.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sıkmak",
+        "usageTr": "jemanden langweilen."
+      },
+      {
+        "meaningTr": "sıkılmak",
+        "usageTr": "sich langweilen."
       }
     ],
     "grammarTr": "jemanden langweilen = birini sıkmak; sich langweilen = sıkılmak.",
@@ -41283,7 +42465,14 @@
       {
         "de": "Ich möchte ja mein Publikum nicht langweilen, sondern eine Verbindung zu ihm herstellen.",
         "tr": "Dinleyicilerimi sıkmak değil, onlarla bir bağ kurmak istiyorum.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "bağ kurmak",
+        "usageTr": "İnsanlarla duygusal bağ ya da iki şey arasında bağlantı kurmak."
       }
     ],
     "grammarTr": null,
@@ -41316,11 +42505,18 @@
       {
         "de": "Wie denken Sie über diese Äußerungen?",
         "tr": "Bu sözler hakkında ne düşünüyorsunuz?",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "söz, beyan, ifade",
+        "usageTr": "Birinin söylediği bir şey; äußern fiilinden."
       }
     ],
     "grammarTr": null,
-    "note": "äußern (dile getirmek) fiilinden.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41357,11 +42553,28 @@
       {
         "de": "Schreiben Sie Ihre Meinung zu den drei Aussagen und gehen Sie dabei auf die folgenden vier Punkte ein.",
         "tr": "Üç ifade hakkındaki görüşünüzü yazın ve bunu yaparken şu dört noktaya değinin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich will kein Risiko eingehen.",
+        "tr": "Risk almak istemiyorum.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir konuya) değinmek",
+        "usageTr": "auf + Akk eingehen; sınavlarda: Gehen Sie auf folgende Punkte ein."
+      },
+      {
+        "meaningTr": "(risk, ilişki) üstlenmek",
+        "usageTr": "ein Risiko / eine Beziehung eingehen."
       }
     ],
     "grammarTr": null,
-    "note": "Yazılı sınavlarda sık: Gehen Sie auf folgende Punkte ein.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41390,7 +42603,14 @@
       {
         "de": "Referate im Unterricht sollten eher kurz sein und auch provokative Thesen enthalten, damit man anschließend gut zum Thema diskutieren kann.",
         "tr": "Derste yapılan referatlar daha çok kısa olmalı ve ardından konu üzerine iyi tartışılabilsin diye kışkırtıcı tezler de içermeli.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "kışkırtıcı, provokatif",
+        "usageTr": "Tartışma başlatmak için bilerek sert söylenen."
       }
     ],
     "grammarTr": null,
@@ -41423,11 +42643,18 @@
       {
         "de": "Referate im Unterricht sollten eher kurz sein und auch provokative Thesen enthalten, damit man anschließend gut zum Thema diskutieren kann.",
         "tr": "Derste yapılan referatlar daha çok kısa olmalı ve ardından konu üzerine iyi tartışılabilsin diye kışkırtıcı tezler de içermeli.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "tez, iddia",
+        "usageTr": "Savunulan görüş: eine These vertreten / aufstellen."
       }
     ],
     "grammarTr": null,
-    "note": "eine These vertreten = bir tezi savunmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41456,7 +42683,14 @@
       {
         "de": "Für schüchterne Kursteilnehmer ist es oft schwierig, allein vor einer Gruppe zu sprechen – wer nicht präsentieren will, sollte nicht zu einer Präsentation verpflichtet werden.",
         "tr": "Kurstaki utangaç öğrenciler için tek başına bir grubun önünde konuşmak çoğu zaman zordur; sunum yapmak istemeyen buna zorlanmamalı.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "utangaç, çekingen",
+        "usageTr": "Yabancılarla konuşmaktan çekinen."
       }
     ],
     "grammarTr": null,
@@ -41497,11 +42731,18 @@
       {
         "de": "Für schüchterne Kursteilnehmer ist es oft schwierig, allein vor einer Gruppe zu sprechen – wer nicht präsentieren will, sollte nicht zu einer Präsentation verpflichtet werden.",
         "tr": "Kurstaki utangaç öğrenciler için tek başına bir grubun önünde konuşmak çoğu zaman zordur; sunum yapmak istemeyen buna zorlanmamalı.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "zorunlu tutmak, mecbur etmek",
+        "usageTr": "jemanden zu + Dat verpflichten; zu + Dat verpflichtet sein = yükümlü olmak."
       }
     ],
     "grammarTr": null,
-    "note": "zu etwas verpflichtet sein = bir şeyle yükümlü olmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41596,11 +42837,18 @@
       {
         "de": "Seit vielen Jahren kennen wir Sie als zuverlässigen und äußerst sympathischen Kollegen.",
         "tr": "Sizi uzun yıllardır güvenilir ve son derece sempatik bir meslektaş olarak tanıyoruz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "son derece",
+        "usageTr": "sehr'in daha güçlü ve resmî hali: äußerst wichtig."
       }
     ],
     "grammarTr": null,
-    "note": "äußerst = sehr, ama daha güçlü ve resmî.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41629,11 +42877,18 @@
       {
         "de": "Seit vielen Jahren kennen wir Sie als zuverlässigen und äußerst sympathischen Kollegen.",
         "tr": "Sizi uzun yıllardır güvenilir ve son derece sempatik bir meslektaş olarak tanıyoruz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sempatik, cana yakın",
+        "usageTr": "Kişi Dativ'de: Er ist mir sympathisch = Onu sevdim."
       }
     ],
     "grammarTr": null,
-    "note": "Kişi Dativ'de: Er ist mir sympathisch = Onu sevdim, bana sıcak geliyor.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41726,18 +42981,36 @@
     "clozeTr": "Büyük bir firmada satın alma bölümünü yönetiyor.",
     "examples": [
       {
+        "de": "Kannst du mir beim Einkauf helfen?",
+        "tr": "Alışverişte bana yardım edebilir misin?",
+        "fromBook": false,
+        "sense": 1
+      },
+      {
         "de": "Alles Gute zu Ihrem 25. Jahrestag in der Firma! Die Abteilung Marketing und Einkauf",
         "tr": "Firmadaki 25. yılınız kutlu olsun! Pazarlama ve Satın Alma Departmanı",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 2
       },
       {
         "de": "Sie arbeiten seit kurzer Zeit im Einkauf eines großen Warenhauses in Kiel.",
         "tr": "Kısa süredir Kiel'deki büyük bir mağazanın satın alma bölümünde çalışıyorsunuz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "alışveriş",
+        "usageTr": "die Einkäufe erledigen = alışverişi halletmek."
+      },
+      {
+        "meaningTr": "satın alma (bölümü)",
+        "usageTr": "Firmada satın alma departmanı: im Einkauf arbeiten."
       }
     ],
     "grammarTr": null,
-    "note": "Firmada der Einkauf = satın alma departmanı; die Einkäufe = alışveriş.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41762,11 +43035,18 @@
       {
         "de": "Es ist geschafft! Der frisch gebackenen Akademikerin möchten wir auf diesem Weg herzlich gratulieren.",
         "tr": "Başardın! Yeni mezunumuzu bu vesileyle içtenlikle kutlamak istiyoruz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "başarmış olmak",
+        "usageTr": "Zor bir işi bitirmek: Wir haben es geschafft! Es ist geschafft! = Bitti!"
       }
     ],
     "grammarTr": null,
-    "note": "Es ist geschafft! = Başarıldı! / Bitti!",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41791,11 +43071,18 @@
       {
         "de": "Es ist geschafft! Der frisch gebackenen Akademikerin möchten wir auf diesem Weg herzlich gratulieren.",
         "tr": "Başardın! Yeni mezunumuzu bu vesileyle içtenlikle kutlamak istiyoruz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "yeni olmuş (mezun, evli, baba)",
+        "usageTr": "Esprili günlük dil: frisch gebackene Eltern."
       }
     ],
     "grammarTr": null,
-    "note": "Kelimesi kelimesine \"fırından yeni çıkmış\"; espirili ve günlük dil.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41824,11 +43111,18 @@
       {
         "de": "Es ist geschafft! Der frisch gebackenen Akademikerin möchten wir auf diesem Weg herzlich gratulieren.",
         "tr": "Başardın! Yeni mezunumuzu bu vesileyle içtenlikle kutlamak istiyoruz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "üniversite mezunu",
+        "usageTr": "Türkçedeki akademisyenden geniş: üniversite bitirmiş herkes."
       }
     ],
     "grammarTr": null,
-    "note": "Almancada Akademiker = üniversite mezunu kişi (Türkçedeki akademisyenden geniş).",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41869,7 +43163,20 @@
       {
         "de": "Es ist geschafft! Der frisch gebackenen Akademikerin möchten wir auf diesem Weg herzlich gratulieren.",
         "tr": "Başardın! Yeni mezunumuzu bu vesileyle içtenlikle kutlamak istiyoruz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich gratuliere dir zum Geburtstag!",
+        "tr": "Doğum gününü kutlarım!",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "tebrik etmek, kutlamak",
+        "usageTr": "jemandem zu + Dat gratulieren (Dativ)."
       }
     ],
     "grammarTr": "jemandem (Dat) zu etwas (Dat) gratulieren: Ich gratuliere dir zur Hochzeit.",
@@ -41898,11 +43205,18 @@
       {
         "de": "Ihr Vater ist von uns gegangen. Unsere aufrichtige Anteilnahme. Wir hoffen, dass Sie Trost und Geborgenheit bei Ihrer Familie finden.",
         "tr": "Babanız aramızdan ayrıldı. İçten başsağlığı dileklerimizi sunarız. Ailenizin yanında teselli ve huzur bulmanızı dileriz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "aramızdan ayrılmak, vefat etmek",
+        "usageTr": "sterben'in kibar ve hassas hali; taziyelerde."
       }
     ],
     "grammarTr": null,
-    "note": "sterben için kibar ve hassas bir ifade.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41931,7 +43245,14 @@
       {
         "de": "Ihr Vater ist von uns gegangen. Unsere aufrichtige Anteilnahme. Wir hoffen, dass Sie Trost und Geborgenheit bei Ihrer Familie finden.",
         "tr": "Babanız aramızdan ayrıldı. İçten başsağlığı dileklerimizi sunarız. Ailenizin yanında teselli ve huzur bulmanızı dileriz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "içten, samimi",
+        "usageTr": "Dürüst ve içten: aufrichtige Anteilnahme."
       }
     ],
     "grammarTr": null,
@@ -41964,11 +43285,18 @@
       {
         "de": "Ihr Vater ist von uns gegangen. Unsere aufrichtige Anteilnahme. Wir hoffen, dass Sie Trost und Geborgenheit bei Ihrer Familie finden.",
         "tr": "Babanız aramızdan ayrıldı. İçten başsağlığı dileklerimizi sunarız. Ailenizin yanında teselli ve huzur bulmanızı dileriz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "taziye, acıyı paylaşma",
+        "usageTr": "Taziye kalıbı: Unsere aufrichtige / herzliche Anteilnahme."
       }
     ],
     "grammarTr": null,
-    "note": "Taziye kalıbı: Unsere aufrichtige / herzliche Anteilnahme.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -41997,11 +43325,18 @@
       {
         "de": "Ihr Vater ist von uns gegangen. Unsere aufrichtige Anteilnahme. Wir hoffen, dass Sie Trost und Geborgenheit bei Ihrer Familie finden.",
         "tr": "Babanız aramızdan ayrıldı. İçten başsağlığı dileklerimizi sunarız. Ailenizin yanında teselli ve huzur bulmanızı dileriz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "teselli",
+        "usageTr": "Trost finden / spenden; trösten = teselli etmek."
       }
     ],
     "grammarTr": null,
-    "note": "trösten = teselli etmek.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -42030,7 +43365,14 @@
       {
         "de": "Ihr Vater ist von uns gegangen. Unsere aufrichtige Anteilnahme. Wir hoffen, dass Sie Trost und Geborgenheit bei Ihrer Familie finden.",
         "tr": "Babanız aramızdan ayrıldı. İçten başsağlığı dileklerimizi sunarız. Ailenizin yanında teselli ve huzur bulmanızı dileriz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "güvende hissetme, huzur",
+        "usageTr": "Sevildiğin ve korunduğun duygusu; sıfat: geborgen."
       }
     ],
     "grammarTr": null,
@@ -42068,7 +43410,14 @@
       {
         "de": "Herzlichen Glückwunsch zu Eurer süßen Marie! Ihr werdet wunderbare Eltern sein und viel Freude damit haben, die Kleine aufwachsen zu sehen.",
         "tr": "Tatlı Marie'niz için tebrikler! Harika bir anne baba olacaksınız ve küçüğün büyüdüğünü görmekten çok mutlu olacaksınız.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "tebrik, kutlama",
+        "usageTr": "Herzlichen Glückwunsch zu + Dat!"
       }
     ],
     "grammarTr": null,
@@ -42104,7 +43453,20 @@
       {
         "de": "Herzlichen Glückwunsch zu Eurer süßen Marie! Ihr werdet wunderbare Eltern sein und viel Freude damit haben, die Kleine aufwachsen zu sehen.",
         "tr": "Tatlı Marie'niz için tebrikler! Harika bir anne baba olacaksınız ve küçüğün büyüdüğünü görmekten çok mutlu olacaksınız.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich bin in Istanbul aufgewachsen.",
+        "tr": "İstanbul'da büyüdüm.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "büyümek, yetişmek",
+        "usageTr": "Çocukluğunu bir yerde geçirmek: auf dem Land aufwachsen; sein ile."
       }
     ],
     "grammarTr": null,
@@ -42137,16 +43499,24 @@
       {
         "de": "Ein Zufall? Ach komm, ich meine – du willst mir doch nicht erzählen, dass sich irgendwer überlegt: Hey, mal sehen, was passiert, wenn der Typ hier und der Typ da an der Ecke da vorn zusammenstoßen.",
         "tr": "Bir tesadüf mü? Hadi canım, yani bana birinin oturup „Şuradaki adamla köşedeki adam çarpışırsa ne olur, bir bakalım“ diye düşündüğünü anlatmayacaksın herhalde.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Dann sind Zufälle ja gar keine richtigen Zufälle. Die sind geplant.",
         "tr": "O zaman tesadüfler aslında gerçek tesadüf değil. Planlanmışlar.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "tesadüf",
+        "usageTr": "durch Zufall = tesadüfen; Was für ein Zufall! Sıfat: zufällig."
       }
     ],
     "grammarTr": null,
-    "note": "zufällig = tesadüfen; durch Zufall = tesadüfen.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -42171,7 +43541,14 @@
       {
         "de": "Ja, ich hab' alles im Griff!",
         "tr": "Evet, her şey kontrolümde!",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "kontrol altında tutmak",
+        "usageTr": "Bir durumu ya da kendini yönetebilmek: alles im Griff haben."
       }
     ],
     "grammarTr": null,
@@ -42200,11 +43577,18 @@
       {
         "de": "Ein Zufall? Ach komm, ich meine – du willst mir doch nicht erzählen, dass sich irgendwer überlegt: Hey, mal sehen, was passiert, wenn der Typ hier und der Typ da an der Ecke da vorn zusammenstoßen.",
         "tr": "Bir tesadüf mü? Hadi canım, yani bana birinin oturup „Şuradaki adamla köşedeki adam çarpışırsa ne olur, bir bakalım“ diye düşündüğünü anlatmayacaksın herhalde.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "Hadi canım! / Yok artık!",
+        "usageTr": "Günlük dil; şüphe ya da itiraz bildirir."
       }
     ],
     "grammarTr": null,
-    "note": "umgangssprachlich; şüphe ya da itiraz bildirir.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -42241,7 +43625,14 @@
       {
         "de": "Ein Zufall? Ach komm, ich meine – du willst mir doch nicht erzählen, dass sich irgendwer überlegt: Hey, mal sehen, was passiert, wenn der Typ hier und der Typ da an der Ecke da vorn zusammenstoßen.",
         "tr": "Bir tesadüf mü? Hadi canım, yani bana birinin oturup „Şuradaki adamla köşedeki adam çarpışırsa ne olur, bir bakalım“ diye düşündüğünü anlatmayacaksın herhalde.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "çarpışmak",
+        "usageTr": "İki araç ya da kişi çarpışmak; sein ile. der Zusammenstoß."
       }
     ],
     "grammarTr": null,
@@ -42310,11 +43701,18 @@
       {
         "de": "Aber das ist ja genial! Das heißt, du kannst alles so drehen, wie du willst!",
         "tr": "Ama bu harika! Yani her şeyi istediğin gibi ayarlayabilirsin!",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "dâhiyane, harika",
+        "usageTr": "Çok zekice ya da müthiş: eine geniale Idee."
       }
     ],
     "grammarTr": null,
-    "note": "genial = dâhice, müthiş; Türkçedeki \"cin fikirli\"ye yakın.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -42346,12 +43744,24 @@
       {
         "de": "Aber das ist ja genial! Das heißt, du kannst alles so drehen, wie du willst!",
         "tr": "Ama bu harika! Yani her şeyi istediğin gibi ayarlayabilirsin!",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Der Film wurde in Berlin gedreht.",
         "tr": "Film Berlin'de çekildi.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "çevirmek, döndürmek",
+        "usageTr": "Bir şeyi döndürmek; mecazi: etwas so drehen, wie man will."
+      },
+      {
+        "meaningTr": "(film) çekmek",
+        "usageTr": "einen Film drehen."
       }
     ],
     "grammarTr": null,
@@ -42384,11 +43794,18 @@
       {
         "de": "Ist ja Wahnsinn! Dann könntest du meiner blöden alten Mathelehrerin die dämliche Perücke vom Kopf rutschen lassen.",
         "tr": "İnanılmaz! O zaman o aptal yaşlı matematik öğretmenimin salak peruğunu kafasından kaydırabilirsin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "aptal, salak",
+        "usageTr": "Günlük ve kaba; dumm'dan daha sert."
       }
     ],
     "grammarTr": null,
-    "note": "umgangssprachlich, kaba; dumm ile aynı ama daha sert.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -42453,7 +43870,20 @@
       {
         "de": "Ist ja Wahnsinn! Dann könntest du meiner blöden alten Mathelehrerin die dämliche Perücke vom Kopf rutschen lassen.",
         "tr": "İnanılmaz! O zaman o aptal yaşlı matematik öğretmenimin salak peruğunu kafasından kaydırabilirsin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Im Winter bin ich auf dem Eis gerutscht.",
+        "tr": "Kışın buzda kaydım.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "kaymak",
+        "usageTr": "Kaygan yüzeyde kaymak ya da yerinden kaymak; sein ile. die Rutsche = kaydırak."
       }
     ],
     "grammarTr": null,
@@ -42519,7 +43949,14 @@
       {
         "de": "Oder dass ich die Brieftasche von 'nem Millionär finde und dafür eine Riesenbelohnung kassiere.",
         "tr": "Ya da bir milyonerin cüzdanını bulayım ve karşılığında kocaman bir ödül alayım.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "ödül, mükâfat",
+        "usageTr": "Bir iyiliğe ya da bulunan eşyaya karşılık: als Belohnung für + Akk. Fiil: belohnen."
       }
     ],
     "grammarTr": null,
@@ -42555,12 +43992,24 @@
       {
         "de": "Oder dass ich die Brieftasche von 'nem Millionär finde und dafür eine Riesenbelohnung kassiere.",
         "tr": "Ya da bir milyonerin cüzdanını bulayım ve karşılığında kocaman bir ödül alayım.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Er hat eine Strafe kassiert.",
         "tr": "Ceza yedi.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(para) almak, tahsil etmek",
+        "usageTr": "Kasada para almak; günlük dil: kazanmak."
+      },
+      {
+        "meaningTr": "(ceza, gol) yemek",
+        "usageTr": "Günlük dil: eine Strafe / ein Tor kassieren."
       }
     ],
     "grammarTr": null,
@@ -42596,11 +44045,24 @@
       {
         "de": "Die könnte ich Greenpeace spenden, um Robbenbabys zu retten.",
         "tr": "Onu fok yavrularını kurtarmak için Greenpeace'e bağışlayabilirim.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich spende regelmäßig Blut.",
+        "tr": "Düzenli olarak kan bağışlıyorum.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "bağışlamak",
+        "usageTr": "Para, kan, eşya bağışlamak: für + Akk spenden; die Spende = bağış."
       }
     ],
     "grammarTr": null,
-    "note": "Blut spenden = kan bağışlamak; die Spende = bağış.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -42698,7 +44160,20 @@
       {
         "de": "Du kannst Menschenleben retten oder schlimme Wirbelstürme verhindern, du kannst das Atomkraft-Problem lösen oder dafür sorgen, dass Leute sich verlieben.",
         "tr": "İnsan hayatı kurtarabilir ya da korkunç kasırgaları önleyebilirsin; nükleer enerji sorununu çözebilir ya da insanların birbirine âşık olmasını sağlayabilirsin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Der Fahrer konnte den Unfall nicht mehr verhindern.",
+        "tr": "Sürücü kazayı artık önleyemedi.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "önlemek, engellemek",
+        "usageTr": "Bir şeyin olmasına engel olmak: einen Unfall verhindern."
       }
     ],
     "grammarTr": null,
@@ -42767,11 +44242,24 @@
       {
         "de": "Du kannst Menschenleben retten oder schlimme Wirbelstürme verhindern, du kannst das Atomkraft-Problem lösen oder dafür sorgen, dass Leute sich verlieben.",
         "tr": "İnsan hayatı kurtarabilir ya da korkunç kasırgaları önleyebilirsin; nükleer enerji sorununu çözebilir ya da insanların birbirine âşık olmasını sağlayabilirsin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Wir müssen das Problem gemeinsam lösen.",
+        "tr": "Sorunu birlikte çözmemiz gerekiyor.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "çözmek",
+        "usageTr": "ein Problem / eine Aufgabe / ein Rätsel lösen; die Lösung = çözüm."
       }
     ],
     "grammarTr": null,
-    "note": "ein Problem / eine Aufgabe / ein Rätsel lösen.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -42800,7 +44288,14 @@
       {
         "de": "Sie findet es faszinierend, dass ein „Zufall“ das Leben anderer Menschen beeinflussen kann.",
         "tr": "Bir „tesadüfün“ başka insanların hayatını etkileyebilmesini büyüleyici buluyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "büyüleyici",
+        "usageTr": "Çok ilgi çekici; faszinieren = büyülemek."
       }
     ],
     "grammarTr": null,
@@ -42836,11 +44331,18 @@
       {
         "de": "Sie findet es faszinierend, dass ein „Zufall“ das Leben anderer Menschen beeinflussen kann.",
         "tr": "Bir „tesadüfün“ başka insanların hayatını etkileyebilmesini büyüleyici buluyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "etkilemek",
+        "usageTr": "Akkusativ, edatsız: etwas beeinflussen. İsmi: der Einfluss auf + Akk."
       }
     ],
     "grammarTr": null,
-    "note": "Akkusativ alır, edat almaz: etwas beeinflussen (auf ✗). İsim: der Einfluss auf + Akk.",
+    "note": "✗ auf etwas beeinflussen.",
     "directions": [
       "de2tr",
       "tr2de"
@@ -42869,7 +44371,14 @@
       {
         "de": "Sie glaubt nicht an Zufälle und findet die Idee absurd.",
         "tr": "Tesadüflere inanmıyor ve fikri saçma buluyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "saçma, absürt",
+        "usageTr": "Mantıksız, gülünç derecede saçma."
       }
     ],
     "grammarTr": null,
@@ -42905,7 +44414,20 @@
       {
         "de": "Sie möchten einen selbst gemachten Kalender verschenken. Darin haben Sie für jeden Monat ein Kalenderblatt, das Sie persönlich gestalten können.",
         "tr": "Kendi yaptığınız bir takvimi hediye etmek istiyorsunuz. İçinde her ay için kişisel olarak tasarlayabileceğiniz bir takvim sayfası var.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Meine alten Bücher habe ich verschenkt.",
+        "tr": "Eski kitaplarımı bedavaya verdim.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "hediye etmek; bedava vermek",
+        "usageTr": "Bir şeyi hediye olarak vermek ya da elden çıkarmak."
       }
     ],
     "grammarTr": null,
@@ -42967,16 +44489,24 @@
       {
         "de": "Der frisch gebackenen Akademikerin möchten wir auf diesem Weg herzlich gratulieren.",
         "tr": "Yeni mezunumuzu bu vesileyle içtenlikle tebrik etmek istiyoruz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Auf diesem Weg wünschen wir Ihnen frohe Feiertage.",
         "tr": "Bu vesileyle size iyi bayramlar diliyoruz.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "bu vesileyle, bu yolla",
+        "usageTr": "Tebrik, e-posta ve duyurularda resmî kalıp."
       }
     ],
     "grammarTr": null,
-    "note": "Tebrik kartı, e-posta ve duyurularda sık geçen resmi bir kalıp.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -43002,12 +44532,20 @@
       {
         "de": "Alles Gute zu Ihrem 25. Jahrestag in der Firma!",
         "tr": "Firmadaki 25. yılınız kutlu olsun!",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Alles Gute für deine berufliche Zukunft.",
         "tr": "Meslek hayatında her şey gönlünce olsun.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "kutlu olsun, her şey gönlünce olsun",
+        "usageTr": "zu + Dat: bir olay için (Geburtstag); für + Akk: gelecek için (Zukunft)."
       }
     ],
     "grammarTr": "Bir olay/gün için \"zu + Dat\" (zum Geburtstag, zur Hochzeit), gelecek için \"für + Akk\" (für die Zukunft, für die Prüfung).",
@@ -43209,7 +44747,24 @@
       {
         "de": "Die Buchstaben werden unterschiedlich ausgesprochen.",
         "tr": "Harfler farklı telaffuz ediliyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Wir sollten uns mal in Ruhe aussprechen.",
+        "tr": "Bir ara sakin sakin konuşup dertleşmeliyiz.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "telaffuz etmek",
+        "usageTr": "Bir kelimeyi söylemek."
+      },
+      {
+        "meaningTr": "dile getirmek",
+        "usageTr": "sich aussprechen = içini dökmek; jemandem etwas aussprechen (Dank, Beileid)."
       }
     ],
     "grammarTr": null,
@@ -43416,12 +44971,20 @@
       {
         "de": "klären – lehren",
         "tr": "netleştirmek – öğretmek",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Das Missverständnis hat sich schnell geklärt.",
         "tr": "Yanlış anlaşılma çabucak çözüldü.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "açıklığa kavuşturmak, netleştirmek",
+        "usageTr": "eine Frage / ein Missverständnis klären; sich klären = netleşmek."
       }
     ],
     "grammarTr": null,
@@ -43457,11 +45020,24 @@
       {
         "de": "klären – lehren",
         "tr": "netleştirmek – öğretmek",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Die Erfahrung hat mich gelehrt, vorsichtig zu sein.",
+        "tr": "Deneyim bana dikkatli olmayı öğretti.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "öğretmek (resmî)",
+        "usageTr": "Günlük dilde unterrichten ya da beibringen; die Lehre = öğreti, çıraklık."
       }
     ],
     "grammarTr": null,
-    "note": "Günlük dilde çoğunlukla „unterrichten“ ya da „beibringen“ denir; „lehren“ daha resmî.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -43523,11 +45099,28 @@
       {
         "de": "Federn – Fäden",
         "tr": "tüyler – iplikler",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Entschuldigung, ich habe den Faden verloren.",
+        "tr": "Pardon, ne diyeceğimi unuttum.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "iplik",
+        "usageTr": "Dikiş ipliği."
+      },
+      {
+        "meaningTr": "(konuşmada) konu akışı",
+        "usageTr": "den Faden verlieren = ne diyeceğini unutmak."
       }
     ],
     "grammarTr": null,
-    "note": "„den Faden verlieren“ = konuşurken ne diyeceğini unutmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -43597,7 +45190,20 @@
       {
         "de": "wehren – wären",
         "tr": "karşı koymak – olsaydı",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Du musst dich gegen diese Vorwürfe wehren!",
+        "tr": "Bu suçlamalara karşı kendini savunmalısın!",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "kendini savunmak, karşı koymak",
+        "usageTr": "sich gegen + Akk wehren: bir saldırıya ya da haksızlığa karşı durmak."
       }
     ],
     "grammarTr": null,
@@ -43662,7 +45268,20 @@
       {
         "de": "Ähre – Ehre",
         "tr": "başak – onur",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Es ist mir eine große Ehre, heute hier zu sprechen.",
+        "tr": "Bugün burada konuşmak benim için büyük bir onur.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "onur, şeref",
+        "usageTr": "Es ist mir eine Ehre = benim için bir onur."
       }
     ],
     "grammarTr": null,
@@ -43695,11 +45314,18 @@
       {
         "de": "Felle – Fälle",
         "tr": "postlar – vakalar",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "post, kürk (hayvan)",
+        "usageTr": "Hayvan tüyü; ein dickes Fell haben = eleştiriye aldırmamak."
       }
     ],
     "grammarTr": null,
-    "note": "„ein dickes Fell haben“ = vurdumduymaz olmak, eleştiriye aldırmamak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -43769,11 +45395,18 @@
       {
         "de": "Neue Besen kehren besser als alte.",
         "tr": "Yeni süpürge eskisinden daha iyi süpürür.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "süpürmek",
+        "usageTr": "Güneyde kehren, kuzeyde fegen."
       }
     ],
     "grammarTr": null,
-    "note": "Güney Almanya'da „kehren“, kuzeyde daha çok „fegen“ denir.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -43798,7 +45431,14 @@
       {
         "de": "Neue Besen kehren besser als alte.",
         "tr": "Yeni süpürge eskisinden daha iyi süpürür.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "yeni gelen her işe hevesle sarılır",
+        "usageTr": "Atasözü: yeni çalışan ya da yönetici başta çok hevesli olur."
       }
     ],
     "grammarTr": null,
@@ -43827,7 +45467,20 @@
       {
         "de": "Wir brauchen weder kaltes Wetter noch allzu große Hitze.",
         "tr": "Ne soğuk havaya ne de aşırı sıcağa ihtiyacımız var.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich habe nicht allzu viel Zeit.",
+        "tr": "Pek fazla vaktim yok.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "aşırı, fazlasıyla",
+        "usageTr": "Sıfattan önce: allzu groß; olumsuzla: nicht allzu viel = pek fazla değil."
       }
     ],
     "grammarTr": null,
@@ -43998,7 +45651,24 @@
       {
         "de": "Man sollte erwähnen, dass sich das Blatt manchmal ganz schnell wenden kann.",
         "tr": "Durumun bazen çok hızlı tersine dönebileceğini belirtmek gerekir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Bei Fragen wenden Sie sich bitte an die Rezeption.",
+        "tr": "Sorularınız için lütfen resepsiyona başvurun.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "çevirmek, döndürmek",
+        "usageTr": "Bir şeyi ters çevirmek; sich wenden = dönmek."
+      },
+      {
+        "meaningTr": "(birine) başvurmak",
+        "usageTr": "sich an + Akk wenden."
       }
     ],
     "grammarTr": "Araba/nesne çevirmek: wendete, gewendet. „sich an jemanden wenden“ (başvurmak): wandte/wendete, gewandt.",
@@ -44027,7 +45697,14 @@
       {
         "de": "Man sollte erwähnen, dass sich das Blatt manchmal ganz schnell wenden kann.",
         "tr": "Durumun bazen çok hızlı tersine dönebileceğini belirtmek gerekir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "durum tersine döner",
+        "usageTr": "Talih ya da durum değişir."
       }
     ],
     "grammarTr": null,
@@ -44093,7 +45770,14 @@
       {
         "de": "Vor kurzem kannte diesen Politiker noch niemand, inzwischen ist er ziemlich mächtig.",
         "tr": "Kısa süre önce bu politikacıyı kimse tanımıyordu, şimdi epey güçlü.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "güçlü, kudretli",
+        "usageTr": "Gücü ve etkisi büyük kişi, ülke ya da şey."
       }
     ],
     "grammarTr": null,
@@ -44126,11 +45810,24 @@
       {
         "de": "denken – Gedächtnis",
         "tr": "düşünmek – hafıza",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich habe ein schlechtes Gedächtnis für Namen.",
+        "tr": "İsimler konusunda hafızam kötü.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "hafıza, bellek",
+        "usageTr": "ein gutes Gedächtnis haben; etwas im Gedächtnis behalten = aklında tutmak."
       }
     ],
     "grammarTr": null,
-    "note": "„etwas im Gedächtnis behalten“ = bir şeyi aklında tutmak.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -44353,7 +46050,14 @@
       {
         "de": "Auch wenn man eine feste Beziehung hat, sollte man seine anderen Kontakte weiter pflegen.",
         "tr": "Sabit bir ilişkin olsa bile diğer arkadaşlıklarını sürdürmelisin.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "ilişkileri sürdürmek",
+        "usageTr": "Arkadaşlarla düzenli görüşüp bağı korumak; Kontakte knüpfen = yeni bağlantı kurmak."
       }
     ],
     "grammarTr": null,
@@ -44382,7 +46086,20 @@
       {
         "de": "Boo macht sich mit seiner neuen Aufgabe vertraut.",
         "tr": "Boo yeni göreviyle tanışıyor.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "In der ersten Woche mache ich mich mit dem neuen Programm vertraut.",
+        "tr": "İlk hafta yeni programı tanıyorum.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şeyi) tanımak, alışmak",
+        "usageTr": "Yeni bir görevi, sistemi ya da yeri öğrenmek; vertraut sein mit + Dat = aşina olmak."
       }
     ],
     "grammarTr": null,
@@ -44415,7 +46132,14 @@
       {
         "de": "Gute Freunde sind wichtig für die mentale Gesundheit.",
         "tr": "İyi arkadaşlar ruh sağlığı için önemlidir.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "zihinsel, ruhsal",
+        "usageTr": "mentale Gesundheit = ruh sağlığı; mental stark = psikolojik olarak güçlü."
       }
     ],
     "grammarTr": null,
@@ -44547,7 +46271,14 @@
       {
         "de": "Millionen junger Leute haben unzählige Freunde in sozialen Netzwerken.",
         "tr": "Milyonlarca genç insanın sosyal ağlarda sayısız arkadaşı var.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sayısız",
+        "usageTr": "Sayılamayacak kadar çok: unzählige Male = defalarca."
       }
     ],
     "grammarTr": null,
@@ -44580,7 +46311,14 @@
       {
         "de": "Schreiben Sie Ihre Lösungen auf ein separates Blatt.",
         "tr": "Çözümlerinizi ayrı bir kâğıda yazın.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "ayrı",
+        "usageTr": "getrennt'in resmî hali: ein separater Eingang."
       }
     ],
     "grammarTr": null,
@@ -44613,7 +46351,20 @@
       {
         "de": "Für meine Freunde bin ich in Notsituationen schnell erreichbar.",
         "tr": "Acil durumlarda arkadaşlarım bana hemen ulaşabilir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Das Hotel ist mit der U-Bahn gut erreichbar.",
+        "tr": "Otele metroyla kolayca ulaşılabiliyor.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "ulaşılabilir",
+        "usageTr": "Telefonla ya da ulaşımla erişilebilir: telefonisch erreichbar, mit dem Bus gut erreichbar."
       }
     ],
     "grammarTr": null,
@@ -44679,11 +46430,24 @@
       {
         "de": "Auf der Party ist mir die Freundin von Oskar wegen ihres tollen Humors angenehm aufgefallen.",
         "tr": "Partide Oskar'ın kız arkadaşı harika espri anlayışıyla dikkatimi olumlu anlamda çekti.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Das Wetter ist heute sehr angenehm.",
+        "tr": "Hava bugün çok hoş.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "hoş, rahat, keyifli",
+        "usageTr": "Duygu ve ortam için: eine angenehme Atmosphäre; tanışırken: Angenehm! = Memnun oldum."
       }
     ],
     "grammarTr": null,
-    "note": "„Angenehm!“ tanışırken „Memnun oldum!“ anlamında da kullanılır.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -44754,7 +46518,20 @@
       {
         "de": "dankbar → die Dankbarkeit",
         "tr": "minnettar → minnettarlık",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Ich bin dir sehr dankbar für deine Hilfe.",
+        "tr": "Yardımın için sana çok minnettarım.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "minnettar",
+        "usageTr": "jemandem für + Akk dankbar sein. die Dankbarkeit."
       }
     ],
     "grammarTr": null,
@@ -44825,7 +46602,14 @@
       {
         "de": "Für Eva ist ihr Hund Bobby ein treuer Freund.",
         "tr": "Eva için köpeği Bobby sadık bir dost.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sadık, vefalı",
+        "usageTr": "jemandem treu sein / bleiben (Dativ); die Treue = sadakat."
       }
     ],
     "grammarTr": null,
@@ -44894,7 +46678,20 @@
       {
         "de": "Ihre Erfolgspunkte tragen Sie unter jeder Aufgabe ein.",
         "tr": "Başarı puanlarınızı her görevin altına yazın.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Bitte tragen Sie sich in die Liste ein.",
+        "tr": "Lütfen listeye adınızı yazın.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir yere) yazmak, kaydetmek",
+        "usageTr": "Bir forma, listeye, tabloya yazmak: sich eintragen = kaydolmak."
       }
     ],
     "grammarTr": null,
@@ -44956,7 +46753,20 @@
       {
         "de": "Als Nächstes möchte ich …",
         "tr": "Sırada … istiyorum",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Als Nächstes möchte ich auf die Kosten eingehen.",
+        "tr": "Şimdi de maliyetlere değinmek istiyorum.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "Sırada … istiyorum",
+        "usageTr": "Sunumda bir sonraki noktaya geçiş kalıbı."
       }
     ],
     "grammarTr": null,
@@ -45106,7 +46916,24 @@
       {
         "de": "Meine Großmutter war immer meine beste Ratgeberin.",
         "tr": "Babaannem her zaman en iyi danışmanımdı.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Im Buchladen gibt es viele Ratgeber zum Thema Gesundheit.",
+        "tr": "Kitapçıda sağlık konusunda birçok rehber kitap var.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "danışman, öğüt veren",
+        "usageTr": "Tavsiye veren kişi."
+      },
+      {
+        "meaningTr": "rehber kitap",
+        "usageTr": "Bir konuda tavsiye veren kitap ya da program."
       }
     ],
     "grammarTr": null,
@@ -45173,7 +47000,14 @@
       {
         "de": "Schicken Sie uns bitte Ihren Lebenslauf und Ihre Zeugnisse.",
         "tr": "Lütfen bize özgeçmişinizi ve belgelerinizi gönderin.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "özgeçmiş, CV",
+        "usageTr": "Başvuru belgesi: tabellarischer Lebenslauf = tablo şeklinde özgeçmiş."
       }
     ],
     "grammarTr": null,
@@ -45246,12 +47080,20 @@
       {
         "de": "Wer sein Profil für eine Bewerbung erstellt, gibt seine Ausbildungszeiten und seine Berufserfahrung an.",
         "tr": "Başvuru için profilini hazırlayan kişi eğitim sürelerini ve iş deneyimini belirtir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Ihre Bewerbung um die Stelle als Grafikerin hat uns überzeugt.",
         "tr": "Grafiker pozisyonu için yaptığınız başvuru bizi ikna etti.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "iş başvurusu",
+        "usageTr": "die Bewerbung um + Akk / als + Nom; Bewerbung schreiben / schicken."
       }
     ],
     "grammarTr": null,
@@ -45297,7 +47139,20 @@
       {
         "de": "Ich bewerbe mich bei einer Firma in München.",
         "tr": "Münih'teki bir firmaya başvuruyorum.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Sie hat sich um eine Stelle als Krankenschwester beworben.",
+        "tr": "Hemşirelik pozisyonuna başvurdu.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir işe) başvurmak",
+        "usageTr": "sich bei + Dat (firma) um + Akk (pozisyon) bewerben; als + Nom."
       }
     ],
     "grammarTr": "sich um eine Stelle (Akk) bewerben, sich bei einer Firma (Dat) bewerben.",
@@ -45365,12 +47220,20 @@
       {
         "de": "Lesen Sie den Arbeitsvertrag genau, bevor Sie unterschreiben.",
         "tr": "İmzalamadan önce iş sözleşmesini dikkatle okuyun.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
       },
       {
         "de": "Dieser regelt unter anderem die Arbeitszeiten, das Gehalt und Gründe, die zur Kündigung führen können.",
         "tr": "Bu sözleşme diğer şeylerin yanı sıra çalışma saatlerini, maaşı ve işten çıkarmaya yol açabilecek sebepleri düzenler.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "iş sözleşmesi",
+        "usageTr": "einen Arbeitsvertrag unterschreiben / abschließen."
       }
     ],
     "grammarTr": null,
@@ -45472,7 +47335,14 @@
       {
         "de": "Gute Aufstiegschancen sind mir wichtiger als ein hohes Gehalt.",
         "tr": "İyi yükselme imkânları benim için yüksek maaştan daha önemli.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "yükselme şansı, terfi imkânı",
+        "usageTr": "Çoğu zaman çoğul: gute Aufstiegschancen; aufsteigen = yükselmek."
       }
     ],
     "grammarTr": null,
@@ -45608,7 +47478,24 @@
       {
         "de": "Als Schiedsrichter muss man neutral bleiben.",
         "tr": "Hakem olarak tarafsız kalmak gerekir.",
-        "fromBook": false
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Das Wort „Kind“ ist neutral.",
+        "tr": "„Kind“ kelimesi nötr.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "tarafsız",
+        "usageTr": "Bir tartışmada taraf tutmayan."
+      },
+      {
+        "meaningTr": "nötr (dilbilgisi)",
+        "usageTr": "Gramerde: das-cinsiyeti."
       }
     ],
     "grammarTr": null,
@@ -45642,7 +47529,14 @@
       {
         "de": "Zuständigkeiten",
         "tr": "Görev dağılımı",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sorumluluk alanı, yetki",
+        "usageTr": "Kimin hangi işten sorumlu olduğu; çoğu zaman çoğul."
       }
     ],
     "grammarTr": null,
@@ -45681,11 +47575,24 @@
       {
         "de": "Tom ist als Marketing-Chef zuständig für die Werbung seiner Firma.",
         "tr": "Tom pazarlama şefi olarak firmasının reklamlarından sorumlu.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Wer ist hier für die Anmeldung zuständig?",
+        "tr": "Burada kayıttan kim sorumlu?",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "yetkili, (bir işten) sorumlu",
+        "usageTr": "für + Akk zuständig sein: iş benim görev alanımda; verantwortlich = sonucun sorumluluğu."
       }
     ],
     "grammarTr": null,
-    "note": "zuständig = iş benim görev alanımda; verantwortlich = sonucun sorumluluğu bende.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -45783,7 +47690,14 @@
       {
         "de": "Anna ist Fremdsprachensekretärin und kümmert sich um die Korrespondenz mit dem Ausland.",
         "tr": "Anna yabancı dil sekreteri ve yurt dışıyla yazışmalardan sorumlu.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "yazışma",
+        "usageTr": "Resmî mektup ve e-posta trafiği: die Korrespondenz mit + Dat."
       }
     ],
     "grammarTr": null,
@@ -45847,7 +47761,14 @@
       {
         "de": "Tina ist Journalistin und beschäftigt sich hauptsächlich mit Kulturpolitik.",
         "tr": "Tina gazeteci ve çoğunlukla kültür politikasıyla ilgileniyor.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "esas olarak, çoğunlukla",
+        "usageTr": "Ana kısım; vor allem ile yakın."
       }
     ],
     "grammarTr": null,
@@ -45911,7 +47832,14 @@
       {
         "de": "Wer Vorlesungen hält, muss wissenschaftliche Vorträge vor Studierenden halten.",
         "tr": "Üniversitede ders veren kişi öğrencilere bilimsel sunumlar yapmak zorundadır.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(üniversitede) ders vermek",
+        "usageTr": "Hoca için; öğrenci: eine Vorlesung besuchen."
       }
     ],
     "grammarTr": null,
@@ -45945,7 +47873,14 @@
       {
         "de": "Wer Vorlesungen hält, muss wissenschaftliche Vorträge vor Studierenden halten.",
         "tr": "Üniversitede ders veren kişi öğrencilere bilimsel sunumlar yapmak zorundadır.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "bilimsel",
+        "usageTr": "die Wissenschaft = bilim; wissenschaftlich arbeiten."
       }
     ],
     "grammarTr": null,
@@ -45979,7 +47914,24 @@
       {
         "de": "Wer 24 Stunden am Tag verfügbar ist, muss rund um die Uhr arbeiten.",
         "tr": "Günde 24 saat ulaşılabilir olan kişi gece gündüz çalışmak zorundadır.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Das Produkt ist leider nicht mehr verfügbar.",
+        "tr": "Ürün maalesef artık mevcut değil.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "ulaşılabilir, müsait",
+        "usageTr": "Kişi için: jederzeit verfügbar."
+      },
+      {
+        "meaningTr": "mevcut, stokta",
+        "usageTr": "Ürün ya da bilgi: Das Produkt ist nicht mehr verfügbar."
       }
     ],
     "grammarTr": null,
@@ -46009,7 +47961,14 @@
       {
         "de": "Wer einen Vertrag abschließen will, sollte vorher Verhandlungen führen.",
         "tr": "Sözleşme yapmak isteyen kişi önce müzakere yapmalı.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sözleşme yapmak",
+        "usageTr": "Resmî olarak sözleşme imzalamak ve yürürlüğe sokmak."
       }
     ],
     "grammarTr": null,
@@ -46043,16 +48002,24 @@
       {
         "de": "Wer einen Vertrag abschließen will, sollte vorher Verhandlungen führen.",
         "tr": "Sözleşme yapmak isteyen kişi önce müzakere yapmalı.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
       },
       {
         "de": "Wann werden die Verhandlungen abgeschlossen?",
         "tr": "Müzakereler ne zaman tamamlanacak?",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "müzakere, pazarlık görüşmesi",
+        "usageTr": "Verhandlungen führen = müzakere yürütmek; mahkemede: duruşma."
       }
     ],
     "grammarTr": null,
-    "note": "Kalıp: Verhandlungen führen = müzakere yürütmek.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -46082,7 +48049,14 @@
       {
         "de": "Wer ein Praktikum macht, kann Berufserfahrung sammeln.",
         "tr": "Staj yapan kişi iş deneyimi edinebilir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "staj",
+        "usageTr": "ein Praktikum machen / absolvieren; der Praktikant = stajyer."
       }
     ],
     "grammarTr": null,
@@ -46176,7 +48150,14 @@
       {
         "de": "Wer im Schichtdienst arbeitet, muss frühmorgens, tagsüber oder spätabends arbeiten.",
         "tr": "Vardiyalı çalışan kişi sabah erkenden, gündüz ya da gece geç saatte çalışmak zorundadır.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "gündüzleri, gün boyunca",
+        "usageTr": "Gece değil gündüz: Tagsüber arbeite ich, abends lerne ich."
       }
     ],
     "grammarTr": null,
@@ -46277,11 +48258,28 @@
       {
         "de": "Wer sein Profil für eine Bewerbung erstellt, gibt seine Ausbildungszeiten und seine Berufserfahrung an.",
         "tr": "Başvuru için profilini hazırlayan kişi eğitim sürelerini ve iş deneyimini belirtir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Er gibt immer mit seinem teuren Auto an.",
+        "tr": "Pahalı arabasıyla hep hava atıyor.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "belirtmek, bildirmek",
+        "usageTr": "Bir formda bilgi vermek: seine Adresse angeben; die Angabe."
+      },
+      {
+        "meaningTr": "hava atmak, böbürlenmek",
+        "usageTr": "Günlük dil: mit + Dat angeben; der Angeber = gösterişçi."
       }
     ],
     "grammarTr": null,
-    "note": "Günlük dilde „angeben“ aynı zamanda „hava atmak, böbürlenmek“ demektir.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -46375,7 +48373,14 @@
       {
         "de": "Wer ein Praktikum macht, kann Berufserfahrung sammeln.",
         "tr": "Staj yapan kişi iş deneyimi edinebilir.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "deneyim biriktirmek",
+        "usageTr": "Zamanla tecrübe kazanmak; Erfahrungen machen = belli bir deneyim yaşamak."
       }
     ],
     "grammarTr": null,
@@ -46409,11 +48414,18 @@
       {
         "de": "Frau Busch, Sie sind seit drei Jahren die Leiterin des Bereichs Crossmedia-Marketing.",
         "tr": "Bayan Busch, üç yıldır Crossmedia Pazarlama bölümünün yöneticisisiniz.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "yönetici, müdür, şef",
+        "usageTr": "der Leiter; die Leiter ise merdiven."
       }
     ],
     "grammarTr": null,
-    "note": "die Leiter = merdiven; der Leiter = yönetici.",
+    "note": null,
     "directions": [
       "de2tr",
       "tr2de"
@@ -46448,7 +48460,20 @@
       {
         "de": "Ich bin für die Zufriedenheit unserer Kunden persönlich verantwortlich.",
         "tr": "Müşterilerimizin memnuniyetinden şahsen ben sorumluyum.",
-        "fromBook": true
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Wer ist für diesen Fehler verantwortlich?",
+        "tr": "Bu hatadan kim sorumlu?",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "sorumlu, mesul",
+        "usageTr": "für + Akk verantwortlich sein: sonucun sorumluluğunu taşımak."
       }
     ],
     "grammarTr": null,
