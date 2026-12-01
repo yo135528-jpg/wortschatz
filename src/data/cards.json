@@ -3911,7 +3911,7 @@
         "case": "Dat"
       }
     ],
-    "meaningTr": "(birine) haber vermek, aramak",
+    "meaningTr": "(birine) haber vermek, dönmek; bildirmek",
     "hintTr": "fiil, dönüşlü + edat",
     "cloze": "[Melde] [dich] [bei] mir, wenn du in Berlin bist!",
     "clozeTr": "Berlin'e gelince bana haber ver!",
@@ -3923,8 +3923,14 @@
         "sense": 1
       },
       {
+        "de": "In Ordnung, ich melde mich bei Ihnen.",
+        "tr": "Tamam, size dönerim.",
+        "fromBook": true,
+        "sense": 1
+      },
+      {
         "de": "Ich melde mich morgen bei Ihnen.",
-        "tr": "Yarın size dönüş yaparım.",
+        "tr": "Yarın size dönerim.",
         "fromBook": false,
         "sense": 1
       },
@@ -3933,16 +3939,26 @@
         "tr": "Kazayı hemen polise bildirmeniz gerekiyor.",
         "fromBook": false,
         "sense": 2
+      },
+      {
+        "de": "Wer die Antwort weiß, meldet sich bitte.",
+        "tr": "Cevabı bilen parmak kaldırsın.",
+        "fromBook": false,
+        "sense": 3
       }
     ],
     "senses": [
       {
-        "meaningTr": "(birine) haber vermek, aramak",
-        "usageTr": "sich bei jemandem melden: aramak, yazmak, dönüş yapmak."
+        "meaningTr": "(birine) haber vermek, (birine) dönmek",
+        "usageTr": "sich bei jemandem melden: aramak ya da yazmak. İş dilinde „Ich melde mich bei Ihnen“ = „Size dönerim“."
       },
       {
         "meaningTr": "bildirmek",
-        "usageTr": "Dönüşlü değil: etwas melden = resmi olarak haber vermek (einen Unfall melden)."
+        "usageTr": "Dönüşlü değil: etwas melden = resmi olarak haber vermek (einen Unfall, einen Schaden melden)."
+      },
+      {
+        "meaningTr": "parmak kaldırmak, söz istemek",
+        "usageTr": "Sınıfta ya da toplantıda: sich melden = konuşmak için el kaldırmak."
       }
     ],
     "note": null,
