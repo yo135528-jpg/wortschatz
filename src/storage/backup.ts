@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import type { LessonProgress } from '../domain/lessonProgress';
 import type { SkillStats } from '../domain/skills';
 import type { CardState, ReviewLogEntry, Settings } from './types';
 
@@ -14,6 +15,8 @@ export interface Backup {
   logs: ReviewLogEntry[];
   /** Practice results per skill (drills). Missing in older backups. */
   skills: SkillStats;
+  /** Lessons marked as done ("alltag:<id>"). Missing in older backups. */
+  lessons: LessonProgress;
 }
 
 const isoDate = z.iso.datetime().transform((value) => new Date(value));
@@ -70,6 +73,7 @@ const BackupSchema = z.object({
   skills: z
     .record(z.string(), z.object({ right: z.number().min(0), wrong: z.number().min(0), last: z.string() }))
     .default({}),
+  lessons: z.record(z.string(), z.object({ done: z.boolean(), at: z.string() })).default({}),
 });
 
 export function createBackup(
@@ -78,6 +82,7 @@ export function createBackup(
   settings: Settings,
   now: Date,
   skills: SkillStats = {},
+  lessons: LessonProgress = {},
 ): Backup {
   return {
     format: BACKUP_FORMAT,
@@ -87,6 +92,7 @@ export function createBackup(
     cards,
     logs,
     skills,
+    lessons,
   };
 }
 

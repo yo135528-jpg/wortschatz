@@ -13,6 +13,7 @@ import {
   type Database,
 } from './storage/db';
 import { mergeState } from './storage/merge';
+import { readLessonProgress, writeLessonProgress } from './storage/lessonStore';
 import { readSkillStats, writeSkillStats } from './storage/skillStore';
 import type { CardState, ReviewLogEntry, Settings } from './storage/types';
 import { createScheduler, newFsrsCard, rateCard, type ButtonGrade, type Scheduler } from './scheduling/fsrs';
@@ -201,7 +202,7 @@ export class App {
   async exportJson(now = new Date()): Promise<string> {
     const cards = await getAllCardStates(this.db);
     const logs = await getAllLogs(this.db);
-    return JSON.stringify(createBackup(cards, logs, this.settings, now, readSkillStats()), null, 2);
+    return JSON.stringify(createBackup(cards, logs, this.settings, now, readSkillStats(), readLessonProgress()), null, 2);
   }
 
   /** Replaces all state with the backup, then re-merges with current cards.json. */
@@ -209,6 +210,7 @@ export class App {
     const backup = parseBackup(json);
     await replaceAll(this.db, backup);
     writeSkillStats(backup.skills);
+    writeLessonProgress(backup.lessons);
     const notes = [...this.notes.values()];
     const merged = mergeState(notes, backup.cards, () => newFsrsCard(this.scheduler, now));
     if (merged.created.length) await putCardStates(this.db, merged.created);

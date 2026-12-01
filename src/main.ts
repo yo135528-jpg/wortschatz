@@ -1,7 +1,12 @@
 import './styles/main.css';
 import rawNotes from './data/cards.json';
 import { App } from './app';
-import { loadGrammar, loadRedemittel, loadStories, loadStreet } from './content';
+import { loadAlltag, loadGrammar, loadRedemittel, loadStories, loadStreet } from './content';
+import { alltagKey, alltagNote, alltagNotes, isAlltagKey } from './domain/alltagCards';
+import { isLessonDone, lessonKey } from './domain/lessonProgress';
+import { topicPhrases } from './domain/street';
+import { readLessonProgress, saveLessonDone } from './storage/lessonStore';
+import { AlltagView, type AlltagCardActions, type AlltagProgressActions } from './ui/alltag';
 import { isStoryKey, storyKey, storyNote, storyNotes } from './domain/stories';
 import { StoriesView } from './ui/stories';
 import { parseNotes } from './domain/schema';
@@ -39,13 +44,14 @@ const VIEW_NAMES: ViewName[] = [
   'families',
   'grammar',
   'street',
+  'alltag',
   'phrases',
   'stories',
   'search',
   'progress',
   'settings',
 ];
-const LIBRARY: RouteName[] = ['words', 'families', 'grammar', 'street', 'phrases', 'stories'];
+const LIBRARY: RouteName[] = ['words', 'families', 'grammar', 'alltag', 'street', 'phrases', 'stories'];
 
 async function start(): Promise<void> {
   // Study order: per chapter Kursbuch first, then Arbeitsbuch (cards.json is in the order pages were added).
@@ -56,11 +62,12 @@ async function start(): Promise<void> {
     const keys = app.settings.streetPhrases;
     const day = studyDayLabel(new Date());
     // The list holds street phrases and (prefixed) Redemittel; each content chunk is loaded only when needed.
-    const isStreet = (key: string) => !isRedemittelKey(key) && !isStoryKey(key);
+    const isStreet = (key: string) => !isRedemittelKey(key) && !isStoryKey(key) && !isAlltagKey(key);
     const street = keys.some(isStreet) ? streetNotes(await loadStreet(), keys, day) : [];
     const phrases = keys.some(isRedemittelKey) ? redemittelNotes(await loadRedemittel(), keys, day) : [];
     const words = keys.some(isStoryKey) ? storyNotes(await loadStories(), keys, day) : [];
-    await app.addNotes([...street, ...phrases, ...words].filter((note) => !app.notes.has(note.id)));
+    const everyday = keys.some(isAlltagKey) ? alltagNotes((await loadAlltag()).lessons, keys, day) : [];
+    await app.addNotes([...street, ...phrases, ...words, ...everyday].filter((note) => !app.notes.has(note.id)));
   };
   await loadStreetCards();
   const sync = new SyncController(app, loadStreetCards);
@@ -96,6 +103,34 @@ async function start(): Promise<void> {
     },
   };
 
+  const alltagCards: AlltagCardActions = {
+    has: (lesson, phrase) => app.settings.streetPhrases.includes(alltagKey(lesson, phrase)),
+    async toggle(lesson, phrase) {
+      const key = alltagKey(lesson, phrase);
+      const note = alltagNote(lesson, phrase, studyDayLabel(new Date()));
+      if (app.settings.streetPhrases.includes(key)) {
+        await app.updateSettings({ streetPhrases: app.settings.streetPhrases.filter((k) => k !== key) });
+        app.removeNotes([note.id]);
+        return false;
+      }
+      await app.updateSettings({ streetPhrases: [...app.settings.streetPhrases, key] });
+      await app.addNotes([note]);
+      return true;
+    },
+    async addAll(lesson) {
+      const day = studyDayLabel(new Date());
+      const missing = topicPhrases(lesson).filter((phrase) => !app.settings.streetPhrases.includes(alltagKey(lesson, phrase)));
+      if (missing.length === 0) return;
+      await app.updateSettings({ streetPhrases: [...app.settings.streetPhrases, ...missing.map((phrase) => alltagKey(lesson, phrase))] });
+      await app.addNotes(missing.map((phrase) => alltagNote(lesson, phrase, day)).filter((note) => !app.notes.has(note.id)));
+    },
+  };
+
+  const alltagProgress: AlltagProgressActions = {
+    isDone: (lessonId) => isLessonDone(readLessonProgress(), lessonKey('alltag', lessonId)),
+    setDone: (lessonId, done) => void saveLessonDone(lessonKey('alltag', lessonId), done),
+  };
+
   const storyCards = {
     notes: () => app.notes.values(),
     has: (story: Parameters<typeof storyKey>[0], lemma: string) => app.settings.streetPhrases.includes(storyKey(story, lemma)),
@@ -120,12 +155,15 @@ async function start(): Promise<void> {
   // Reference content is loaded lazily on first visit (separate chunks).
   let grammar: Promise<GrammarView> | null = null;
   let street: Promise<StreetView> | null = null;
+  let alltag: Promise<AlltagView> | null = null;
   let phrases: Promise<RedemittelView> | null = null;
   let stories: Promise<StoriesView> | null = null;
   const storiesView = () => (stories ??= loadStories().then((list) => new StoriesView(list, views.stories, storyCards)));
   const phrasesView = () => (phrases ??= loadRedemittel().then((groups) => new RedemittelView(groups, views.phrases, phraseCards)));
   const grammarView = () => (grammar ??= loadGrammar().then((topics) => new GrammarView(topics, views.grammar, notes)));
   const streetView = () => (street ??= loadStreet().then((topics) => new StreetView(topics, views.street, streetCards)));
+  const alltagView = () =>
+    (alltag ??= loadAlltag().then((curriculum) => new AlltagView(curriculum, views.alltag, alltagProgress, alltagCards)));
 
   const modeToggle = byId('mode-toggle');
   const libraryNav = byId('library-nav');
@@ -185,6 +223,9 @@ async function start(): Promise<void> {
         break;
       case 'street':
         (await streetView()).show(next.id);
+        break;
+      case 'alltag':
+        (await alltagView()).show(next.id);
         break;
       case 'phrases':
         (await phrasesView()).show(next.id);
