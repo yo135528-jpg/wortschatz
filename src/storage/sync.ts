@@ -1,3 +1,4 @@
+import { lessonProgressChanged, mergeLessonProgress } from '../domain/lessonProgress';
 import { createBackup, parseBackup, type Backup } from './backup';
 import type { CardState, ReviewLogEntry } from './types';
 
@@ -7,7 +8,8 @@ import type { CardState, ReviewLogEntry } from './types';
  * - review logs: union (deduplicated), so no review is ever lost;
  * - card state: the copy with the most recent review wins;
  * - settings: this device keeps its own (they are per-device preferences),
- *   except the list of street phrases, which is unioned.
+ *   except the list of street phrases, which is unioned;
+ * - practice results and finished lessons: per entry, the most recent change wins.
  */
 
 const logId = (log: ReviewLogEntry) => `${log.key}|${new Date(log.revlog.reviewTime).getTime()}|${log.revlog.rating}`;
@@ -43,7 +45,8 @@ export function mergeBackups(local: Backup, remote: Backup, now: Date): Backup {
     const other = skills[skill];
     if (!other || stat.last >= other.last) skills[skill] = stat;
   }
-  return createBackup([...cards.values()], sortedLogs, settings, now, skills);
+  const lessons = mergeLessonProgress(local.lessons, remote.lessons);
+  return createBackup([...cards.values()], sortedLogs, settings, now, skills, lessons);
 }
 
 /** True when merging brought in anything this device did not have. */
@@ -51,6 +54,7 @@ export function hasRemoteChanges(local: Backup, merged: Backup): boolean {
   if (merged.logs.length !== local.logs.length) return true;
   if (merged.settings.streetPhrases.length !== local.settings.streetPhrases.length) return true;
   if (Object.entries(merged.skills).some(([skill, stat]) => local.skills[skill]?.last !== stat.last)) return true;
+  if (lessonProgressChanged(local.lessons, merged.lessons)) return true;
   const localByKey = new Map(local.cards.map((card) => [card.key, card]));
   return merged.cards.some((card) => {
     const mine = localByKey.get(card.key);

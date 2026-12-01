@@ -1,3 +1,4 @@
+import { parseAlltag, type Alltag } from './domain/alltag';
 import { parseGrammar, type GrammarTopic } from './domain/grammar';
 import { parseRedemittel, type RedemittelGroup } from './domain/redemittel';
 import { parseStreet, type StreetTopic } from './domain/street';
@@ -11,6 +12,7 @@ let grammar: Promise<GrammarTopic[]> | null = null;
 let street: Promise<StreetTopic[]> | null = null;
 let redemittel: Promise<RedemittelGroup[]> | null = null;
 let stories: Promise<Story[]> | null = null;
+let alltag: Promise<Alltag> | null = null;
 
 export function loadGrammar(): Promise<GrammarTopic[]> {
   grammar ??= import('./data/grammar').then((module) => parseGrammar(module.GRAMMAR_TOPICS));
@@ -30,4 +32,9 @@ export function loadStreet(): Promise<StreetTopic[]> {
 export function loadStories(): Promise<Story[]> {
   stories ??= import('./data/stories').then((module) => parseStories(module.STORIES));
   return stories;
+}
+
+export function loadAlltag(): Promise<Alltag> {
+  alltag ??= import('./data/alltag').then((module) => parseAlltag(module.ALLTAG_AREAS, module.ALLTAG_LESSONS));
+  return alltag;
 }

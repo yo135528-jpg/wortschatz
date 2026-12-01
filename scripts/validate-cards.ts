@@ -1,10 +1,13 @@
 /**
- * Validates src/data/cards.json (plus the grammar reference and street German) against the zod schemas and checks for likely duplicates.
+ * Validates src/data/cards.json (plus the grammar reference, street German and the everyday-life curriculum) against the zod schemas and checks for likely duplicates.
  * Run: npm run validate
  */
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { NotesFileSchema, parseNotes, type Note } from '../src/domain/schema';
+import { ALLTAG_AREAS, ALLTAG_LESSONS } from '../src/data/alltag';
+import { parseAlltag } from '../src/domain/alltag';
+import { alltagNote } from '../src/domain/alltagCards';
 import { STORIES } from '../src/data/stories';
 import { glossaryEntry, parseStories, storyLemmas, storyNote } from '../src/domain/stories';
 import { GRAMMAR_TOPICS } from '../src/data/grammar';
@@ -72,6 +75,15 @@ try {
     process.exit(1);
   }
   console.log(`✓ stories are valid: ${stories.length} stories`);
+
+  // Everyday-life curriculum: map + lessons, and every phrase must make a valid card with a unique id.
+  const alltag = parseAlltag(ALLTAG_AREAS, ALLTAG_LESSONS);
+  const alltagCards = alltag.lessons.flatMap((lesson) => topicPhrases(lesson).map((phrase) => alltagNote(lesson, phrase, '2026-01-01')));
+  NotesFileSchema.parse(alltagCards);
+  const lessonCount = alltag.areas.reduce((sum, area) => sum + area.entries.length, 0);
+  console.log(
+    `✓ everyday life is valid: ${alltag.areas.length} areas, ${alltag.lessons.length}/${lessonCount} lessons written, ${alltagCards.length} phrases`,
+  );
 } catch (error) {
   console.error(`✗ ${(error as Error).message}`);
   process.exit(1);
