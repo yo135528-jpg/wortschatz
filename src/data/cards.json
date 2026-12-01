@@ -34752,6 +34752,12 @@
         "tr": "Tasarım çok hoşuma gidiyor.",
         "fromBook": false,
         "sense": 3
+      },
+      {
+        "de": "Sprich den Kollegen doch einfach freundlich darauf an.",
+        "tr": "İş arkadaşına bu konuyu kibarca açıver.",
+        "fromBook": false,
+        "sense": 4
       }
     ],
     "senses": [
@@ -34766,6 +34772,10 @@
       {
         "meaningTr": "(birine) hitap etmek, hoşuna gitmek",
         "usageTr": "Das spricht mich an = Bu hoşuma gidiyor."
+      },
+      {
+        "meaningTr": "(birine bir konuyu) açmak",
+        "usageTr": "jemanden auf etwas ansprechen: bir sorunu doğrudan o kişiyle konuşmak."
       }
     ],
     "grammarTr": null,
@@ -64408,5 +64418,47 @@
       "kapitel-2",
       "arbeitswelt"
     ]
+  },
+  {
+    "id": "ruecksicht-nehmen-auf-f279",
+    "type": "expression",
+    "lemma": "Rücksicht nehmen auf + Akk",
+    "rektion": [
+      {
+        "preposition": "auf",
+        "case": "Akk"
+      }
+    ],
+    "meaningTr": "(birini) gözetmek, (birine) saygı göstermek",
+    "hintTr": "isim + fiil kalıbı, auf + Akk",
+    "cloze": "Im Großraumbüro müssen alle [Rücksicht] [aufeinander] [nehmen].",
+    "clozeTr": "Açık ofiste herkesin birbirini gözetmesi gerekiyor.",
+    "examples": [
+      {
+        "de": "Bitte nehmen Sie Rücksicht auf die Nachbarn und seien Sie nach 22 Uhr leise.",
+        "tr": "Lütfen komşuları düşünün ve saat 22'den sonra sessiz olun.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(birini) gözetmek, düşünmek",
+        "usageTr": "Başkasını rahatsız etmemek için davranışını ayarlamak; ev, ofis, trafik kurallarında çok geçer. Sıfatı: rücksichtsvoll."
+      }
+    ],
+    "grammarTr": "auf + Akk: auf die Kollegen, auf mich; birbirini = aufeinander.",
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Kursbuch, Kapitel 2, S. 37",
+    "tags": [
+      "kapitel-2",
+      "arbeitswelt",
+      "nomen-verb"
+    ],
+    "createdAt": "2026-12-01"
   }
 ]
