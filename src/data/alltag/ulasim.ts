@@ -755,7 +755,7 @@ const araba = lesson({
       ['Du', 'Ich steh vor dem Bahnhof, aber hier darf man nicht halten.', 'İstasyonun önündeyim ama burada durmak yasak.'],
       ['Lea', 'Fahr einfach einmal um den Block, ich bin in zwei Minuten draußen.', 'Bloğun etrafında bir tur at, iki dakikaya dışarıdayım.'],
       ['Du', 'Okay. Oder ich fahr ins Parkhaus.', 'Tamam. Ya da katlı otoparka gireyim.'],
-      ['Lea', 'Nicht nötig. Vorne links ist eine Kurzzeitzone, da kannst du kurz halten.', 'Gerek yok. İleride solda kısa süreli durma alanı var, orada kısa durabilirsin.'],
+      ['Lea', 'Nicht nötig. Vorne links sind Kurzzeitparkplätze, da kannst du kurz halten.', 'Gerek yok. İleride solda kısa süreli park yerleri var, orada kısa durabilirsin.'],
       ['Du', 'Ah, sehe ich. Ich warte da auf dich.', 'Aa, gördüm. Seni orada bekliyorum.'],
       ['Lea', 'Super, bis gleich!', 'Süper, görüşürüz!'],
     ),
