@@ -12,6 +12,7 @@ export type Route =
   | { name: 'grammar'; id: string | null }
   | { name: 'street'; id: string | null }
   | { name: 'alltag'; id: string | null }
+  | { name: 'konusma'; id: string | null }
   | { name: 'phrases'; id: string | null }
   | { name: 'stories'; id: string | null }
   | { name: 'search'; query: string }
@@ -37,6 +38,7 @@ export function tabOf(route: Route): Tab | null {
     case 'grammar':
     case 'street':
     case 'alltag':
+    case 'konusma':
     case 'phrases':
     case 'stories':
       return 'library';
@@ -61,6 +63,7 @@ export function parseRoute(hash: string): Route {
       if (sub === 'grammar') return { name: 'grammar', id: id ?? null };
       if (sub === 'street') return { name: 'street', id: id ?? null };
       if (sub === 'alltag') return { name: 'alltag', id: id ?? null };
+      if (sub === 'konusma') return { name: 'konusma', id: id ?? null };
       if (sub === 'redemittel') return { name: 'phrases', id: id ?? null };
       if (sub === 'okuma') return { name: 'stories', id: id ?? null };
       return { name: 'words', id: sub === 'words' ? (id ?? null) : null };
@@ -95,6 +98,8 @@ export function routeHash(route: Route): string {
       return route.id ? `#/library/street/${encodeURIComponent(route.id)}` : '#/library/street';
     case 'alltag':
       return route.id ? `#/library/alltag/${encodeURIComponent(route.id)}` : '#/library/alltag';
+    case 'konusma':
+      return route.id ? `#/library/konusma/${encodeURIComponent(route.id)}` : '#/library/konusma';
     case 'phrases':
       return route.id ? `#/library/redemittel/${encodeURIComponent(route.id)}` : '#/library/redemittel';
     case 'stories':

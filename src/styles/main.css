@@ -1655,3 +1655,159 @@ button.alltag-next {
 :root[data-style='hikaye'] .tabbar a[aria-current='true'] { color: var(--text); }
 :root[data-style='hikaye'] .brand-mark { background: var(--text); color: var(--bg); }
 :root[data-style='hikaye'] :is(.show-answer, button.primary) kbd { color: var(--on-accent); border-color: currentColor; opacity: 0.6; }
+
+/* ---------- Konuşma (speaking practice) ---------- */
+.visually-hidden { position: fixed; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.konusma-hero { background: linear-gradient(135deg, #3a1f5c 0%, #6b2f8f 55%, #c0476a 120%); }
+.konusma-how ol { margin: 0.5rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.35rem; }
+.konusma-section { display: grid; gap: 0.45rem; margin: 0 0 1.1rem; }
+.konusma-section-title { display: flex; align-items: center; gap: 0.4rem; margin: 0; font-size: 1rem; }
+.konusma-section-title .icon { width: 1.05rem; height: 1.05rem; color: var(--accent); }
+.konusma-kind-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; }
+.konusma-kind-hint { margin: -0.15rem 0 0.1rem; }
+.konusma-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+.konusma-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 0.85rem;
+  text-align: left;
+  background: var(--surface);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-s);
+}
+.konusma-row.is-due { border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+.konusma-row-text { flex: 1; min-width: 0; display: grid; }
+.konusma-row-title { font-weight: 600; font-size: 0.95rem; }
+.konusma-row-sub { color: var(--muted); font-size: 0.78rem; }
+.konusma-row-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 0.15rem; flex: none; }
+.konusma-status.s-new { --t: var(--muted); }
+.konusma-status.s-due { --t: var(--accent); }
+.konusma-status.s-later { --t: var(--good); }
+.r-zor { --t: var(--again); }
+.r-takildim { --t: var(--hard); }
+.r-akici { --t: var(--good); }
+
+.konusma-head { display: grid; gap: 0.2rem; margin-bottom: 0.9rem; }
+.konusma-head h2 { margin: 0.3rem 0 0; font-size: 1.35rem; }
+.konusma-head p { margin: 0; }
+.konusma-head .tag { justify-self: start; --t: var(--accent); }
+.konusma-head-status { margin-top: 0.35rem !important; }
+.konusma-start {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 0.9rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow-s);
+}
+.konusma-steps { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.3rem; font-size: 0.92rem; }
+.konusma-start .button-row > * { flex: 1 1 12rem; display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; text-decoration: none; }
+.konusma-preview summary { cursor: pointer; color: var(--muted); font-size: 0.88rem; }
+.konusma-prompt, .konusma-log {
+  margin: 0.5rem 0 0;
+  padding: 0.7rem 0.8rem;
+  max-height: 22rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font: inherit;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  border-radius: var(--radius-s);
+  background: var(--surface-2);
+}
+.konusma-related {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 0.85rem;
+  margin-bottom: 0.9rem;
+  border-radius: var(--radius-m);
+  background: var(--accent-soft);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.konusma-related > span { flex: 1; }
+.konusma-related .icon { color: var(--accent); flex: none; }
+.konusma-block { display: grid; gap: 0.4rem; margin-bottom: 1rem; }
+.konusma-block h3 { margin: 0; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.konusma-block p { margin: 0; }
+.konusma-block .speak { border: 0; background: none; padding: 0 0.3rem; }
+.konusma-roles { gap: 0.55rem; }
+.konusma-role { display: grid; gap: 0.15rem; padding: 0.65rem 0.8rem; border-radius: 12px; background: var(--surface); box-shadow: var(--shadow-s); }
+.konusma-role-who { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); }
+.konusma-points { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.45rem; }
+.konusma-points li { display: grid; gap: 0.1rem; }
+.konusma-points .phrase-de { font-weight: 600; font-size: 0.97rem; }
+.konusma-phrases { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
+.konusma-phrases .phrase { --t: var(--accent); }
+.konusma-last summary { cursor: pointer; font-weight: 600; }
+.konusma-after { padding: 1rem; border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-s); }
+.konusma-log-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+  resize: vertical;
+}
+.konusma-rates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem; }
+.konusma-rate {
+  padding: 0.75rem 0.4rem;
+  font-weight: 650;
+  border-radius: var(--radius-m);
+  color: var(--t);
+  border: 1px solid color-mix(in srgb, var(--t) 40%, var(--border));
+  background: color-mix(in srgb, var(--t) 10%, var(--surface));
+}
+.konusma-rate:hover { background: color-mix(in srgb, var(--t) 18%, var(--surface)); }
+.konusma-result {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-s);
+  color: var(--good);
+  background: color-mix(in srgb, var(--good) 12%, var(--surface));
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.konusma-result .icon { flex: none; }
+.konusma-sessions { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.konusma-sessions li { padding: 0.6rem 0.75rem; border-radius: 12px; background: var(--surface); box-shadow: var(--shadow-s); }
+.konusma-session-head { display: flex; justify-content: space-between; align-items: center; font-size: 0.88rem; }
+.konusma-sessions details summary { cursor: pointer; color: var(--muted); font-size: 0.85rem; margin-top: 0.3rem; }
+
+.today-speaking {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.8rem 0;
+  padding: 0.8rem 0.95rem;
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  box-shadow: var(--shadow-s);
+  color: var(--text);
+  text-decoration: none;
+}
+.today-speaking > .icon { color: var(--muted); flex: none; }
+.today-speaking-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.today-speaking-text { flex: 1; min-width: 0; display: grid; gap: 0.1rem; }
+.today-speaking.is-due .today-speaking-icon { background: var(--accent-fill); color: var(--on-accent); }

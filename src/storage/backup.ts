@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import type { LessonProgress } from '../domain/lessonProgress';
 import type { SkillStats } from '../domain/skills';
+import type { SpeakingProgress } from '../domain/speakingProgress';
 import type { CardState, ReviewLogEntry, Settings } from './types';
 
 export const BACKUP_FORMAT = 'wortschatz-backup';
@@ -17,6 +18,8 @@ export interface Backup {
   skills: SkillStats;
   /** Lessons marked as done ("alltag:<id>"). Missing in older backups. */
   lessons: LessonProgress;
+  /** Speaking topics: schedule and pasted mistakes per topic. Missing in older backups. */
+  speaking: SpeakingProgress;
 }
 
 const isoDate = z.iso.datetime().transform((value) => new Date(value));
@@ -74,6 +77,16 @@ const BackupSchema = z.object({
     .record(z.string(), z.object({ right: z.number().min(0), wrong: z.number().min(0), last: z.string() }))
     .default({}),
   lessons: z.record(z.string(), z.object({ done: z.boolean(), at: z.string() })).default({}),
+  speaking: z
+    .record(
+      z.string(),
+      z.object({
+        // Dates stay ISO strings here (the progress is stored as JSON); extra FSRS fields are kept.
+        card: z.looseObject({ dueAt: z.string(), lastReviewAt: z.string().nullable(), state: z.number() }),
+        sessions: z.array(z.object({ at: z.string(), rating: z.enum(['zor', 'takildim', 'akici']), log: z.string() })),
+      }),
+    )
+    .default({}),
 });
 
 export function createBackup(
@@ -83,6 +96,7 @@ export function createBackup(
   now: Date,
   skills: SkillStats = {},
   lessons: LessonProgress = {},
+  speaking: SpeakingProgress = {},
 ): Backup {
   return {
     format: BACKUP_FORMAT,
@@ -93,6 +107,7 @@ export function createBackup(
     logs,
     skills,
     lessons,
+    speaking,
   };
 }
 

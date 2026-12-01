@@ -3,6 +3,8 @@ import { loadGrammar, loadStreet } from '../content';
 import { pickOfDay } from '../domain/daily';
 import { CATEGORY_LABELS } from '../domain/grammar';
 import { REGISTER_LABELS, topicPhrases } from '../domain/street';
+import { dueTopicIds, nextDueAt } from '../domain/speakingProgress';
+import { readSpeakingProgress } from '../storage/speakingStore';
 import { studyDayLabel } from '../scheduling/day';
 import { State } from '../scheduling/fsrs';
 import { h } from './dom';
@@ -129,7 +131,7 @@ export class TodayView {
       this.daily = { label, node: h('div', { class: 'today-daily' }) };
       void this.fillDaily(this.daily.node, label);
     }
-    this.root.replaceChildren(plan, search, this.daily.node);
+    this.root.replaceChildren(plan, speakingCard(now), search, this.daily.node);
   }
 
   private async fillDaily(target: HTMLElement, label: string): Promise<void> {
@@ -183,6 +185,28 @@ export class TodayView {
     ];
     target.replaceChildren(...cards.filter((card): card is HTMLElement => card !== null));
   }
+}
+
+/** Speaking practice: how many topics are due (read from local progress, no content chunk needed). */
+function speakingCard(now: Date): HTMLElement {
+  const progress = readSpeakingProgress();
+  const due = dueTopicIds(progress, now).length;
+  const next = nextDueAt(progress);
+  const started = next !== null;
+  const title = due > 0 ? `${due} konu konuşma sırasında` : started ? 'Sırada konuşma konusu yok' : 'Konuşma pratiğine başla';
+  const sub =
+    due > 0
+      ? 'claude.ai ile konuş, sonra nasıl geçtiğini işaretle.'
+      : started && next
+        ? `Sıradaki: ${next.toLocaleDateString('tr-TR', { weekday: 'long', day: 'numeric', month: 'long' })}`
+        : 'Rol oyunu, tartışma, sunum ve anlatma konuları seni bekliyor.';
+  return h(
+    'a',
+    { class: `today-speaking ${due > 0 ? 'is-due' : ''}`, href: href({ name: 'konusma', id: null }), 'data-testid': 'today-speaking' },
+    h('span', { class: 'today-speaking-icon' }, icon('mic')),
+    h('span', { class: 'today-speaking-text' }, h('strong', {}, title), h('span', { class: 'muted small' }, sub)),
+    icon('arrow'),
+  );
 }
 
 function greeting(now: Date): string {
