@@ -63889,5 +63889,383 @@
       "alltag"
     ],
     "createdAt": "2026-11-26"
+  },
+  {
+    "id": "auf-etwas-setzen-0a36",
+    "type": "expression",
+    "lemma": "auf etwas setzen",
+    "rektion": [
+      {
+        "preposition": "auf",
+        "case": "Akk"
+      }
+    ],
+    "meaningTr": "(bir şeye) yönelmek; (birine) güvenmek",
+    "hintTr": "kalıp, auf + Akk",
+    "cloze": "Unsere Firma [setzt] voll [auf] erneuerbare Energien.",
+    "clozeTr": "Firmamız tamamen yenilenebilir enerjiye yöneliyor.",
+    "examples": [
+      {
+        "de": "Immer mehr Firmen setzen auf Teamarbeit statt auf feste Hierarchien.",
+        "tr": "Giderek daha fazla firma katı hiyerarşiler yerine ekip çalışmasına yöneliyor.",
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Ich setze auf dich – du schaffst das!",
+        "tr": "Sana güveniyorum, başarırsın!",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şeye) yönelmek, (bir stratejiyi) benimsemek",
+        "usageTr": "Firma, kurum ya da politika için: auf Digitalisierung, auf Teamarbeit setzen."
+      },
+      {
+        "meaningTr": "(birine/bir şeye) güvenmek, bel bağlamak",
+        "usageTr": "Başarının o kişiye ya da şeye bağlı olduğunu düşünmek: auf jemanden setzen."
+      }
+    ],
+    "grammarTr": null,
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Kursbuch, Kapitel 2, S. 37",
+    "tags": [
+      "kapitel-2",
+      "arbeit",
+      "arbeitswelt"
+    ],
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "sich-im-wandel-befinden-c2b0",
+    "type": "expression",
+    "lemma": "sich im Wandel befinden",
+    "rektion": [],
+    "meaningTr": "değişim içinde olmak",
+    "hintTr": "isim + fiil kalıbı, dönüşlü",
+    "cloze": "Unsere Gesellschaft [befindet] [sich] ständig [im] [Wandel].",
+    "clozeTr": "Toplumumuz sürekli bir değişim içinde.",
+    "examples": [
+      {
+        "de": "Die Arbeitswelt von heute befindet sich im Wandel.",
+        "tr": "Günümüzün çalışma dünyası bir değişim içinde.",
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "değişim içinde olmak",
+        "usageTr": "Resmî ve yazılı dil (haber, sunum). Konuşmada daha çok sich verändern denir."
+      }
+    ],
+    "grammarTr": null,
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Kursbuch, Kapitel 2, S. 37",
+    "tags": [
+      "kapitel-2",
+      "arbeitswelt",
+      "nomen-verb"
+    ],
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "immer-komparativ-f05a",
+    "type": "other",
+    "lemma": "immer + Komparativ",
+    "rektion": [],
+    "meaningTr": "giderek daha …",
+    "hintTr": "kalıp, immer + karşılaştırma",
+    "cloze": "Die Mieten werden [immer] [teurer].",
+    "clozeTr": "Kiralar giderek pahalanıyor.",
+    "examples": [
+      {
+        "de": "Immer mehr Menschen arbeiten im Homeoffice.",
+        "tr": "Giderek daha fazla insan evden çalışıyor.",
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Besprechungen finden immer häufiger per Videokonferenz statt.",
+        "tr": "Toplantılar giderek daha sık görüntülü konferansla yapılıyor.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "giderek daha …",
+        "usageTr": "Sürekli artan bir değişimi anlatır: immer mehr, immer besser, immer häufiger."
+      }
+    ],
+    "grammarTr": "Sıfat isimden önce gelirse çekimlenir: immer größere Probleme (giderek büyüyen sorunlar).",
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Kursbuch, Kapitel 2, S. 37",
+    "tags": [
+      "kapitel-2",
+      "arbeitswelt"
+    ],
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "verschwimmen-f32c",
+    "type": "verb",
+    "lemma": "verschwimmen",
+    "verb": {
+      "reflexive": null,
+      "separablePrefix": null,
+      "praeteritum": "verschwamm",
+      "partizip2": "verschwommen",
+      "auxiliary": "sein"
+    },
+    "rektion": [],
+    "meaningTr": "belirsizleşmek; bulanıklaşmak",
+    "hintTr": "fiil",
+    "cloze": "Ohne Brille [verschwimmt] alles vor meinen Augen.",
+    "clozeTr": "Gözlüksüz her şey gözümün önünde bulanıklaşıyor.",
+    "examples": [
+      {
+        "de": "Im Homeoffice verschwimmt die Grenze zwischen Arbeit und Freizeit.",
+        "tr": "Evden çalışınca iş ile boş zaman arasındaki sınır belirsizleşiyor.",
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Vor Müdigkeit verschwammen die Buchstaben auf dem Bildschirm.",
+        "tr": "Yorgunluktan ekrandaki harfler bulanıklaştı.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(sınır, fark) belirsizleşmek",
+        "usageTr": "Mecazi: die Grenzen verschwimmen = artık ayırt edilemiyor."
+      },
+      {
+        "meaningTr": "(görüntü) bulanıklaşmak",
+        "usageTr": "Gözün gördüğü şey için: Alles verschwimmt vor meinen Augen."
+      }
+    ],
+    "grammarTr": null,
+    "note": "Partizip II sıfat olarak çok kullanılır: ein verschwommenes Foto = bulanık bir fotoğraf.",
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Kursbuch, Kapitel 2, S. 37",
+    "tags": [
+      "kapitel-2",
+      "arbeitswelt"
+    ],
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "etwas-zur-hand-haben-bb8b",
+    "type": "expression",
+    "lemma": "etwas zur Hand haben",
+    "rektion": [],
+    "meaningTr": "(bir şey) elinin altında olmak, yanında olmak",
+    "hintTr": "kalıp",
+    "cloze": "[Haben] Sie Ihre Kundennummer [zur] [Hand]?",
+    "clozeTr": "Müşteri numaranız yanınızda mı?",
+    "examples": [
+      {
+        "de": "Haben Sie die Bestellnummer zur Hand?",
+        "tr": "Sipariş numarası yanınızda mı?",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "elinin altında olmak, hazırda olmak",
+        "usageTr": "Telefonda numara ya da belge sorulurken çok kullanılır: Haben Sie … zur Hand?"
+      }
+    ],
+    "grammarTr": null,
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Kursbuch, Kapitel 2, S. 36",
+    "tags": [
+      "kapitel-2",
+      "arbeit",
+      "telefonieren"
+    ],
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "auf-wiederhoeren-c4e2",
+    "type": "expression",
+    "lemma": "Auf Wiederhören",
+    "rektion": [],
+    "meaningTr": "(telefonda) hoşça kalın",
+    "hintTr": "kalıp, telefonda vedalaşma",
+    "cloze": "Vielen Dank für Ihren Anruf. [Auf] [Wiederhören]!",
+    "clozeTr": "Aradığınız için çok teşekkürler. Hoşça kalın!",
+    "examples": [
+      {
+        "de": "In Ordnung, ich melde mich bei Ihnen. Auf Wiederhören!",
+        "tr": "Tamam, size dönerim. Hoşça kalın!",
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(telefonda) hoşça kalın",
+        "usageTr": "Sadece telefonda ve radyoda, çünkü karşındakini duyuyorsun. Yüz yüze: Auf Wiedersehen."
+      }
+    ],
+    "grammarTr": null,
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Arbeitsbuch, Kapitel 2, S. 38",
+    "tags": [
+      "kapitel-2",
+      "arbeit",
+      "telefonieren"
+    ],
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "jemandem-unterlaeuft-ein-fehler-5adf",
+    "type": "expression",
+    "lemma": "jemandem unterläuft ein Fehler",
+    "rektion": [],
+    "meaningTr": "(birinin) bir hata yapması, (birine) hata kaçması",
+    "hintTr": "kalıp, Dativ + unterlaufen",
+    "cloze": "Bei der Abrechnung [ist] uns leider ein Fehler [unterlaufen].",
+    "clozeTr": "Hesaplamada maalesef bir hata yapmışız.",
+    "examples": [
+      {
+        "de": "Sie haben recht, da ist uns ein Fehler unterlaufen.",
+        "tr": "Haklısınız, bir hata yapmışız.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "bir hata yapmak, hata kaçmak",
+        "usageTr": "Resmî ve kibar: firmalar hatayı kabul ederken kullanır, „dikkatsizlikle oldu“ tonu verir."
+      }
+    ],
+    "grammarTr": "Hata özne, kişi Dativ: mir/uns unterläuft ein Fehler. Perfekt sein ile: ist unterlaufen. unter- burada ayrılmaz.",
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Kursbuch, Kapitel 2, S. 36",
+    "tags": [
+      "kapitel-2",
+      "arbeit",
+      "telefonieren"
+    ],
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "um-erlaubnis-fragen-fe41",
+    "type": "expression",
+    "lemma": "um Erlaubnis fragen",
+    "rektion": [
+      {
+        "preposition": "um",
+        "case": "Akk"
+      }
+    ],
+    "meaningTr": "izin istemek",
+    "hintTr": "kalıp, um + Akk",
+    "cloze": "Du musst deinen Chef [um] [Erlaubnis] [fragen].",
+    "clozeTr": "Şefinden izin istemen gerekiyor.",
+    "examples": [
+      {
+        "de": "Es ist problematisch, wenn man in der Firma sein Handy auflädt und vorher nicht um Erlaubnis gefragt hat.",
+        "tr": "Şirkette önceden izin istemeden telefonunu şarj etmek sorun oluyor.",
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "izin istemek",
+        "usageTr": "jemanden um Erlaubnis fragen/bitten. Aynı yapı: jemanden um etwas bitten = birinden bir şey rica etmek."
+      }
+    ],
+    "grammarTr": null,
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Arbeitsbuch, Kapitel 2, S. 35",
+    "tags": [
+      "kapitel-2",
+      "arbeit",
+      "arbeitsrecht"
+    ],
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "es-kommt-zu-8eaa",
+    "type": "expression",
+    "lemma": "es kommt zu + Dat",
+    "rektion": [
+      {
+        "preposition": "zu",
+        "case": "Dat"
+      }
+    ],
+    "meaningTr": "(bir şey) çıkmak, yaşanmak",
+    "hintTr": "kalıp, es + zu + Dat",
+    "cloze": "Wegen des Streiks [kam] [es] [zu] langen Verspätungen.",
+    "clozeTr": "Grev nedeniyle uzun gecikmeler yaşandı.",
+    "examples": [
+      {
+        "de": "Kommt es zum Streit zwischen den beiden Parteien, kann einer von beiden vor dem Arbeitsgericht klagen.",
+        "tr": "İki taraf arasında anlaşmazlık çıkarsa taraflardan biri iş mahkemesinde dava açabilir.",
+        "fromBook": true,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(bir şey) çıkmak, yaşanmak",
+        "usageTr": "Genelde olumsuz olaylar için: zum Streit, zu einem Unfall, zu Verspätungen. Haber dilinde çok sık."
+      }
+    ],
+    "grammarTr": null,
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Kursbuch, Kapitel 2, S. 35",
+    "tags": [
+      "kapitel-2",
+      "arbeitsrecht"
+    ],
+    "createdAt": "2026-12-01"
   }
 ]
