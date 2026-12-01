@@ -64267,5 +64267,146 @@
       "arbeitsrecht"
     ],
     "createdAt": "2026-12-01"
+  },
+  {
+    "id": "es-stellt-sich-die-frage-3e47",
+    "type": "expression",
+    "lemma": "es stellt sich die Frage",
+    "rektion": [],
+    "meaningTr": "şu soru ortaya çıkıyor, asıl soru şu",
+    "hintTr": "kalıp, sunum ve yazı",
+    "cloze": "Am Ende [stellt] [sich] [die] [Frage], ob sich der Aufwand lohnt.",
+    "clozeTr": "Sonunda şu soru ortaya çıkıyor: Bu zahmete değer mi?",
+    "examples": [
+      {
+        "de": "Alles in allem stellt sich für mich die Frage, …",
+        "tr": "Sonuç olarak benim için asıl soru şu: …",
+        "fromBook": true,
+        "sense": 1
+      },
+      {
+        "de": "Es stellt sich die Frage, ob Open Space Büros für jede Tätigkeit geeignet sind.",
+        "tr": "Açık ofislerin her iş için uygun olup olmadığı sorusu ortaya çıkıyor.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "şu soru ortaya çıkıyor",
+        "usageTr": "Sunumda ve yazıda bir sorunu ortaya koymak için; arkasından ob- ya da W-cümlesi gelir."
+      }
+    ],
+    "grammarTr": null,
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Kursbuch, Kapitel 2, S. 37",
+    "createdAt": "2026-12-01",
+    "tags": [
+      "kapitel-2",
+      "praesentation",
+      "redemittel"
+    ]
+  },
+  {
+    "id": "leichtfallen-db8b",
+    "type": "verb",
+    "lemma": "leichtfallen",
+    "verb": {
+      "reflexive": null,
+      "separablePrefix": "leicht",
+      "praeteritum": "fiel leicht",
+      "partizip2": "leichtgefallen",
+      "auxiliary": "sein"
+    },
+    "rektion": [
+      {
+        "preposition": null,
+        "case": "Dat"
+      }
+    ],
+    "meaningTr": "(birine) kolay gelmek",
+    "hintTr": "fiil, ayrılabilir + Dativ",
+    "cloze": "Mathe [fällt] mir [leicht], aber Sprachen nicht.",
+    "clozeTr": "Matematik bana kolay geliyor ama diller öyle değil.",
+    "examples": [
+      {
+        "de": "Im Team fällt vielen die Arbeit leichter.",
+        "tr": "Ekip içinde çalışmak birçok kişiye daha kolay geliyor.",
+        "fromBook": false,
+        "sense": 1
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "(birine) kolay gelmek",
+        "usageTr": "Bir şeyin birine zahmetsiz gelmesi. Karşıtı: schwerfallen."
+      }
+    ],
+    "grammarTr": "Yapılan şey özne, kişi Dativ: Das fällt mir leicht. Perfekt sein ile: Es ist mir leichtgefallen.",
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Kursbuch, Kapitel 2, S. 37",
+    "createdAt": "2026-12-01",
+    "tags": [
+      "kapitel-2",
+      "arbeitswelt"
+    ]
+  },
+  {
+    "id": "unkompliziert-9455",
+    "type": "adjective",
+    "lemma": "unkompliziert",
+    "adjective": {
+      "comparative": null,
+      "superlative": null
+    },
+    "rektion": [],
+    "meaningTr": "zahmetsiz, pratik; rahat (kişi)",
+    "hintTr": "sıfat",
+    "cloze": "Die Anmeldung war ganz [unkompliziert].",
+    "clozeTr": "Kayıt gayet kolay oldu.",
+    "examples": [
+      {
+        "de": "Im Großraumbüro kann man schnell und unkompliziert miteinander reden.",
+        "tr": "Açık ofiste insanlar birbirleriyle hızlıca ve kolayca konuşabiliyor.",
+        "fromBook": false,
+        "sense": 1
+      },
+      {
+        "de": "Meine neue Chefin ist sehr unkompliziert.",
+        "tr": "Yeni şefim çok rahat biri.",
+        "fromBook": false,
+        "sense": 2
+      }
+    ],
+    "senses": [
+      {
+        "meaningTr": "zahmetsiz, pratik",
+        "usageTr": "Süreç ya da çözüm için; „schnell und unkompliziert“ (hızlı ve sorunsuz) çok sık kalıp."
+      },
+      {
+        "meaningTr": "rahat, anlaşması kolay (kişi)",
+        "usageTr": "Bir insan için: sorun çıkarmayan, kolay anlaşılan biri."
+      }
+    ],
+    "grammarTr": null,
+    "note": null,
+    "directions": [
+      "de2tr",
+      "tr2de"
+    ],
+    "source": "Kursbuch, Kapitel 2, S. 37",
+    "createdAt": "2026-12-01",
+    "tags": [
+      "kapitel-2",
+      "arbeitswelt"
+    ]
   }
 ]
