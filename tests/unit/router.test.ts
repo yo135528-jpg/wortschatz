@@ -16,6 +16,8 @@ describe('router', () => {
     { name: 'street', id: 'fluchen' },
     { name: 'alltag', id: null },
     { name: 'alltag', id: 'banyo' },
+    { name: 'konusma', id: null },
+    { name: 'konusma', id: 'nachbar-laerm' },
     { name: 'phrases', id: null },
     { name: 'phrases', id: 'meinung-aeussern' },
     { name: 'stories', id: null },
@@ -39,6 +41,7 @@ describe('router', () => {
     expect(tabOf({ name: 'grammar', id: 'passiv' })).toBe('library');
     expect(tabOf({ name: 'families', stem: null })).toBe('library');
     expect(tabOf({ name: 'alltag', id: 'banyo' })).toBe('library');
+    expect(tabOf({ name: 'konusma', id: null })).toBe('library');
     expect(tabOf({ name: 'settings' })).toBeNull();
   });
 });

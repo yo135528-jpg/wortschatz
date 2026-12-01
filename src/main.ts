@@ -1,7 +1,11 @@
 import './styles/main.css';
 import rawNotes from './data/cards.json';
 import { App } from './app';
-import { loadAlltag, loadGrammar, loadRedemittel, loadStories, loadStreet } from './content';
+import { loadAlltag, loadGrammar, loadRedemittel, loadSpeaking, loadStories, loadStreet } from './content';
+import { recordSession } from './domain/speakingProgress';
+import { createSpeakingScheduler } from './scheduling/fsrs';
+import { readSpeakingProgress, writeSpeakingProgress } from './storage/speakingStore';
+import { SpeakingView, type SpeakingActions } from './ui/konusma';
 import { alltagKey, alltagNote, alltagNotes, isAlltagKey } from './domain/alltagCards';
 import { isLessonDone, lessonKey } from './domain/lessonProgress';
 import { topicPhrases } from './domain/street';
@@ -45,13 +49,14 @@ const VIEW_NAMES: ViewName[] = [
   'grammar',
   'street',
   'alltag',
+  'konusma',
   'phrases',
   'stories',
   'search',
   'progress',
   'settings',
 ];
-const LIBRARY: RouteName[] = ['words', 'families', 'grammar', 'alltag', 'street', 'phrases', 'stories'];
+const LIBRARY: RouteName[] = ['words', 'families', 'grammar', 'alltag', 'konusma', 'street', 'phrases', 'stories'];
 
 async function start(): Promise<void> {
   // Study order: per chapter Kursbuch first, then Arbeitsbuch (cards.json is in the order pages were added).
@@ -131,6 +136,17 @@ async function start(): Promise<void> {
     setDone: (lessonId, done) => void saveLessonDone(lessonKey('alltag', lessonId), done),
   };
 
+  // Speaking topics: one FSRS card per topic (days, not minutes), stored locally and synced.
+  const speakingScheduler = createSpeakingScheduler();
+  const speakingActions: SpeakingActions = {
+    progress: readSpeakingProgress,
+    async record(topicId, rating, log) {
+      const next = recordSession(readSpeakingProgress(), topicId, rating, log, await speakingScheduler, new Date());
+      writeSpeakingProgress(next);
+      return next;
+    },
+  };
+
   const storyCards = {
     notes: () => app.notes.values(),
     has: (story: Parameters<typeof storyKey>[0], lemma: string) => app.settings.streetPhrases.includes(storyKey(story, lemma)),
@@ -156,6 +172,7 @@ async function start(): Promise<void> {
   let grammar: Promise<GrammarView> | null = null;
   let street: Promise<StreetView> | null = null;
   let alltag: Promise<AlltagView> | null = null;
+  let konusma: Promise<SpeakingView> | null = null;
   let phrases: Promise<RedemittelView> | null = null;
   let stories: Promise<StoriesView> | null = null;
   const storiesView = () => (stories ??= loadStories().then((list) => new StoriesView(list, views.stories, storyCards)));
@@ -164,6 +181,12 @@ async function start(): Promise<void> {
   const streetView = () => (street ??= loadStreet().then((topics) => new StreetView(topics, views.street, streetCards)));
   const alltagView = () =>
     (alltag ??= loadAlltag().then((curriculum) => new AlltagView(curriculum, views.alltag, alltagProgress, alltagCards)));
+  // The everyday-life curriculum is loaded too, to link a topic to its lesson (only written lessons).
+  const konusmaView = () =>
+    (konusma ??= Promise.all([loadSpeaking(), loadAlltag()]).then(
+      ([topics, curriculum]) =>
+        new SpeakingView(topics, views.konusma, speakingActions, new Map(curriculum.lessons.map((lesson) => [lesson.id, lesson.titleTr]))),
+    ));
 
   const modeToggle = byId('mode-toggle');
   const libraryNav = byId('library-nav');
@@ -226,6 +249,9 @@ async function start(): Promise<void> {
         break;
       case 'alltag':
         (await alltagView()).show(next.id);
+        break;
+      case 'konusma':
+        (await konusmaView()).show(next.id);
         break;
       case 'phrases':
         (await phrasesView()).show(next.id);

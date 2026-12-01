@@ -26,6 +26,14 @@ export async function createScheduler(desiredRetention: number): Promise<Schedul
   });
 }
 
+/**
+ * Scheduler for speaking topics (domain/speakingProgress): a 15-minute conversation is not
+ * repeated minutes later, so short-term learning steps are off and intervals are in days.
+ */
+export async function createSpeakingScheduler(enableFuzz = true): Promise<Scheduler> {
+  return DefaultScheduler({ desiredRetention: 0.9, enableShortTerm: false, enableFuzz });
+}
+
 export function newFsrsCard(scheduler: Scheduler, now: Date): FsrsCard {
   return scheduler.newCard({ now });
 }
