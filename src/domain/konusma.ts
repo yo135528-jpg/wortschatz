@@ -96,7 +96,7 @@ export const MAX_LOG_CHARS = 1500;
 
 const ROLE_TR: Record<SpeakingKind, (topic: SpeakingTopic) => string> = {
   rolle: (topic) =>
-    `Bu bir rol oyunu. Sen „${topic.roles?.partner.de}" rolündesin, ben „${topic.roles?.du.de}" rolündeyim. ` +
+    `Bu bir rol oyunu. Sen „${topic.roles?.partner.de}“ rolündesin, ben „${topic.roles?.du.de}“ rolündeyim. ` +
     'Rolünde kal, gerçekçi ol ve işimi biraz zorlaştır (soru sor, itiraz et, ayrıntı iste).',
   meinung: () =>
     'Sınavdaki konuşma partnerim ol: fikrimi sor, gerekçe iste, bazen karşı görüşü savun ki tartışma gerçek olsun.',
@@ -111,7 +111,7 @@ const ROLE_TR: Record<SpeakingKind, (topic: SpeakingTopic) => string> = {
 const START_TR: Record<SpeakingKind, string> = {
   rolle: 'Şimdi başla: rolüne uygun ilk cümleyi sen söyle.',
   meinung: 'Şimdi başla: konuyu bir cümleyle aç ve bana ilk soruyu sor.',
-  vortrag: 'Şimdi başla: bana kısaca „Bitte beginnen Sie." de ve dinle.',
+  vortrag: 'Şimdi başla: bana kısaca „Bitte beginnen Sie.“ de ve dinle.',
   erzaehlen: 'Şimdi başla: bana ilk soruyu sor.',
 };
 
@@ -131,9 +131,9 @@ export function buildSpeakingPrompt(topic: SpeakingTopic, lastLog: string | null
     '- Sadece Almanca konuş.',
     '- Kısa konuş: her seferinde en fazla 2–3 cümle, sonra sıra bana gelsin. Konuşmayı ben taşıyayım.',
     '- Her seferinde tek soru sor; cevabıma göre takip soruları sor.',
-    '- Konuşma sırasında hatalarımı düzeltme. Sadece „Wie sagt man …?" ya da „Korrigier mich bitte." dersem kısaca yardım et.',
+    '- Konuşma sırasında hatalarımı düzeltme. Sadece „Wie sagt man …?“ ya da „Korrigier mich bitte.“ dersem kısaca yardım et.',
     '- Bir şeyi anlamazsan Almanca tekrar sor.',
-    '- Yaklaşık 10–15 dakika sonra ya da ben „Ende" dediğimde konuşmayı bitir ve aşağıdaki formatta bir Fehlerprotokoll ver.',
+    '- Yaklaşık 10–15 dakika sonra ya da ben „Ende“ dediğimde konuşmayı bitir ve aşağıdaki formatta bir Fehlerprotokoll ver.',
     '',
     `Thema: ${topic.titleDe}`,
     `Aufgabe: ${topic.task.de}`,

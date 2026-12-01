@@ -4,6 +4,7 @@ import { defineConfig } from 'vitest/config';
 // E2E tests run against stable fixture notes, so adding or removing real words never breaks them.
 const fixtureNotes = fileURLToPath(new URL('./tests/fixtures/notes.json', import.meta.url));
 const fixtureAlltag = fileURLToPath(new URL('./tests/fixtures/alltag.ts', import.meta.url));
+const fixtureSpeaking = fileURLToPath(new URL('./tests/fixtures/konusma.ts', import.meta.url));
 
 export default defineConfig(({ mode }) => ({
   // Relative base works on GitHub Pages regardless of the repository name.
@@ -18,6 +19,7 @@ export default defineConfig(({ mode }) => ({
         ? [
             { find: /^.*\/data\/cards\.json$/, replacement: fixtureNotes },
             { find: /^.*\/data\/alltag$/, replacement: fixtureAlltag },
+            { find: /^.*\/data\/konusma$/, replacement: fixtureSpeaking },
           ]
         : [],
   },

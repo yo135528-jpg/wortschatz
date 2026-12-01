@@ -1,5 +1,5 @@
 /**
- * Validates src/data/cards.json (plus the grammar reference, street German and the everyday-life curriculum) against the zod schemas and checks for likely duplicates.
+ * Validates src/data/cards.json (plus the grammar reference, street German, the everyday-life curriculum and the speaking topics) against the zod schemas and checks for likely duplicates.
  * Run: npm run validate
  */
 import { readFileSync } from 'node:fs';
@@ -7,6 +7,8 @@ import { fileURLToPath } from 'node:url';
 import { NotesFileSchema, parseNotes, type Note } from '../src/domain/schema';
 import { ALLTAG_AREAS, ALLTAG_LESSONS } from '../src/data/alltag';
 import { parseAlltag } from '../src/domain/alltag';
+import { SPEAKING_TOPICS } from '../src/data/konusma';
+import { countByKind, parseSpeaking } from '../src/domain/konusma';
 import { alltagNote } from '../src/domain/alltagCards';
 import { STORIES } from '../src/data/stories';
 import { glossaryEntry, parseStories, storyLemmas, storyNote } from '../src/domain/stories';
@@ -83,6 +85,14 @@ try {
   const lessonCount = alltag.areas.reduce((sum, area) => sum + area.entries.length, 0);
   console.log(
     `✓ everyday life is valid: ${alltag.areas.length} areas, ${alltag.lessons.length}/${lessonCount} lessons written, ${alltagCards.length} phrases`,
+  );
+
+  // Speaking topics: links may point to any lesson of the curriculum map (written or not).
+  const alltagIds = new Set(alltag.areas.flatMap((area) => area.entries.map((entry) => entry.ref.id)));
+  const speaking = parseSpeaking(SPEAKING_TOPICS, alltagIds);
+  const kinds = countByKind(speaking);
+  console.log(
+    `✓ speaking topics are valid: ${speaking.length} topics (${kinds.rolle} role plays, ${kinds.meinung} discussions, ${kinds.vortrag} presentations, ${kinds.erzaehlen} narrations)`,
   );
 } catch (error) {
   console.error(`✗ ${(error as Error).message}`);
