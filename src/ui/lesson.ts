@@ -1,5 +1,5 @@
 import { parseInline } from '../domain/grammar';
-import { REGISTER_LABELS, type LessonTopic, type PhraseHit, type StreetBlock, type StreetPhrase } from '../domain/street';
+import { REGISTER_LABELS, type LessonTopic, type PhraseHit, type Register, type StreetBlock, type StreetPhrase } from '../domain/street';
 import { h } from './dom';
 import { icon } from './icons';
 import { speakButton, speakGermanToEnd, stopGerman } from './tts';
@@ -28,6 +28,8 @@ export interface LessonContext<T extends LessonTopic> {
   /** Prefix of the test ids, e.g. "street" → "street-phrase", "street-detail". */
   testPrefix: string;
   cards: LessonCardActions<T> | null;
+  /** Register that goes without a tag in this collection (every everyday-life phrase is "Gündelik"). */
+  quietRegister?: Register;
   open(id: string | null): void;
   lessonById(id: string): T | undefined;
 }
@@ -254,11 +256,13 @@ export function renderPhrase<T extends LessonTopic>(phrase: StreetPhrase, topic:
       { class: 'phrase-top' },
       h('span', { class: 'phrase-de' }, rich(phrase.de)),
       speakButton(plain(phrase.de)),
-      h(
-        'span',
-        { class: `tag r-${phrase.register}` },
-        phrase.region ? `${REGISTER_LABELS[phrase.register]} · ${phrase.region}` : REGISTER_LABELS[phrase.register],
-      ),
+      phrase.register === ctx.quietRegister
+        ? null
+        : h(
+            'span',
+            { class: `tag r-${phrase.register}` },
+            phrase.region ? `${REGISTER_LABELS[phrase.register]} · ${phrase.region}` : REGISTER_LABELS[phrase.register],
+          ),
     ),
     h('div', { class: 'phrase-tr' }, phrase.tr),
     phrase.standard ? h('div', { class: 'phrase-standard' }, h('span', { class: 'muted' }, 'Yazıda: '), phrase.standard) : null,

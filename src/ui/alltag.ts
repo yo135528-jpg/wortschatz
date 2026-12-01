@@ -54,6 +54,7 @@ export class AlltagView {
     this.ctx = {
       testPrefix: 'alltag',
       cards,
+      quietRegister: 'alltag',
       open: (id) => this.open(id),
       lessonById: (id) => this.byId.get(id),
     };
