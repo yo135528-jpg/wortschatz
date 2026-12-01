@@ -82,17 +82,64 @@ export const StreetBlockSchema = z.discriminatedUnion('type', [
   }),
 ]);
 
-export const StreetTopicSchema = z.object({
+/**
+ * A lesson: intro plus blocks (sections, phrases, dialogues, self-checks).
+ * Shared by the street-German lessons and the everyday-life curriculum (domain/alltag).
+ */
+export const LessonTopicSchema = z.object({
   id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'id must be kebab-case'),
   icon: text,
   titleTr: text,
   titleDe: text,
   /** One or two Turkish sentences: what this situation/topic is about. */
   intro: text,
-  group: z.enum(STREET_GROUPS as [StreetGroup, ...StreetGroup[]]).default('gunluk'),
   blocks: z.array(StreetBlockSchema).min(1),
   related: z.array(z.string()).default([]),
 });
+
+export const StreetTopicSchema = LessonTopicSchema.extend({
+  group: z.enum(STREET_GROUPS as [StreetGroup, ...StreetGroup[]]).default('gunluk'),
+});
+
+export type StreetPhrase = z.infer<typeof StreetPhraseSchema>;
+export type StreetBlock = z.infer<typeof StreetBlockSchema>;
+export type LessonTopic = z.infer<typeof LessonTopicSchema>;
+export type StreetTopic = z.infer<typeof StreetTopicSchema>;
+export type StreetTopicInput = z.input<typeof StreetTopicSchema>;
+
+export interface LessonIssue {
+  path: (string | number)[];
+  message: string;
+}
+
+/** Structural checks every lesson must pass (tables, self-checks, regional phrases, at least one phrase block). */
+export function lessonBlockIssues(blocks: readonly StreetBlock[]): LessonIssue[] {
+  const issues: LessonIssue[] = [];
+  if (!blocks.some((block) => block.type === 'phrases')) issues.push({ path: ['blocks'], message: 'topic has no phrases block' });
+  blocks.forEach((block, b) => {
+    if (block.type === 'table') {
+      block.rows.forEach((row, r) => {
+        if (row.length !== block.head.length) {
+          issues.push({ path: ['blocks', b, 'rows', r], message: `row has ${row.length} cells, head has ${block.head.length}` });
+        }
+      });
+    }
+    if (block.type === 'check' && !block.options.includes(block.answer)) {
+      issues.push({ path: ['blocks', b, 'answer'], message: 'answer is not one of the options' });
+    }
+    if (block.type === 'check' && new Set(block.options).size !== block.options.length) {
+      issues.push({ path: ['blocks', b, 'options'], message: 'options must be unique' });
+    }
+    if (block.type === 'phrases') {
+      block.items.forEach((item, i) => {
+        if (item.register === 'regional' && !item.region) {
+          issues.push({ path: ['blocks', b, 'items', i, 'region'], message: 'regional phrase needs a region' });
+        }
+      });
+    }
+  });
+  return issues;
+}
 
 export const StreetFileSchema = z.array(StreetTopicSchema).superRefine((topics, ctx) => {
   const ids = new Set(topics.map((topic) => topic.id));
@@ -103,42 +150,11 @@ export const StreetFileSchema = z.array(StreetTopicSchema).superRefine((topics, 
     topic.related.forEach((id) => {
       if (!ids.has(id)) ctx.addIssue({ code: 'custom', path: [index, 'related'], message: `unknown related id "${id}"` });
     });
-    if (!topic.blocks.some((block) => block.type === 'phrases')) {
-      ctx.addIssue({ code: 'custom', path: [index, 'blocks'], message: 'topic has no phrases block' });
+    for (const issue of lessonBlockIssues(topic.blocks)) {
+      ctx.addIssue({ code: 'custom', path: [index, ...issue.path], message: issue.message });
     }
-    topic.blocks.forEach((block, b) => {
-      if (block.type === 'table') {
-        block.rows.forEach((row, r) => {
-          if (row.length !== block.head.length) {
-            ctx.addIssue({
-              code: 'custom',
-              path: [index, 'blocks', b, 'rows', r],
-              message: `row has ${row.length} cells, head has ${block.head.length}`,
-            });
-          }
-        });
-      }
-      if (block.type === 'check' && !block.options.includes(block.answer)) {
-        ctx.addIssue({ code: 'custom', path: [index, 'blocks', b, 'answer'], message: 'answer is not one of the options' });
-      }
-      if (block.type === 'check' && new Set(block.options).size !== block.options.length) {
-        ctx.addIssue({ code: 'custom', path: [index, 'blocks', b, 'options'], message: 'options must be unique' });
-      }
-      if (block.type === 'phrases') {
-        block.items.forEach((item, i) => {
-          if (item.register === 'regional' && !item.region) {
-            ctx.addIssue({ code: 'custom', path: [index, 'blocks', b, 'items', i, 'region'], message: 'regional phrase needs a region' });
-          }
-        });
-      }
-    });
   });
 });
-
-export type StreetPhrase = z.infer<typeof StreetPhraseSchema>;
-export type StreetBlock = z.infer<typeof StreetBlockSchema>;
-export type StreetTopic = z.infer<typeof StreetTopicSchema>;
-export type StreetTopicInput = z.input<typeof StreetTopicSchema>;
 
 /** Parses and validates the street-German topics; throws a readable error on failure. */
 export function parseStreet(raw: unknown): StreetTopic[] {
@@ -150,14 +166,14 @@ export function parseStreet(raw: unknown): StreetTopic[] {
   return result.data;
 }
 
-export function topicPhrases(topic: StreetTopic): StreetPhrase[] {
+export function topicPhrases(topic: LessonTopic): StreetPhrase[] {
   return topic.blocks.flatMap((block) => (block.type === 'phrases' ? block.items : []));
 }
 
 export type RegisterFilter = Register | 'all';
 
-export interface PhraseHit {
-  topic: StreetTopic;
+export interface PhraseHit<T extends LessonTopic = StreetTopic> {
+  topic: T;
   phrase: StreetPhrase;
 }
 
@@ -165,17 +181,17 @@ export interface PhraseHit {
  * Case-folds for search across German and Turkish: Turkish dotless ı and dotted İ fold to plain i,
  * so "PARASIZ", "parasız" and "parasiz" all match.
  */
-const normalize = (value: string) =>
+export const normalize = (value: string) =>
   value.replaceAll('**', '').replaceAll('İ', 'i').toLocaleLowerCase('de').replaceAll('ı', 'i');
 
 /**
  * Phrase-level search: matches German, Turkish, standard form and example.
  * Returns phrases (not topics) so a search answers "how do people say X?" directly.
  */
-export function searchPhrases(
-  topics: StreetTopic[],
+export function searchPhrases<T extends LessonTopic>(
+  topics: T[],
   filter: { register: RegisterFilter; query: string },
-): PhraseHit[] {
+): PhraseHit<T>[] {
   const query = normalize(filter.query.trim());
   return topics.flatMap((topic) =>
     topicPhrases(topic)
@@ -192,7 +208,7 @@ export function searchPhrases(
 }
 
 /** Number of phrases per register in one topic, for the list badges. */
-export function registerCounts(topic: StreetTopic): Partial<Record<Register, number>> {
+export function registerCounts(topic: LessonTopic): Partial<Record<Register, number>> {
   const counts: Partial<Record<Register, number>> = {};
   for (const phrase of topicPhrases(topic)) counts[phrase.register] = (counts[phrase.register] ?? 0) + 1;
   return counts;
