@@ -423,7 +423,7 @@ const mutfak = lesson({
 const banyo = lesson({
   id: 'banyo',
   intro:
-    'Banyoda her gün yaptığın şeyler: duş, diş, tıraş, saç. Çoğu fiil dönüşlü ve vücut parçası söylerken Almanca „meine Hände" demez, sahibi **sich**\'in Dativ hâli gösterir: Ich wasche **mir** die Hände.',
+    'Banyoda her gün yaptığın şeyler: duş, diş, tıraş, saç. Çoğu fiil dönüşlü. Vücut parçası söylerken „meine Hände" yerine sahibi **sich**\'in Dativ hâliyle göstermek çok daha doğal: Ich wasche **mir** die Hände.',
   blocks: [
     h3('Eylemler: kişisel bakım'),
     phrases(
